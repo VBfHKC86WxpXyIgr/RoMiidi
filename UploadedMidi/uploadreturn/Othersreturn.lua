@@ -853,6 +853,7 @@ return {
 	"Rush E (MIDI) (SYNTHESIA)",
 	"RUSH E In 1 Octave",
 	"Rush E No Muted Note",
+	"RUSH E SMBs Version Pre-Remaster",
 	"Rush Z 3X9-2",
 	"SHUCKS BUT THE SCALES ARE MORE DIFFICULT",
 	"SHUCKS BUT THE SCALES ARE MUCH MORE DIFFICULT",
