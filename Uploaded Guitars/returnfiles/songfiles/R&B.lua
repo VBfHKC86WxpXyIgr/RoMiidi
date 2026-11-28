@@ -3,6 +3,7 @@ return {
 	"1Clair De Lune - Debussy",
 	"1It'S Been So Long",
 	"1Labyrinth - Miracle Musical (ミラクルミュージカル) Labyrinth",
+	"1misc Christmas Kids - R O A R",
 	"1misc M",
 	"1The Mind Electric",
 	"Death Bed - Powfu",
