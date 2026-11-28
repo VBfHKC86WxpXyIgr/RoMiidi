@@ -4,6 +4,7 @@ return {
 	"1It'S Been So Long",
 	"1Labyrinth - Miracle Musical (ミラクルミュージカル) Labyrinth",
 	"1misc M",
+	"1The Mind Electric",
 	"Death Bed - Powfu",
 	"Misery - Pupsies",
 }
