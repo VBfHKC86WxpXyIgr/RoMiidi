@@ -35,6 +35,7 @@ return {
 	"Queen - Bohemian Rhapsody",
 	"Seek (Among Us) NEW",
 	"Sonic-Drive (1)",
+	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
 	"The Dragon Theme (Original) [Clean Cut]",
 	"THE FINAL STRATEGY(MP3 160K)-Edited",
 	"The Great Strategy By Badliz KSB",
