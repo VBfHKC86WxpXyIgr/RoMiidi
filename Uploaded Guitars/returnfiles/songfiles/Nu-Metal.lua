@@ -25,6 +25,7 @@ return {
 	"Korn - Lies [MIDIfind.Com]",
 	"Korn-Did My Time",
 	"Korn-Shoots-Ladders",
+	"KornGot The Life",
 	"La Distancia Para Un Duelo",
 	"Limp Bizkit - Break Stuff (2) [MIDIfind.Com]",
 	"Limp Bizkit - My Way",
