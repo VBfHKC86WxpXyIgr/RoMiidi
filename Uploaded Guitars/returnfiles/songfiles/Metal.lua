@@ -292,6 +292,7 @@ return {
 	"Metallica - If Darkness Had A Son Kirk Hammett",
 	"Metallica - If Darkness Had A Son Rob Trujillo Bass",
 	"Metallica - Jump In The Fire [MIDIfind.Com]",
+	"Metallica - Jump In The Fire James Hetfield",
 	"Metallica - Jump In The Fire Kirk Hammett",
 	"Metallica - Last Caress (2) [MIDIfind.Com]",
 	"Metallica - Leper Messiah [MIDIfind.Com]",
