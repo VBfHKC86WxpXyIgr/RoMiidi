@@ -252,6 +252,7 @@ return {
 	"Meshuggah- Bleed.mid",
 	"MeshuggahRationalGaze",
 	"Metallica - All Nightmare Long (Songparts.Com)",
+	"Metallica - Am I Evil",
 	"Metallica - Am I Evil [MIDIfind.Com]",
 	"Metallica - And Justice For All [MIDIfind.Com]",
 	"Metallica - Battery (2) [MIDIfind.com]",
