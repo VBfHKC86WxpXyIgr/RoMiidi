@@ -283,6 +283,7 @@ return {
 	"Metallica - Hate Train (Songparts.Com)",
 	"Metallica - Hit The Lights [MIDIfind.Com]",
 	"Metallica - If Darkness Had A Son",
+	"Metallica - Jump In The Fire",
 	"Metallica - Last Caress (2) [MIDIfind.Com]",
 	"Metallica - Lux ÆTerna (Songparts.Com)",
 	"Metallica - Master Of Puppets",
