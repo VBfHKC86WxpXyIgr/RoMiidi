@@ -311,6 +311,7 @@ return {
 	"Metallica - St Anger [MIDIfind.Com]",
 	"Metallica - The Call Of Ktulu [MIDIfind.Com]",
 	"Metallica - The Four Horseman [MIDIfind.Com]",
+	"Metallica - The Four Horsemen",
 	"Metallica - The Frayed Ends Of Sanity (Songparts.Com)",
 	"Metallica - The New Song (Death Is Not The End)",
 	"Metallica - The Shortest Straw (Songparts.Com)",
