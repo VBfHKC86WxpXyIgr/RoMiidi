@@ -23,6 +23,7 @@ return {
 	"Korn - Freak On A Leash [MIDIfind.Com]",
 	"Korn - Let'S Get This Party Started",
 	"Korn - Lies [MIDIfind.Com]",
+	"Korn - Right Now WWW.MIDISFREE.COM",
 	"Korn-Did My Time",
 	"Korn-Shoots-Ladders",
 	"KornGot The Life",
