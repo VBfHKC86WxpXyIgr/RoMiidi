@@ -19,6 +19,7 @@ return {
 	"Korn - Blind",
 	"Korn - Blind (5) [MIDIfind.Com]",
 	"Korn - Chi",
+	"Korn - Divine",
 	"Korn - Falling Away From Me [MIDIfind.Com]",
 	"Korn - Freak On A Leash [MIDIfind.Com]",
 	"Korn - Let'S Get This Party Started",
