@@ -318,6 +318,7 @@ return {
 	"Metallica - The Shortest Straw (Songparts.Com)",
 	"Metallica - The Struggle Within (Songparts.Com)",
 	"Metallica - The Struggle Within [MIDIfind.Com]",
+	"Metallica - The Thing That Should Not Be",
 	"Metallica - The Thing That Should Not Be (3) [MIDIfind.Com]",
 	"Metallica - The Unforgiven [MIDIfind.Com]",
 	"Metallica - To Live Is To Die (11) [MIDIfind.Com]",
