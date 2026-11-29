@@ -245,6 +245,7 @@ return {
 	"Megadeth-Rust In Peace Polaris",
 	"Metallica - 2 X 4 [MIDIfind.Com]",
 	"Metallica - Am I Evil [MIDIfind.Com]",
+	"Metallica - Am I Evil Cliff Burton Bass",
 	"Metallica - Am I Evil James Hetfield",
 	"Metallica - Am I Evil Kirk Hammett",
 	"Metallica - And Justice For All [MIDIfind.Com]",
