@@ -41,6 +41,7 @@ return {
 	"One More Light",
 	"Psychosocial - Slipknot",
 	"Slipknot - Eyeless (2) [MIDIfind.Com]",
+	"Slipknot - Purity [MIDIfind.Com] (1)",
 	"Slipknot - Wait And Bleed Better",
 	"Static-X - I'M With Stupid [MIDIfind.Com]",
 	"Static-X - Push It (2) [MIDIfind.Com]",
