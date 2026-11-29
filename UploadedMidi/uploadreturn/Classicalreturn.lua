@@ -448,6 +448,7 @@ return {
 	"카트라이더 대저택 Bgm 피아노 청음연주 + 중급자용 악보 (Mansion Dance Battle Piano Cover) [문호준 인트로] - 지훈피아노 JH Piano (192k)",
 	"캐논-변주곡-최고난이도-편곡-피아노-커버--Pachelbel---Canon-Extreme-Piano-Cover",
 	"캐논-변주곡-최고난이도-편곡-피아노-커버--Pachelbel---Canon-Extreme-Piano-Cover (1)",
+	"테일즈위버 (TalesWeaver OST) - 홍순 (紅唇) Piano Cover 피아노 커버 - Pair Piano (128k)",
 	"테일즈위버 OST - Reminiscence - Yeon H (192k) (1)",
 	"테일즈위버-Ost---Second-Run-최고난이도-피아노-편곡--Second-Run-Extreme-Piano-Cover",
 	"테일즈위버-Talesweaver-Ost--Second-Run-Piano-Cover-피아노-커버",
