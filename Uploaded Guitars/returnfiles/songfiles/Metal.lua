@@ -342,6 +342,7 @@ return {
 	"Metallica - The Ecstasy Of Gold [MIDIfind.Com]",
 	"Metallica - The Four Horseman [MIDIfind.Com]",
 	"Metallica - The Four Horsemen James Hetfield",
+	"Metallica - The Four Horsemen Kirk Hammett",
 	"Metallica - The Shortest Straw [MIDIfind.Com]",
 	"Metallica - The Struggle Within [MIDIfind.Com]",
 	"Metallica - The Thing That Should Not Be (3) [MIDIfind.Com]",
