@@ -20,6 +20,7 @@ return {
 	"Korn - Chi",
 	"Korn - Falling Away From Me [MIDIfind.Com]",
 	"Korn - Freak On A Leash [MIDIfind.Com]",
+	"Korn - Let'S Get This Party Started",
 	"Korn-Did My Time",
 	"Korn-Shoots-Ladders",
 	"La Distancia Para Un Duelo",
