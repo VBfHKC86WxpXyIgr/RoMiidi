@@ -341,6 +341,7 @@ return {
 	"Metallica - The Day That Never Comes (13) [MIDIfind.Com]",
 	"Metallica - The Ecstasy Of Gold [MIDIfind.Com]",
 	"Metallica - The Four Horseman [MIDIfind.Com]",
+	"Metallica - The Four Horsemen James Hetfield",
 	"Metallica - The Shortest Straw [MIDIfind.Com]",
 	"Metallica - The Struggle Within [MIDIfind.Com]",
 	"Metallica - The Thing That Should Not Be (3) [MIDIfind.Com]",
