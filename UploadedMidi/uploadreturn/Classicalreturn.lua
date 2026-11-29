@@ -419,6 +419,7 @@ return {
 	"Winter Wind",
 	"Winter Wind ÉTude In A Minor, Op. 25, No. 11 - FréDéRic Chopin (Fixed)",
 	"Woke Up In Japan By Friqtao",
+	"X-COOL! · Tienanh109 · HDN · MC K3 (Piano Tutorial) - Anime Piano Tutorials (128k)",
 	"Yankeedoodle",
 	"Yeni-Qukeru-Yoru-Ni-Kakeru-Racing-Into-The-Night(BEST VERSION)",
 	"Yeni-Qukeruyoasobi-Marasy-Full-Ver(BEST VERSION)",
