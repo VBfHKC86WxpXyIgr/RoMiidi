@@ -4,6 +4,7 @@ return {
 	"[Embers Midi Blacker] RUSH E 5 (WITH 1,000,000 NOTES)",
 	"[Embers Midi Blacker] RUSH E 5 (WITH 1,000,000 NOTES) 2",
 	"[Embers Midi Blacker] RUSH E 5 (WITH 1000000 NOTES)",
+	"【Piano Cover】超好聽的BGM｜Ayasa - The Reason Why告白の夜告白之夜｜高還原純鋼琴版｜高音質附譜 - Nice Piano Sheets (128k)",
 	"💞...🪽부활(Boowhal) - Never Ending Story (Piano Cover) [가사LYRICS KOR] - Pianist Cho Younghoon／HOON TO-BE (192k)",
 	"007amanha Nuncamais2",
 	"170 CHOPIN Frederick Francois Ballade No 02 F Major Op 38",
