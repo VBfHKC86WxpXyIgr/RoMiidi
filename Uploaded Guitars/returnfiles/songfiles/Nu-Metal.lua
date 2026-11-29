@@ -16,6 +16,7 @@ return {
 	"Deftones-Rosemary-05-02-2026",
 	"Korn - Ball Tongue [MIDIfind.Com]",
 	"Korn - Blind",
+	"Korn - Blind (5) [MIDIfind.Com]",
 	"Korn - Chi",
 	"Korn - Falling Away From Me [MIDIfind.Com]",
 	"Korn - Freak On A Leash [MIDIfind.Com]",
