@@ -351,6 +351,7 @@ return {
 	"Metallica - The Struggle Within [MIDIfind.Com]",
 	"Metallica - The Thing That Should Not Be (3) [MIDIfind.Com]",
 	"Metallica - The Thing That Should Not Be [MIDIfind.Com]",
+	"Metallica - The Thing That Should Not Be Cliff Burton Bass",
 	"Metallica - The Thing That Should Not Be James Hetfield",
 	"Metallica - The Thing That Should Not Be Kirk Hammett",
 	"Metallica - The Unforgiven [MIDIfind.Com]",
