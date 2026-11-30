@@ -262,6 +262,7 @@ return {
 	"Metallica - Blackened (Songparts.Com)",
 	"Metallica - Blackened [MIDIfind.Com]",
 	"Metallica - Blackened Reversed (Intro) [MIDIfind.Com]",
+	"Metallica - Blitzkrieg",
 	"Metallica - Creeping Death (2) [MIDIfind.Com]",
 	"Metallica - Creeping Death Drums",
 	"Metallica - Damage, Inc. (Songparts.Com)",
