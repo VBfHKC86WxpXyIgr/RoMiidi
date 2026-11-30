@@ -257,6 +257,7 @@ return {
 	"Metallica - Blackened Kirk Hammett",
 	"Metallica - Blackened Reversed (Intro) [MIDIfind.Com]",
 	"Metallica - Blackened Solo Tutorial By Chris Zoupa [MIDIfind.Com]",
+	"Metallica - Blitzkrieg Cliff Burton Bass",
 	"Metallica - Blitzkrieg James Hetfield",
 	"Metallica - Blitzkrieg Kirk Hammett",
 	"Metallica - Creeping Death (2) [MIDIfind.Com]",
