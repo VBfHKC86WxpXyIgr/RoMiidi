@@ -13,6 +13,7 @@ return {
 	"Alice In Chains - Damm That River [MIDIfind.Com]",
 	"Alice In Chains - It Ain'T Like It [MIDIfind.Com]",
 	"Alice In Chains - Nutshell [MIDIfind.Com]",
+	"Alice In Chains - Nutshell Unplugged [MIDIfind.Com]",
 	"Alice In Chains - Rotten Apple (2)",
 	"Alice In Chains - Would(3) [MIDIfind.Com]",
 	"ALICE IN CHAINS.Nutshell",
