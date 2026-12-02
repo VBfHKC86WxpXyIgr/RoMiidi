@@ -356,6 +356,7 @@ return {
 	"Erased Ultra Max Proxx",
 	"Erased~",
 	"Erika",
+	"Erika By Pro Gamer941236",
 	"Erika.Mid",
 	"Estilo Horizonte Diamante X An Engimatic Encounter",
 	"Ethan Bortnick - Cut My Fingers Off Mhxa",
