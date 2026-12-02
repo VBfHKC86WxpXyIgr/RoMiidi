@@ -563,6 +563,7 @@ return {
 	"KJ V2",
 	"KOBO KANAERO - HELP!! Mhxa",
 	"Kokoronashi",
+	"Kurulus Osman Muzikleri Huzun ( Slowed And Reverb )",
 	"Là Anh",
 	"La Beirut Fairuz",
 	"La Beirut Fairuz2",
