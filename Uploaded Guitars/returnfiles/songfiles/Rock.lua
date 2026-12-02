@@ -10,6 +10,7 @@ return {
 	"Aerials - System Of A Down",
 	"Alesana-Annabel-Guitar Distorted-Drop-D",
 	"Alice In Chains - Damm That River [MIDIfind.Com]",
+	"Alice In Chains - Down In A Hole Unplugged [MIDIfind.Com]",
 	"Alice In Chains - It Ain'T Like It [MIDIfind.Com]",
 	"Alice In Chains - Man In A Box",
 	"Alice In Chains - Nutshell [MIDIfind.Com]",
