@@ -92,6 +92,7 @@ return {
 	"Kaun Tujhe",
 	"Kendrick Lamar - Luther - Solo - Ravel Falskhern",
 	"Khamoshiyan Midi (Jarzee Piano)",
+	"Kuruluş Osman",
 	"Light Lights Up Light",
 	"Like A Dog Chasing Car",
 	"Lily",
