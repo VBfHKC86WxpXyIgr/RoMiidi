@@ -157,6 +157,7 @@ return {
 	"Hot For Teacher",
 	"imagine-dragons-believer-drum-score",
 	"Jane! WIP",
+	"Kessoku Band - Seishun Complex (Drum)",
 	"Killers - Mr Brightside (Drum)",
 	"Killers - Mr Brightside [MIDIfind.Com]",
 	"Korn - Embrace",
