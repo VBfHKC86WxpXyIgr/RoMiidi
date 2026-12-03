@@ -49,6 +49,7 @@ return {
 	"Avenged Sevenfold - St James [MIDIfind.com]",
 	"Avenged Sevenfold - The Wicked End   WWW.MIDISFREE.COM",
 	"Avenged Sevenfold - This Means War [MIDIfind.com]",
+	"Avenged Sevenfold - Unholy Confessions (Songparts.Com)",
 	"Avenged Sevenfold - Until the End [MIDIfind.com]",
 	"Avenged Sevenfold - Warmness on the Soul [MIDIfind.com]",
 	"Avenged Sevenfold - Welcome to the Family",
