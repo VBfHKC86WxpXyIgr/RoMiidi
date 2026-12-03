@@ -310,6 +310,7 @@ return {
 	"Metallica - So What (2) [MIDIfind.Com]",
 	"Metallica - Some Kind Of Monster [MIDIfind.Com]",
 	"Metallica - Spit Out The Bone",
+	"Metallica - St Anger (Drum)",
 	"Metallica - St Anger [MIDIfind.Com]",
 	"Metallica - The Call Of Ktulu [MIDIfind.Com]",
 	"Metallica - The Four Horseman [MIDIfind.Com]",
