@@ -543,6 +543,7 @@ return {
 	"Vai Steve - For The Love Of God [MIDIfind.Com]",
 	"Valkyrie - Heavy Metal Brigade [MIDIfind.com]",
 	"Vega - Heavy Metal Religija [MIDIfind.com]",
+	"Waking The Cadaver - Human Chop Shop (Songparts.Com)",
 	"WASP - I Wanna Be Somebody (2) [MIDIfind.Com]",
 	"Whitechapel - Possession Drum Transcription [MIDIfind.Com]",
 	"Мастер - 2000 лет (Иуда) [MIDIfind.Com]",
