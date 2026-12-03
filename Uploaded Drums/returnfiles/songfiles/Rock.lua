@@ -157,6 +157,7 @@ return {
 	"Hoobastank - The Reason (Drum)",
 	"Hot For Teacher",
 	"imagine-dragons-believer-drum-score",
+	"Ishikinonaikranke",
 	"Jane! WIP",
 	"Kessoku Band - Seishun Complex (Drum)",
 	"Killers - Mr Brightside (Drum)",
