@@ -160,6 +160,7 @@ return {
 	"Kessoku Band - Seishun Complex (Drum)",
 	"Killers - Mr Brightside (Drum)",
 	"Killers - Mr Brightside [MIDIfind.Com]",
+	"Kiminozanshihabokunihuru",
 	"Korn - Embrace",
 	"KURBAN - Sari Cizmeli Mehmet Aga [MIDIfind.Com]",
 	"Kurt Cobain - And I Love Her Drums",
