@@ -59,6 +59,7 @@ return {
 	"Bush - Machinehead (Drum)",
 	"Bush - Swallowed (Drum)",
 	"Canned Heat - Going Up The Country",
+	"CARAVAN Whiplash Intro Solo DRUMS",
 	"Carnifex-Slit Wrist Savior-07-27-2026",
 	"CKY - 96 Quite Bitter Beings (Drum)",
 	"Coldplay - Clocks (Drum)",
