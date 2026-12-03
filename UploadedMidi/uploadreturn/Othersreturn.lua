@@ -618,6 +618,7 @@ return {
 	"Lucid Dreams",
 	"Lullaby",
 	"Lyin' 2 Me - Among Us Song 2026-09-10 15-39-14",
+	"Made In Japan",
 	"Magbalik",
 	"MãI MãI BêN Nhau",
 	"MAKING MY WAY",
