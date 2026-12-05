@@ -881,5 +881,6 @@ return {
 	"Wyw My Sweetie",
 	"Xtayalive Prod. 9lives VLH",
 	"Yara Yara Ya Phonk (BEST VERSION)",
+	"YrAudioTranscriberAIPiano Tutorial.Mp3",
 	"ใจสั่งมา",
 }
