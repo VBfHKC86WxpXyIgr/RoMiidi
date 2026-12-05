@@ -883,5 +883,6 @@ return {
 	"Yara Yara Ya Phonk (BEST VERSION)",
 	"Yr(Forge Roll Edit)",
 	"YrAudioTranscriberAIPiano Tutorial.Mp3",
+	"YyyrMasterTeclas",
 	"ใจสั่งมา",
 }
