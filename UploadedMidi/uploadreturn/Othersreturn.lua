@@ -885,6 +885,7 @@ return {
 	"YrAudioTranscriberAIPiano Tutorial.Mp3",
 	"Yrmanea.Mp3",
 	"Yrrework.Mp3",
+	"Yrsalvv.M",
 	"YyyrMasterTeclas",
 	"ใจสั่งมา",
 }
