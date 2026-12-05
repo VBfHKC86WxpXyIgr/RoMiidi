@@ -53,6 +53,7 @@ return {
 	"BAILE INoLVIDABLE - Bad Bunny",
 	"banh mi Khong",
 	"basic pitch transcription",
+	"Basic Pitch Transcription",
 	"Beanie",
 	"Beatles Let It Be",
 	"BEEPER FUNK",
