@@ -108,6 +108,7 @@ return {
 	"Wonderless",
 	"Wonderless2",
 	"XD",
+	"Yrrguitar",
 	"ZuZ",
 	"くびをつるほうほう",
 }
