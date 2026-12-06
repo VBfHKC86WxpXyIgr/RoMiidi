@@ -108,6 +108,7 @@ return {
 	"For-Whom-The-Bell-Tolls",
 	"Fortunate Son - Creedance Clearwater Revival-Drum Kit, Drums",
 	"Franz Ferdinand - Take Me Out [MIDIfind.Com]",
+	"Fried By Fluoride - Burn It Down",
 	"Girlfriend",
 	"Goo Goo Dolls - Iris (Drum)",
 	"Gorillaz - Clint Eastwood (Drum)",
