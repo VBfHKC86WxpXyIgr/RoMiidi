@@ -316,6 +316,7 @@ return {
 	"Silverchair - Freak (Drum)",
 	"Silverchair - Slave (Drum)",
 	"Skillet - Monster [MIDIfind.Com]",
+	"Sleeping With Sirens - If You Can'T Hang",
 	"Smells Like Teen Spirit - Drums",
 	"Soundgarden - Outshined WWW.MIDISFREE.COM",
 	"Stationsquare-Ts",
