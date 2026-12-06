@@ -81,6 +81,7 @@ return {
 	"Cancertid - Lifelover",
 	"Candlemass - Solitude [MIDIfind.Com]",
 	"Cemetary Gates",
+	"Cemetery Gates",
 	"Cemetery-Gates",
 	"Cemetery-Gates-Solo",
 	"Chris Doesn'T Like Noisecore",
