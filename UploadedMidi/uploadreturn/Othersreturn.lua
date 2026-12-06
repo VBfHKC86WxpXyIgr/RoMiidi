@@ -889,6 +889,7 @@ return {
 	"Yrnoone1",
 	"Yrrework.Mp3",
 	"Yrrguitar",
+	"Yrrjunior.Ch (Forge Roll Edit)",
 	"Yrrroque.Roque.Yuri",
 	"Yrrrotel.Cal.N.A",
 	"Yrrsozin.76",
