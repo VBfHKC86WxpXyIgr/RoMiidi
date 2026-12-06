@@ -210,6 +210,7 @@ return {
 	"Judas Priest - Turbo Lover [MIDIfind.Com]",
 	"Judas Priest - Victim Of Changes [MIDIfind.Com]",
 	"Judas Priest - Victim Of Changes Intro (Solo) [MIDIfind.Com]",
+	"Kaptan Kadavra - Tasikardi",
 	"KISS - Detroit Rock City",
 	"Kiss - Rock And Roll All Night",
 	"Kratze - Grausamkeit - Joel 12344",
