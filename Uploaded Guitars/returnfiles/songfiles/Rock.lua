@@ -18,6 +18,7 @@ return {
 	"Alice In Chains - Rotten Apple",
 	"Alice In Chains - Sludge Factory [MIDIfind.Com]",
 	"Alice In Chains - Would(3) [MIDIfind.Com]",
+	"Alice In Chains Would Bass",
 	"ALICE IN CHAINS.Rooster",
 	"ALICE IN CHAINS.Would",
 	"All-My-Loving-1",
