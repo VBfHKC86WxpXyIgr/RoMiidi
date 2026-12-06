@@ -118,6 +118,7 @@ return {
 	"Kobayashi San Chi No Maid Dragon ED - Ishukan Communication (TV Size) - ShinkoNetCavy",
 	"Kokoronashi",
 	"Kura Kura (Animenz Arr) [Yougensaki Remake] (WIP)",
+	"Kuroi Uta MIDI.Mid",
 	"Kyoko Kirigiri - Thick Of HiT Thick Of It X Thomas The Tank Engine",
 	"Last Surprise",
 	"Light'S Theme - Death Note",
