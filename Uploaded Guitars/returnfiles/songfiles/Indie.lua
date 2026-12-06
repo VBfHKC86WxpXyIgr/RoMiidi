@@ -26,6 +26,7 @@ return {
 	"Fornownoteever Baybeats 2",
 	"Fried By Flouride - Burn It Down Bass",
 	"Fried By Flouride - Burn It Down Lead Guitar",
+	"Fried By Flouride - Burn It Down Rhythm Guitar",
 	"Guitar 1 Teen Rebel LIVE V2",
 	"Guitar 2 Teen Rebel LIVE V2",
 	"Guitar 21 Motifs For Now Not Ever Baybeats",
