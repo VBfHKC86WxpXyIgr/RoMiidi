@@ -135,6 +135,7 @@ return {
 	"New Darling",
 	"Nezuko HalcyonMusic",
 	"NieR - Kaine Salvation",
+	"NieR - Song Of The Ancients Devola.Mid",
 	"No Game No Life - THIS GAME Mhxa Peak",
 	"Nothing Can Be Explained - Bleach",
 	"Omae Wa Mou Mhxa",
