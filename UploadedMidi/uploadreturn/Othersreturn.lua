@@ -893,6 +893,7 @@ return {
 	"Yrrsozin.76",
 	"Yrrtraaa87.77",
 	"Yrsalvv.M",
+	"Yrsovie",
 	"YyyrMasterTeclas",
 	"ใจสั่งมา",
 }
