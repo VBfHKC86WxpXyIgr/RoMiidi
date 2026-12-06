@@ -17,6 +17,7 @@ return {
 	"Alice In Chains - Man In A Box",
 	"Alice In Chains - Man In A Box (2) [MIDIfind.Com]",
 	"Alice In Chains - Nutshell [MIDIfind.Com]",
+	"Alice In Chains - Nutshell Unplugged [MIDIfind.Com] (1)",
 	"Alice In Chains - Rotten Apple",
 	"Alice In Chains - Sludge Factory [MIDIfind.Com]",
 	"Alice In Chains - Would(3) [MIDIfind.Com]",
