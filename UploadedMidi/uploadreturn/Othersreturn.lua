@@ -887,6 +887,7 @@ return {
 	"Yrmanea.Mp3",
 	"Yrnoone1",
 	"Yrrework.Mp3",
+	"Yrrguitar",
 	"Yrrroque.Roque.Yuri",
 	"Yrrrotel.Cal.N.A",
 	"Yrrsozin.76",
