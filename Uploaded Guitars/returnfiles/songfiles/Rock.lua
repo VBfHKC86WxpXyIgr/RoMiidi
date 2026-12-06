@@ -332,6 +332,7 @@ return {
 	"Skid Row - 18 And Life [MIDIfind.Com]",
 	"Skillet - Monster (2) [MIDIfind.Com]",
 	"Skillet - Monster [MIDIfind.Com]",
+	"Sleeping With Sirens - If You Can'T Hang Bass",
 	"Sleeping With Sirens - If You Can'T Hang Lead Guitar",
 	"Sleeping With Sirens - If You Can'T Hang Rhythm Guitar",
 	"Snow (Hey Oh!)",
