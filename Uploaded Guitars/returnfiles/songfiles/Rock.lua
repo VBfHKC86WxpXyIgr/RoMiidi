@@ -333,6 +333,7 @@ return {
 	"Skillet - Monster (2) [MIDIfind.Com]",
 	"Skillet - Monster [MIDIfind.Com]",
 	"Sleeping With Sirens - If You Can'T Hang Lead Guitar",
+	"Sleeping With Sirens - If You Can'T Hang Rhythm Guitar",
 	"Snow (Hey Oh!)",
 	"Soda Stereo - De Musica Ligera [MIDIfind.Com]",
 	"Soda Stereo - Musica Ligera Karaoplay.Com 1",
