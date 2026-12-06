@@ -60,6 +60,7 @@ return {
 	"Government Funding (Kane Pixels)",
 	"Gravity Falls",
 	"Gravity Falls - Main Theme",
+	"Gravity Falls (Midi)",
 	"Gulabi Aankhen",
 	"Halloween 2 Theme Song Remake",
 	"Halloween II",
