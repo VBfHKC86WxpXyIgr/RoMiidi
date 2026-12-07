@@ -4,6 +4,7 @@ return {
 	"Aerials(Fixed)",
 	"Coal Chamber - Loco [MIDIfind.Com]",
 	"Deftones - Be Quiet And Drive [MIDIfind.Com]",
+	"Deftones - Be Quiet And Drive Bass",
 	"Deftones - Be Quiet And Drive Rhythm Guitar",
 	"Deftones - Change In The House Of Flies [MIDIfind.Com]",
 	"Deftones - Engine Number (9) [MIDIfind.Com]",
