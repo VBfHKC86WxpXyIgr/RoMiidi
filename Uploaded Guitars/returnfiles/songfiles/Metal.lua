@@ -108,6 +108,7 @@ return {
 	"Decalius Lonliness Solo",
 	"Decease The Police(Full Version)",
 	"Deftones - Diamond Eyes Lead Guitar",
+	"Deftones - Diamond Eyes Rhythm Guitar",
 	"Deftones - Entombed",
 	"Deftones - Entombed Bass",
 	"Deftones - Entombed Lead Guitar",
