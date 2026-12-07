@@ -107,6 +107,7 @@ return {
 	"Death Pierce Me (Guitar)",
 	"Decalius Lonliness Solo",
 	"Decease The Police(Full Version)",
+	"Deftones - Diamond Eye Bass",
 	"Deftones - Diamond Eyes Lead Guitar",
 	"Deftones - Diamond Eyes Rhythm Guitar",
 	"Deftones - Entombed",
