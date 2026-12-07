@@ -7,6 +7,7 @@ return {
 	"europop drumplosion",
 	"Mac DeMarco - Chamber of Reflection",
 	"Michael Jackson - Thriller",
+	"Notion - The Rare Occasions Notion",
 	"Silverchair - Madman",
 	"ThankYouForTheVenom(2)",
 	"Yankee Doodle .Mid",
