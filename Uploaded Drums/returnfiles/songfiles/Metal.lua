@@ -103,6 +103,7 @@ return {
 	"Decease The Police(Full Version)",
 	"Deftones - 7 Words [MIDIfind.com]",
 	"Deftones - Around the Fur [MIDIfind.com]",
+	"Deftones - Be Quiet And Drive",
 	"Deftones - Entombed",
 	"Deftones - Knife Party (2) [MIDIfind.Com]",
 	"Deftones - Knife Prty",
