@@ -389,6 +389,7 @@ return {
 	"SenbonSakura LEAD Greed",
 	"SenbonSakura RTM Greed",
 	"Shape Of You",
+	"Shiloh Dynasty - Hesitations Karaoke Guitar Instrumental Converted By Jukeblocks",
 	"SHINING",
 	"Silly Fools -",
 	"Silly Fools - - Silly Fools Lyrics Audio",
