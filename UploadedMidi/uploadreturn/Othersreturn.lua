@@ -280,6 +280,7 @@ return {
 	"Để TôI ÔM Em BằNg Giai ĐIệU NàY X Có HẹN VớI Thanh XuâN",
 	"Dead Silence Theme",
 	"Decline",
+	"Deftones - Diamond Eyes Square Synth",
 	"Deftones - Entombed Synth",
 	"Deftones My Own Summer Shove It.Midi",
 	"đếN LúC Em ThứC TỉNh",
