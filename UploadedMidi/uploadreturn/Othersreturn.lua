@@ -879,6 +879,7 @@ return {
 	"The Beatles - Something Organ",
 	"The Beatles - Something Strings",
 	"Torial - Botsu 8 -The Last Dance Song",
+	"Travis Scott - Stargazing",
 	"Ttbf1",
 	"Unify",
 	"Untitled Mistfulplays Transcription",
