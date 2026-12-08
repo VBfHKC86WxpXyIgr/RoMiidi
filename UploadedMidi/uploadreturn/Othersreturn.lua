@@ -899,6 +899,7 @@ return {
 	"Yrsovie",
 	"Yrtrave.55",
 	"Yrtrave.55 2test",
+	"Yyrrsoviefinale",
 	"YyyrMasterTeclas",
 	"ใจสั่งมา",
 }
