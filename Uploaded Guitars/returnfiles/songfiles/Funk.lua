@@ -15,6 +15,7 @@ return {
 	"Get Proto Sorry (1)",
 	"Get Proto Trillium (1)",
 	"Kino - Pachka Sigaret",
+	"Last Resort - Papa Roach Only Guitar (Isolated) [X4hSmDXYE2A]-Edited",
 	"Last Resort - Papa Roach Only Guitar (Isolated) [X4hSmDXYE2A]-Edited (1)",
 	"Limp Bizkit - Take A Look Around [MIDIfind.Com]",
 	"Metallica-Enter-Sandman Midi",
