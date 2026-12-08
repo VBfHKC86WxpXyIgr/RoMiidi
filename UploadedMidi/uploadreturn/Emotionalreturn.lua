@@ -186,6 +186,7 @@ return {
 	"Hope - XXXTENTACION",
 	"Hotline Bling Billie Eilish(BEST VERSION)",
 	"House In Nebraska - Ethel Cain - Pianotify",
+	"Hozier - Take Me To Church",
 	"Hozier - Take Me To Church.Mid",
 	"Humiliation Mistful Crimson Morning",
 	"Hungarian Rhapsody (BEST VERSION)",
