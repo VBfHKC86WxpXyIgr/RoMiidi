@@ -111,6 +111,7 @@ return {
 	"Kickstart My Heart (2024 Remaster) (1)",
 	"Kino-Blood Type Rhythm",
 	"KURBAN - Yalan [MIDIfind.Com]",
+	"Last Resort - Papa Roach Only Guitar (Isolated) [X4hSmDXYE2A]-Edited",
 	"LastResort",
 	"Layla - Derek And The Dominos Ft Eric Clapton",
 	"Layla (Unplugged) - Eric Clapton",
