@@ -1,5 +1,6 @@
 -- Auto-updated by the Cloudflare Worker on upload/delete
 return {
+	"【FF14诗人双人】30年前，50年后-精卫",
 	"06.Metallica-Escape",
 	"10'S",
 	"25 Years - Pantera",
