@@ -39,6 +39,7 @@ return {
 	"BIG SHOT (PIANO COVER)",
 	"Blind Spots. C418",
 	"BLINDSPOTS (1)",
+	"BLOODY DEVASTATION - GRACE OST (Complex Version)",
 	"Blue Skies - Silent Partner (Guitar remix)",
 	"C418 - Blind Spots (From Minecraft Volume Beta) - Piano Tutorial",
 	"C418 - Mice on Venus",
