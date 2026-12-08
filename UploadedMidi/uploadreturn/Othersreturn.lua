@@ -888,6 +888,7 @@ return {
 	"Yrgoo36d6.Midi",
 	"Yrmanea.Mp3",
 	"Yrnoone1",
+	"Yrrcogiterrro",
 	"Yrrework.Mp3",
 	"Yrrguitar",
 	"Yrrjunior.Ch (Forge Roll Edit)",
