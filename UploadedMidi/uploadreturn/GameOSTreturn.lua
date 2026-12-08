@@ -34,6 +34,7 @@ return {
 	"Battle Against a True Hero (Undyne the Undying) (wip)",
 	"Battlefield Theme - Misc Computer Games (Piano Solo)",
 	"Bee - Groovydominoes52",
+	"Beethoven - Virus - Solo - Debra Vanhouten",
 	"Bendy And The Ink Machine - Build Our Machine",
 	"BIG SHOT (PIANO COVER)",
 	"Blind Spots. C418",
