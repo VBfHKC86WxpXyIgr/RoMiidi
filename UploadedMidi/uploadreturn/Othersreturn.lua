@@ -895,6 +895,7 @@ return {
 	"Yrrroque.Roque.Yuri",
 	"Yrrrotel.Cal.N.A",
 	"Yrrsozin.76",
+	"Yrrtomada.",
 	"Yrrtraaa87.77",
 	"Yrsalvv.M",
 	"Yrsovie",
