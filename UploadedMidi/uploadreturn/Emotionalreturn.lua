@@ -442,6 +442,7 @@ return {
 	"Selalu Ada Di Nadimu - From JUMBO - Fikram",
 	"Self Aware - Temper City (Piano)",
 	"Sesi Potret - Enau",
+	"Shiloh Dynasty - Hesitation",
 	"Shiro Sagisu - Soundscape To Ardor [MIDIfind.Com]",
 	"Show Me The Sky(BEST VERSION)",
 	"SHUCKS EPIC",
