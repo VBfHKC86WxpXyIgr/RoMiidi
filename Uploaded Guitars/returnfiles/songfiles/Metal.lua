@@ -220,6 +220,7 @@ return {
 	"KISS - Detroit Rock City",
 	"Kiss - Rock And Roll All Night",
 	"Kratze - Grausamkeit - Joel 12344",
+	"Last Resort - Papa Roach Only Guitar (Isolated) [X4hSmDXYE2A]",
 	"Lifelover - Androider [MIDIfind.Com]",
 	"Lifelover - Cancertid [MIDIfind.Com]",
 	"Lifelover - I Love To Hurt You (2) [MIDIfind.Com]",
