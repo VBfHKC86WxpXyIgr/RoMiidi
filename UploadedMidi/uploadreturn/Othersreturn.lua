@@ -758,6 +758,7 @@ return {
 	"O-Fortuna",
 	"OFFICIAL Roblox Bakon Theme Song",
 	"ÔI",
+	"Oka Uru - Anaganaga",
 	"Old Doll - Request Music Add Me - FikramGnteng",
 	"Old Doll - Soft Version- Fikram",
 	"Old Doll- Mad Father OST 14",
