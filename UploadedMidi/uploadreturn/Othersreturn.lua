@@ -313,6 +313,7 @@ return {
 	"DONTSTOPMENOW",
 	"Dozers Domain - Grace OST",
 	"Dracula Theme 320k",
+	"Drake, Lil Durk - Laugh Now Cry Later",
 	"Drowning Love - Chasing Kou Mhxa",
 	"Drowning Ultrapromax",
 	"Dù Cho TậN Thế",
