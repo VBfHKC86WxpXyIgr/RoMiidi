@@ -475,6 +475,7 @@ return {
 	"Hey Its Me Its Verity - Verity",
 	"Hicaz-Oyun-Havasi-Mandira",
 	"Hide And Seek - Ethan Bortnick (WIP)",
+	"Highest In The Room - Travis Scott",
 	"HIM - Gone With The Sin [MIDIfind.Com]",
 	"HIM - Join Me [MIDIfind.Com]",
 	"HINO DO CORINTHIANS",
