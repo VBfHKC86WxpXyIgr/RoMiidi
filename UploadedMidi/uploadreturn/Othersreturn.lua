@@ -448,6 +448,7 @@ return {
 	"Green Day - Jesus Of Suburbia Piano",
 	"Grisly Reminder",
 	"GTA San Andreas Theme Song",
+	"Gummi Bears Theme - Misc Cartoons",
 	"Gypsy Woman.Mid",
 	"Hababam",
 	"Haha Song Cm Base",
