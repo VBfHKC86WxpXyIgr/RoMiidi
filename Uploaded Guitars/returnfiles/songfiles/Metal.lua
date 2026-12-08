@@ -77,6 +77,7 @@ return {
 	"Burzum - Feeble Screams From Forests Unknown [MIDIfind.Com]",
 	"Burzum - Jesus Tod [MIDIfind.Com]",
 	"By-Demons-Be-Driven",
+	"C7aebd25-6b76-4ab7-Bcf8-3e618137ca96",
 	"Cacophony - Concerto (2) [MIDIfind.Com]",
 	"Cacophony - Speed Metal Symphony (2) [MIDIfind.Com]",
 	"Cancertid - Lifelover",
