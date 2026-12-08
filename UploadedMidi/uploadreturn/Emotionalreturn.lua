@@ -256,6 +256,7 @@ return {
 	"Kevin MacLeod - Blue Feather ",
 	"Kimagure-Romantic(HUMAN BEST VERSION)",
 	"Kimi-No-Na-Wa-Junno-Mingha-Sparkle-Theishter-Full-Sheets(BEST VERSION)",
+	"Kina - Can We Kiss Forever",
 	"King Von1",
 	"Kino Calm Night Piano (Instrumental Onlyhekill)",
 	"Kira - Drunk Text",
