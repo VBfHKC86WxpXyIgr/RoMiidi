@@ -10,6 +10,7 @@ return {
 	"ACDC - Thunderstruck (Drum)",
 	"ACDC - You Shook Me All Night Long (Drum)",
 	"AEROSMITH.Sweet Emotions",
+	"Alice In Chains - Again [MIDIfind.Com]",
 	"Alice In Chains - Damm That River [MIDIfind.Com]",
 	"Alice In Chains - Grind",
 	"Alice In Chains - It Ain'T Like It [MIDIfind.Com]",
