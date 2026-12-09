@@ -445,6 +445,7 @@ return {
 	"Pantera Cowboys From Hell Bass",
 	"Pantera Domination Bass",
 	"Pantera Floods Bass",
+	"Pantera Fucking Hostile Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
