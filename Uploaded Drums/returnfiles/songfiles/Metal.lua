@@ -508,6 +508,7 @@ return {
 	"System Of A Down - Prison Song (9) [MIDIfind.Com]",
 	"System Of A Down - Radio Video",
 	"System Of A Down - Spiders (Drum)",
+	"System Of A Down - Sugar",
 	"System Of A Down - Sugar [MIDIfind.Com]",
 	"System Of A Down - Suite Pee [MIDIfind.Com]",
 	"System Of A Down - Toxicity (Drum)",
