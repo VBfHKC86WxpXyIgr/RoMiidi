@@ -442,6 +442,7 @@ return {
 	"Pantera 5 Minutes Alone Bass",
 	"Pantera By Demons Be Driven Bass",
 	"Pantera Cemetery Gates Bass",
+	"Pantera Cowboys From Hell Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
