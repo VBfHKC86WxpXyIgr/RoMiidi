@@ -16,6 +16,7 @@ return {
 	"Alice In Chains - Nutshell Unplugged [MIDIfind.Com]",
 	"Alice In Chains - Rotten Apple (2)",
 	"Alice In Chains - Would(3) [MIDIfind.Com]",
+	"ALICE IN CHAINS.Brother",
 	"ALICE IN CHAINS.Nutshell",
 	"AllTheSmallThings",
 	"American Football - Never Meant (Remastered 2024) [OFFICIAL AUDIO] drums mixed",
