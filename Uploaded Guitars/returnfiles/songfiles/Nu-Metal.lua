@@ -61,6 +61,7 @@ return {
 	"System Of A Down - Chop Suey Serj Tankian",
 	"System Of A Down - Chop Suey Shavo Odadjian Bass",
 	"System Of A Down - Sugar [MIDIfind.Com]",
+	"System Of A Down - Sugar Daron Malakian",
 	"System Of A Down - Suite Pee [MIDIfind.Com]",
 	"System Of A Down - War (4) [MIDIfind.Com]",
 }
