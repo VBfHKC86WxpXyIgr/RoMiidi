@@ -903,6 +903,7 @@ return {
 	"Yrrjunior.Ch (Forge Roll Edit)",
 	"Yrrlife",
 	"Yrrmessa",
+	"Yrrreme",
 	"Yrrroque.Roque.Yuri",
 	"Yrrrotel.Cal.N.A",
 	"Yrrsozin.76",
