@@ -220,6 +220,7 @@ return {
 	"KISS - Detroit Rock City",
 	"Kiss - Rock And Roll All Night",
 	"Korn Blind Bass",
+	"Korn Got The Life Bass",
 	"Kratze - Grausamkeit - Joel 12344",
 	"Last Resort - Papa Roach Only Guitar (Isolated) [X4hSmDXYE2A]",
 	"Lifelover - Androider [MIDIfind.Com]",
