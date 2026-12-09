@@ -899,6 +899,7 @@ return {
 	"Yrrcov",
 	"Yrrework.Mp3",
 	"Yrrguitar",
+	"Yrrint",
 	"Yrrjunior.Ch (Forge Roll Edit)",
 	"Yrrlife",
 	"Yrrmessa",
