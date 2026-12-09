@@ -13,6 +13,7 @@ return {
 	"Alice In Chains - Damm That River [MIDIfind.Com]",
 	"Alice In Chains - Dirt [MIDIfind.Com]",
 	"Alice In Chains - Down In A Hole Unplugged [MIDIfind.Com]",
+	"Alice In Chains - Grind",
 	"Alice In Chains - It Ain'T Like It [MIDIfind.Com]",
 	"Alice In Chains - Man In A Box",
 	"Alice In Chains - Man In A Box (2) [MIDIfind.Com]",
