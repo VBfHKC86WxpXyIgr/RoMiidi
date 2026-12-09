@@ -98,6 +98,7 @@ return {
 	"The Beatles - Something George Harrison",
 	"The Beatles - Something John Lennon",
 	"The Beatles - Something Paul McCartney Bass",
+	"The Beatles - Taxman George Harrison",
 	"The Beatles - Taxman Paul McCartney Bass",
 	"The Beatles - While My Guitar Gently Weeps Bass",
 	"The Beatles - While My Guitar Gently Weeps Eric Clapton",
