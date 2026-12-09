@@ -446,6 +446,7 @@ return {
 	"Pantera Domination Bass",
 	"Pantera Floods Bass",
 	"Pantera Fucking Hostile Bass",
+	"Pantera Im Broken Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
