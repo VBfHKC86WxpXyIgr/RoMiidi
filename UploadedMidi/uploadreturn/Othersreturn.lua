@@ -892,6 +892,7 @@ return {
 	"Yr(Forge Roll Edit)",
 	"YrAudioTranscriberAIPiano Tutorial.Mp3",
 	"Yrgoo36d6.Midi",
+	"YrLightPiano Cover",
 	"Yrmanea.Mp3",
 	"Yrnoone1",
 	"Yrrcogiterrro",
