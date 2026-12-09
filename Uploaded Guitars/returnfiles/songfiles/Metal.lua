@@ -441,6 +441,7 @@ return {
 	"Pantera - Walk Overdub Guitar",
 	"Pantera 5 Minutes Alone Bass",
 	"Pantera By Demons Be Driven Bass",
+	"Pantera Cemetery Gates Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
