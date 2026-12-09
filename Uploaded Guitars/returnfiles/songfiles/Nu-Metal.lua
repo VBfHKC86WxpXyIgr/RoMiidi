@@ -52,6 +52,7 @@ return {
 	"Sweet Child O' Mine (Solo) - Guns N Roses",
 	"System Of A Down - Aerials [MIDIfind.Com]",
 	"System Of A Down - Atwa Daron Malakian",
+	"System Of A Down - Atwa Serj Tankian",
 	"System Of A Down - Boom! 2nd Guitar",
 	"System Of A Down - Boom! Daron Malakian",
 	"System Of A Down - Boom! Shavo Odadjian Bass",
