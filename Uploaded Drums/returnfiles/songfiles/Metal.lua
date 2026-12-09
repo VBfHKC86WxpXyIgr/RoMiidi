@@ -496,6 +496,7 @@ return {
 	"System Of A Down - Boom!",
 	"System Of A Down - BYOB (Drum)",
 	"System Of A Down - Chic 'N' Stu (Drum)",
+	"System Of A Down - Chop Suey",
 	"System Of A Down - Chop Suey! (Drum)",
 	"System Of A Down - Chop Suey! [MIDIfind.Com]",
 	"System Of A Down - Fuck The System (Drum)",
