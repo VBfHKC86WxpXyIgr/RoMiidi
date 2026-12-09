@@ -443,6 +443,7 @@ return {
 	"Pantera By Demons Be Driven Bass",
 	"Pantera Cemetery Gates Bass",
 	"Pantera Cowboys From Hell Bass",
+	"Pantera Domination Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
