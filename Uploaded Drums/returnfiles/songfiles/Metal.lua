@@ -491,6 +491,7 @@ return {
 	"Superjoint Ritual - Waiting For The Turning Point (Songparts.Com)",
 	"System Of A Down - 36 (Drum)",
 	"System Of A Down - Aerials [MIDIfind.Com]",
+	"System Of A Down - Atwa",
 	"System Of A Down - ATWA (Drum)",
 	"System Of A Down - B.Y.O.B. [MIDIfind.Com]",
 	"System Of A Down - Boom!",
