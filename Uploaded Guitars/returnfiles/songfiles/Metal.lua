@@ -440,6 +440,7 @@ return {
 	"Pantera - Walk Guitar",
 	"Pantera - Walk Overdub Guitar",
 	"Pantera 5 Minutes Alone Bass",
+	"Pantera By Demons Be Driven Bass",
 	"Pantera-Hollow",
 	"People = Shit - Slipknot",
 	"Phobophile",
