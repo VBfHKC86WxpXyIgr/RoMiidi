@@ -133,6 +133,7 @@ return {
 	"Michael%20Jackson%20-%20Beat%20It",
 	"Misc Covers-Steel Ball Run Teaser Trailer",
 	"Muse - Hysteria [MIDIfind.Com]",
+	"Muse - Hysteria Bass",
 	"My Chemical Romance - Bury Me In Black Frank Iero",
 	"My Chemical Romance - Bury Me In Black Mikey Way Bass",
 	"My Chemical Romance - Bury Me In Black Ray Toro",
