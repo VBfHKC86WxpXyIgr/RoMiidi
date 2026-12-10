@@ -271,6 +271,7 @@ return {
 	"Metallica - Damage, Inc. (Songparts.Com)",
 	"Metallica - Disposable Heroes (Songparts.Com)",
 	"Metallica - Disposable Heroes [MIDIfind.Com]",
+	"Metallica - Dyers Eve",
 	"Metallica - Dyers Eve (Songparts.Com)",
 	"Metallica - Dyers Eve (Songparts.Com) (1)",
 	"Metallica - Dyers Eve [MIDIfind.Com]",
