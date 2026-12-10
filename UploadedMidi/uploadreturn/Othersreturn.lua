@@ -892,6 +892,7 @@ return {
 	"Untitled Mistfulplays Transcription",
 	"Vechera - Rauf & Faik [Sad Piano Version]",
 	"Vechera Rauf&Faik Pro",
+	"WIGGLECORE",
 	"Wyw My Sweetie",
 	"Xtayalive Prod. 9lives VLH",
 	"Yara Yara Ya Phonk (BEST VERSION)",
