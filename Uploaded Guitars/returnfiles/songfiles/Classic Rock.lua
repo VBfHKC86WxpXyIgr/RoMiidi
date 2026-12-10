@@ -50,6 +50,7 @@ return {
 	"Goo Goo Dolls-Iris",
 	"Guns N Roses - Sweet Child O Mine",
 	"Hava Nagila A Z Idelsohn",
+	"Heartbreaker Solo By ZFOPLJ BIGGEST UPLOADED SONG MIDI",
 	"Hendrix Jimi - Voodoo Child Slight Return Woodstock [MIDIfind.Com]",
 	"Il Vento D'Oro (The Golden Wind) Giorno'S Theme - JoJo'S Bizarre Adventures",
 	"Iron Maiden - Iron Maiden [MIDIfind.Com]",
