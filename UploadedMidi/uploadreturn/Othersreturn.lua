@@ -874,6 +874,7 @@ return {
 	"Smg4 Outro Song 1636606 1.Mid",
 	"Solace - Txmy",
 	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
+	"Sparta Remix",
 	"TalesWeaver OST - Second Run Mhxa",
 	"Tau",
 	"TAU 100 LAYOUT",
