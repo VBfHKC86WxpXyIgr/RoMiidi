@@ -303,6 +303,7 @@ return {
 	"Metallica - My Apocalypse [MIDIfind.Com]",
 	"Metallica - No Remorse [MIDIfind.Com]",
 	"Metallica - Of Wolf And Man",
+	"Metallica - One",
 	"Metallica - One (Drum)",
 	"Metallica - One [MIDIfind.Com]",
 	"Metallica - Phantom Lord [MIDIfind.Com]",
