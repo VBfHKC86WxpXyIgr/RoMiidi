@@ -503,6 +503,7 @@ return {
 	"Symphony X - Sea Of Lies First Part",
 	"System Of A Down - B.Y.O.B. [MIDIfind.Com]",
 	"System Of A Down - Byob Daron Malakian",
+	"System Of A Down - Byob Shavo Odadjian Bass",
 	"System Of A Down - Lonely Day [MIDIfind.Com]",
 	"System Of A Down - Radio Video Clean Guitar",
 	"System Of A Down - Radio Video Daron Malakian",
