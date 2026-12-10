@@ -884,6 +884,7 @@ return {
 	"The Beatles - Love You To Sitar",
 	"The Beatles - Something Organ",
 	"The Beatles - Something Strings",
+	"The Shop From Pikuniku",
 	"Torial - Botsu 8 -The Last Dance Song",
 	"Travis Scott - Stargazing",
 	"Ttbf1",
