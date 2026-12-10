@@ -279,6 +279,7 @@ return {
 	"Metallica - Damage Inc [MIDIfind.Com]",
 	"Metallica - Disposable Heroes [MIDIfind.Com]",
 	"Metallica - Dyers Eve [MIDIfind.Com]",
+	"Metallica - Dyers Eve James Hetfield",
 	"Metallica - Enter Sandman [MIDIfind.Com]",
 	"Metallica - Enter Sandman Better (Bass) [MIDIfind.Com]",
 	"Metallica - Enter Sandman James Hetfield",
