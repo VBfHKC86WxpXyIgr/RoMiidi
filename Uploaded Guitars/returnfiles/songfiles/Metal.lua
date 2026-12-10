@@ -281,6 +281,7 @@ return {
 	"Metallica - Dyers Eve [MIDIfind.Com]",
 	"Metallica - Enter Sandman [MIDIfind.Com]",
 	"Metallica - Enter Sandman Better (Bass) [MIDIfind.Com]",
+	"Metallica - Enter Sandman James Hetfield",
 	"Metallica - Eye Of The Beholder [MIDIfind.Com]",
 	"Metallica - Fade To Black [MIDIfind.Com]",
 	"Metallica - Fade To Black Bass",
