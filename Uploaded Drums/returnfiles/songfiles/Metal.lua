@@ -340,6 +340,7 @@ return {
 	"Metallica - Whiplash [MIDIfind.Com]",
 	"Metallica - Whiskey In The Jar [MIDIfind.Com]",
 	"Metallica-Enter-Sandman midi",
+	"METALLICA.One",
 	"Morbid Angel - At One With Nothing (Songparts.Com)",
 	"Morbid Angel - Dominate (Songparts.Com)",
 	"Motorhead - Ace Of Spades (Drum)",
