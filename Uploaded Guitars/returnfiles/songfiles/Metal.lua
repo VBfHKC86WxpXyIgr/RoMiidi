@@ -315,6 +315,7 @@ return {
 	"Metallica - Last Caress (2) [MIDIfind.Com]",
 	"Metallica - Leper Messiah [MIDIfind.Com]",
 	"Metallica - Leper Messiah James Hetfield",
+	"Metallica - Leper Messiah Kirk Hammett",
 	"Metallica - Lux ÆTerna",
 	"Metallica - Master Of Puppets",
 	"Metallica - Master Of Puppets (17) [MIDIfind.Com]",
