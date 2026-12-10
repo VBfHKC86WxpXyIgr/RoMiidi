@@ -290,6 +290,7 @@ return {
 	"Metallica - If Darkness Had A Son",
 	"Metallica - Jump In The Fire",
 	"Metallica - Last Caress (2) [MIDIfind.Com]",
+	"Metallica - Leper Messiah",
 	"Metallica - Lux ÆTerna (Songparts.Com)",
 	"Metallica - Master Of Puppets",
 	"Metallica - Master Of Puppets (22) [MIDIfind.Com]",
