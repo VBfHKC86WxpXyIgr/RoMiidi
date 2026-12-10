@@ -923,5 +923,6 @@ return {
 	"Yrtrave.55 2test",
 	"Yyrrsoviefinale",
 	"YyyrMasterTeclas",
+	"Весёлая мелодия (Лунтик и его друзья)",
 	"ใจสั่งมา",
 }
