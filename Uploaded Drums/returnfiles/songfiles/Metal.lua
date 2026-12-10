@@ -274,6 +274,7 @@ return {
 	"Metallica - Dyers Eve (Songparts.Com)",
 	"Metallica - Dyers Eve (Songparts.Com) (1)",
 	"Metallica - Dyers Eve [MIDIfind.Com]",
+	"Metallica - Enter Sandman Drums",
 	"Metallica - Fade To Black [MIDIfind.Com]",
 	"Metallica - Fade To Black Drums",
 	"Metallica - Fight Fire With Fire",
