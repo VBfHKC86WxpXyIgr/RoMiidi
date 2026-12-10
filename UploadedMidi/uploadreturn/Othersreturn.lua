@@ -877,6 +877,7 @@ return {
 	"TalesWeaver OST - Second Run Mhxa",
 	"Tau",
 	"TAU 100 LAYOUT",
+	"Tau 2 Deblacked",
 	"Teh Hijau Tulus Converted By Jukeblocks",
 	"The Beatles - Love You To Sitar",
 	"The Beatles - Something Organ",
