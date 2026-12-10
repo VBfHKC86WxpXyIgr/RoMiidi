@@ -227,6 +227,7 @@ return {
 	"The Battle Cats - Cosmos Battle 3",
 	"The Death Of Gods Will (MIDI)",
 	"The Entertainer - Scott Joplin ",
+	"The Final Strategy Piano",
 	"THE FINAL STRATEGY(MP3 160K)-Edited",
 	"The Fire Is Gone (ULTRAKILL)",
 	"The Great Strategy By Badliz KSB",
