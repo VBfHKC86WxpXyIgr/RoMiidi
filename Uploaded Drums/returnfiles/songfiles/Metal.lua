@@ -422,6 +422,7 @@ return {
 	"Ratt - Round And Round [MIDIfind.Com]",
 	"Revenga",
 	"Rings Of Saturn - Godless Times [MIDIfind.Com]",
+	"Rings Of Saturn Inadequate Drums",
 	"School - Nirvana School - Nirvana",
 	"Scorpions - No One Like You (2) [MIDIfind.Com]",
 	"Scorpions - Rock You Like A Hurricane [MIDIfind.Com]",
