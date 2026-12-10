@@ -893,6 +893,7 @@ return {
 	"Wyw My Sweetie",
 	"Xtayalive Prod. 9lives VLH",
 	"Yara Yara Ya Phonk (BEST VERSION)",
+	"Yomi Yori Kikoyu, Koukoku No Hi To Honoo No Shoujo",
 	"Yr(Forge Roll Edit)",
 	"YrAudioTranscriberAIPiano Tutorial.Mp3",
 	"Yrgoo36d6.Midi",
