@@ -314,6 +314,7 @@ return {
 	"Metallica - Jump In The Fire Kirk Hammett",
 	"Metallica - Last Caress (2) [MIDIfind.Com]",
 	"Metallica - Leper Messiah [MIDIfind.Com]",
+	"Metallica - Leper Messiah James Hetfield",
 	"Metallica - Lux ÆTerna",
 	"Metallica - Master Of Puppets",
 	"Metallica - Master Of Puppets (17) [MIDIfind.Com]",
