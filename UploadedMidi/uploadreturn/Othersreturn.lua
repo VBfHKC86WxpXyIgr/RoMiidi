@@ -875,6 +875,7 @@ return {
 	"Solace - Txmy",
 	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
 	"Sparta Remix",
+	"Speed Of Link",
 	"TalesWeaver OST - Second Run Mhxa",
 	"Tau",
 	"TAU 100 LAYOUT",
