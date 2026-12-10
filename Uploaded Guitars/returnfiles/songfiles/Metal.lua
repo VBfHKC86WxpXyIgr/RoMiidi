@@ -345,6 +345,7 @@ return {
 	"Metallica - One",
 	"Metallica - One (Solo)",
 	"Metallica - One [MIDIfind.Com]",
+	"Metallica - One James Hetfield",
 	"Metallica - One Solo Played By David Escobar [MIDIfind.Com]",
 	"Metallica - Orion (Bass Riff) [MIDIfind.Com]",
 	"Metallica - Orion (Bass Solo) [MIDIfind.Com]",
