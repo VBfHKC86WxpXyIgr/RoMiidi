@@ -389,6 +389,7 @@ return {
 	"Metallica - Whiplash [MIDIfind.Com]",
 	"Metallica Seek And Destroy James Hetfield",
 	"Metallica Spit Out The Bone",
+	"METALLICA.One",
 	"Michael Jackson - Thriller",
 	"Michael-In-Reign",
 	"Midnight Queen - Sarcofago",
