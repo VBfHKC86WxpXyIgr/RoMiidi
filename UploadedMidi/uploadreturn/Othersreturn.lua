@@ -12,6 +12,7 @@ return {
 	"[Black MIDI] Haha Song DEATH SUSCHI MODE (2)",
 	"[Black MIDI] RUSH E CURSED REMIX",
 	"[DPSP] Aragami - Xi",
+	"[Plm] Psi The Song With 12.566 Million Notes (Audio)",
 	"[TwTwTw]Blue Zenith",
 	"【黑乐谱】Voyage 2",
 	"【黑乐谱】千年幻想乡 ~ History Of The Moon",
