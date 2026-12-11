@@ -56,6 +56,7 @@ return {
 	"Iron Maiden - Iron Maiden [MIDIfind.Com]",
 	"Jerryc - Canon Rock Lead Guitar [MIDIfind.Com]",
 	"Jpp 114-Crazy Train (Solo Only)-01-17-2026",
+	"Lady Gaga - Bad Romance Metal Cover [MIDIfind.Com]",
 	"Last Rites Loved To Deth - Megadeth Last Rites Loved To Deth - Megadeth (Demo)",
 	"LastResort",
 	"Let It Happen - Tame Impala",
