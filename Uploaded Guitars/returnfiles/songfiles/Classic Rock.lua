@@ -87,6 +87,7 @@ return {
 	"Red Hot Chili Peppers - Snow Hey Oh [MIDIfind.Com]",
 	"Santana Carlos - Smooth [MIDIfind.Com]",
 	"Shiki No Uta (1)",
+	"Skillet - Monster [MIDIfind.Com]",
 	"Soundgarden - Outshined [MIDIfind.Com]",
 	"Soundgarden - Outshined WWW.MIDISFREE.COM",
 	"Stationsquare-Ts",
