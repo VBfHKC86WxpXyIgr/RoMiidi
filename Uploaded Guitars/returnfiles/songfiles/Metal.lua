@@ -278,6 +278,7 @@ return {
 	"Metallica - Creeping Death Kirk Hammett",
 	"Metallica - Damage Inc [MIDIfind.Com]",
 	"Metallica - Disposable Heroes [MIDIfind.Com]",
+	"Metallica - Disposable Heroes James Hetfield",
 	"Metallica - Dyers Eve [MIDIfind.Com]",
 	"Metallica - Dyers Eve James Hetfield",
 	"Metallica - Dyers Eve Jason Newsted Bass",
