@@ -281,6 +281,7 @@ return {
 	"Panic! At The Disco - I Write Sins Not Tragedies Bass",
 	"Panic! At The Disco - I Write Sins Not Tragedies Guitar",
 	"Panic! At The Disco - I Write Sins Not Tragedies Pizzicato Strings",
+	"Papa Roach - Last Resort Guitar Only",
 	"Paramore - Misery Business [MIDIfind.Com]",
 	"Pearl Jam - Black (2) [MIDIfind.Com]",
 	"Pearl Jam - Black [MIDIfind.Com]",
