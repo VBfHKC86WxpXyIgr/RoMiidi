@@ -341,6 +341,7 @@ return {
 	"Metallica - Whiplash (Songparts.Com)",
 	"Metallica - Whiplash [MIDIfind.Com]",
 	"Metallica - Whiskey In The Jar [MIDIfind.Com]",
+	"METALLICA Master Of Puppets11",
 	"Metallica-Enter-Sandman midi",
 	"METALLICA.One",
 	"Morbid Angel - At One With Nothing (Songparts.Com)",
