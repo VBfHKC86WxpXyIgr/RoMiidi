@@ -72,6 +72,7 @@ return {
 	"My Hero - Foo Fighters (1)",
 	"Norwegian-Wood-1",
 	"Pantera - Floods (3) [MIDIfind.Com]",
+	"Papa Roach - Last Resort (2) [MIDIfind.Com]",
 	"Paperback Writer",
 	"Paradise City WIP FL Studio",
 	"PAUSE",
