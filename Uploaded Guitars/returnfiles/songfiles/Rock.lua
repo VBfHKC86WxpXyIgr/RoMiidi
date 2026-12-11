@@ -172,6 +172,7 @@ return {
 	"My Chemical Romance - It'S Not A Fashion Statement, It'S A Deathwish Mikey Way Bass",
 	"My Chemical Romance - It'S Not A Fashion Statement, It'S A Deathwish Ray Toro",
 	"My Chemical Romance - Na Na Na [MIDIfind.Com]",
+	"My Chemical Romance - Na Na Na Frank​ Iero",
 	"My Chemical Romance - Na Na Na Ray Toro",
 	"My Chemical Romance - Our Lady Of Sorrows Frank Iero",
 	"My Chemical Romance - Our Lady Of Sorrows Mikey Way Bass",
