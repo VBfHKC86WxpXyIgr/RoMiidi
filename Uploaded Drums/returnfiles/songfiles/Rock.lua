@@ -202,6 +202,7 @@ return {
 	"My Chemical Romance - I'M Not Okay (I Promise)",
 	"My Chemical Romance - I'M Not Okay I Promise [MIDIfind.Com]",
 	"My Chemical Romance - It'S Not A Fashion Statement, It'S A Deathwish",
+	"My Chemical Romance - Na Na Na",
 	"My Chemical Romance - Na Na Na [MIDIfind.Com]",
 	"My Chemical Romance - Our Lady Of Sorrows",
 	"My Chemical Romance - Thank You For The Venom [MIDIfind.Com]",
