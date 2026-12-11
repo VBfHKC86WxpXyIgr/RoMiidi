@@ -213,6 +213,7 @@ return {
 	"Nirvana - Aneurysm [MIDIfind.Com]",
 	"Nirvana - Been A Son (2) [MIDIfind.Com]",
 	"Nirvana - Blew (2) [MIDIfind.Com]",
+	"Nirvana - Blew Bass",
 	"Nirvana - Blew Guitar",
 	"Nirvana - Breed (2) [MIDIfind.Com]",
 	"Nirvana - Breed Bass",
