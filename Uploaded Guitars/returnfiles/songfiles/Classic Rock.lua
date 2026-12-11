@@ -70,6 +70,7 @@ return {
 	"MICHAEL JACKSON - Come Together",
 	"Molotov - Frijolero",
 	"Mr. Big-Just Take My Heart-07-26-2026",
+	"Muse - Hysteria (2) [MIDIfind.Com]",
 	"Muse - Hysteria [MIDIfind.Com]",
 	"My Hero - Foo Fighters",
 	"My Hero - Foo Fighters (1)",
