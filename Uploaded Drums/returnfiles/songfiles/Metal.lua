@@ -523,6 +523,7 @@ return {
 	"System Of A Down - Suite Pee [MIDIfind.Com]",
 	"System Of A Down - Toxicity (Drum)",
 	"System Of A Down - Vicinity Of Obscenity (Drum)",
+	"System Of A Down - War",
 	"System Of A Down - War (4) [MIDIfind.Com]",
 	"Tahrip - Daragaci",
 	"Technical Death Metal Drum Track 400 BPM Drums Only Backing Track (Online-Audio-Converter.Com)",
