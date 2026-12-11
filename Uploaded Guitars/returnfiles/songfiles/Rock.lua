@@ -242,6 +242,7 @@ return {
 	"Nirvana - Lounge Act Guitar",
 	"Nirvana - Mexican Seafood [MIDIfind.Com]",
 	"Nirvana - Milk It [MIDIfind.Com]",
+	"Nirvana - Mr. Moustache Guitar",
 	"Nirvana - Nirvana Lithium Live MTV Vma 1992 [MIDIfind.Com]",
 	"Nirvana - On A Plain (2) [MIDIfind.Com]",
 	"Nirvana - Opinion [MIDIfind.Com]",
