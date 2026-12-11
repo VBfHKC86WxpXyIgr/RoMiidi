@@ -11,6 +11,7 @@ return {
 	"Heart-Shaped Box",
 	"Just The Two Of Us.",
 	"Just The Two Of Us.Mid (1)",
+	"Kuala - Popstar Instrumental - Original Kbps Converted By Jukeblocks",
 	"Lithium - Nirvana",
 	"Misirlou.Mid",
 	"One Last Breath",
