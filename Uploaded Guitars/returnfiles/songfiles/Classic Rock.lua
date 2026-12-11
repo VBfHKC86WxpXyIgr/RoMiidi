@@ -72,6 +72,7 @@ return {
 	"Mr. Big-Just Take My Heart-07-26-2026",
 	"Muse - Hysteria (2) [MIDIfind.Com]",
 	"Muse - Hysteria [MIDIfind.Com]",
+	"Muse - Hysteria Studio Version [MIDIfind.Com]",
 	"My Hero - Foo Fighters",
 	"My Hero - Foo Fighters (1)",
 	"Norwegian-Wood-1",
