@@ -19,6 +19,7 @@ return {
 	"Bad Style",
 	"Basic Pitch Transcription",
 	"Bazzi - Mine - Solo - Ravel Falskhern",
+	"Beastars Opening 1 (Wild Side) Unextended",
 	"Beauty-And-The-Beast-(From-'Beauty-And-The-Beast')",
 	"Billie Eilish - Wildflower - Solo - Skynyrd Fraefolgwyn",
 	"Billie Eilish - WILDFLOWER (In The Key Of A Major).30-Sec-Sample.MIDISTAX.COM",
