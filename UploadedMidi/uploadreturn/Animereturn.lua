@@ -123,6 +123,7 @@ return {
 	"Last Surprise",
 	"Light'S Theme - Death Note",
 	"Looping The Rooms - Rusino",
+	"Looping The Rooms (FULL Piano)",
 	"Maid In Dragon",
 	"Manazashi Wa Hikari Tatsuya Kitani The Fragrant Flower Blooms With Dignity OP 1784992924078",
 	"Mermaid Rhapsody – v3rmillionkyo",
