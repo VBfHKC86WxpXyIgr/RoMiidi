@@ -441,6 +441,7 @@ return {
 	"Seasons-In-The-Sun-Terry-Jacks-Ballad-Piano-Level-4 1",
 	"Selalu Ada Di Nadimu - From JUMBO - Fikram",
 	"Self Aware - Temper City (Piano)",
+	"Serenade Of Red Moon Of Adulthood",
 	"Sesi Potret - Enau",
 	"Shiloh Dynasty - Hesitation",
 	"Shiro Sagisu - Soundscape To Ardor [MIDIfind.Com]",
