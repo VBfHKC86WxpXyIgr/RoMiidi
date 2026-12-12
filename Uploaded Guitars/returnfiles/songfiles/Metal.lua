@@ -239,6 +239,7 @@ return {
 	"Mayhem - Freezing Moon [MIDIfind.Com]",
 	"Mayhem - Necrolust [MIDIfind.Com]",
 	"Megadeth - Devils Island [MIDIfind.Com]",
+	"Megadeth - Devils Island Bass",
 	"Megadeth - Hanger 18",
 	"Megadeth - High Speed Dirt [MIDIfind.Com]",
 	"Megadeth - Holy Wars The Punishment Due",
