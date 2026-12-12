@@ -868,6 +868,7 @@ return {
 	"Rush E No Muted Note",
 	"RUSH E SMBs Version Pre-Remaster",
 	"Rush Eb",
+	"RUSH Eb 2",
 	"Rush Z 3X9-2",
 	"SHUCKS BUT THE SCALES ARE MORE DIFFICULT",
 	"SHUCKS BUT THE SCALES ARE MUCH MORE DIFFICULT",
