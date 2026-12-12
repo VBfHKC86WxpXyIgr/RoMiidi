@@ -377,6 +377,7 @@ return {
 	"Metallica - The Four Horsemen James Hetfield",
 	"Metallica - The Four Horsemen Kirk Hammett",
 	"Metallica - The God That Failed James​ Hetfield",
+	"Metallica - The God That Failed Jason​ Newsted Bass",
 	"Metallica - The God That Failed Kirk Hammett",
 	"Metallica - The Shortest Straw [MIDIfind.Com]",
 	"Metallica - The Struggle Within [MIDIfind.Com]",
