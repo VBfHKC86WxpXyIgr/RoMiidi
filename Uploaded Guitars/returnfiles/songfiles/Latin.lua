@@ -3,6 +3,7 @@ return {
 	"Despacito",
 	"Desperado - Antonio Banderas - Cancion Del Mariachi",
 	"Desvelado By Bobby Pulido",
+	"Ebrio-De-Amor---Efecto-Elegante---Requinto-Acordes-TABS-Tutorial-Guitarra",
 	"La Resaka By Supermerk2",
 	"Los Prisioneros - Tren Al Sur (Karaoplay.Com)",
 	"Misc Covers-Beretta By El De Las R'S.-07-04-2026",
