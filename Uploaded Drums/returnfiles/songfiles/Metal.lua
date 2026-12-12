@@ -325,6 +325,7 @@ return {
 	"Metallica - The Four Horseman [MIDIfind.Com]",
 	"Metallica - The Four Horsemen",
 	"Metallica - The Frayed Ends Of Sanity (Songparts.Com)",
+	"Metallica - The God That Failed",
 	"Metallica - The New Song (Death Is Not The End)",
 	"Metallica - The Shortest Straw (Songparts.Com)",
 	"Metallica - The Struggle Within (Songparts.Com)",
