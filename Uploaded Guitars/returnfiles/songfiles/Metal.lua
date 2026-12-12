@@ -250,6 +250,7 @@ return {
 	"Megadeth - Symphony Of Destruction [MIDIfind.Com]",
 	"Megadeth - The Conjuring [MIDIfind.Com]",
 	"Megadeth - The Conjuring Lead Guitar",
+	"Megadeth - The Conjuring Rhythm Guitar",
 	"Megadeth - Tornado Of Souls (2) [MIDIfind.Com]",
 	"Megadeth - Tornado Of Souls (Solo) [MIDIfind.Com]",
 	"Megadeth - Tornado Of Souls [MIDIfind.Com]",
