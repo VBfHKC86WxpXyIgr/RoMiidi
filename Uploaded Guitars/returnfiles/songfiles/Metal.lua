@@ -240,6 +240,7 @@ return {
 	"Mayhem - Necrolust [MIDIfind.Com]",
 	"Megadeth - Devils Island [MIDIfind.Com]",
 	"Megadeth - Devils Island Bass",
+	"Megadeth - Devils Island Lead Guitar",
 	"Megadeth - Devils Island Rhythm Guitar",
 	"Megadeth - Hanger 18",
 	"Megadeth - High Speed Dirt [MIDIfind.Com]",
