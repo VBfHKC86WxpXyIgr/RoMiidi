@@ -39,6 +39,7 @@ return {
 	"Linkin Park - Numb [MIDIfind.Com]",
 	"Linkin Park - One Step Closer [MIDIfind.Com]",
 	"Linkin Park - Papercut [MIDIfind.Com]",
+	"Manga - We Could Be The Same [MIDIfind.Com]",
 	"Metallica - So What [MIDIfind.Com]",
 	"Nervepitch-Torn Apart-06-09-2026",
 	"One More Light",
