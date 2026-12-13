@@ -244,6 +244,7 @@ return {
 	"Megadeth - Devils Island Rhythm Guitar",
 	"Megadeth - Hanger 18",
 	"Megadeth - High Speed Dirt [MIDIfind.Com]",
+	"Megadeth - Holy Wars Bass",
 	"Megadeth - Holy Wars Lead Guitar",
 	"Megadeth - Holy Wars Rhythm Guitar",
 	"Megadeth - Holy Wars The Punishment Due",
