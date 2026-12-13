@@ -331,6 +331,7 @@ return {
 	"Misty Piano Solo (Beginner)",
 	"Moayad Aljabal - Finding Myself",
 	"Moments Olexandr Ignatov(BEST VERSION)",
+	"Money Money Money - ABBA(BEST VERSION)",
 	"Monsieur Perine - Nuestra CancióN",
 	"Moon River (BEST HARD VERSION)",
 	"MOON RIVER(BEST VERSION)",
