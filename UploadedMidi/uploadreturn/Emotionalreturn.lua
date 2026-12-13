@@ -176,6 +176,7 @@ return {
 	"Hakdo - Waltz For The Dead Clown",
 	"happy",
 	"Happy",
+	"Happy Birthday (BEST INSANE)",
 	"Harvey - Her'S",
 	"Her JVKE (BEST HUMAN VERSION)",
 	"Hibou-Eidolon-07-26-2026",
