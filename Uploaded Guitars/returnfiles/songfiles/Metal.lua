@@ -64,6 +64,7 @@ return {
 	"Black Magic - Slayer",
 	"Black Sabbath - Black Sabbath [MIDIfind.Com]",
 	"Black Sabbath - Paranoid [MIDIfind.Com]",
+	"Black Sabbath - War Pigs [MIDIfind.Com]",
 	"Blackened Isolated Solo By Chicoplatr",
 	"Blitzkrieg Bop - Ramones",
 	"Buckethead - Soothsayer [MIDIfind.Com]",
