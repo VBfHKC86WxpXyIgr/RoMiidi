@@ -252,6 +252,7 @@ return {
 	"Megadeth - In My Darkest Hour [MIDIfind.Com]",
 	"Megadeth - Mechanix (3) [MIDIfind.Com]",
 	"Megadeth - Peace Sells [MIDIfind.Com]",
+	"Megadeth - Peace Sells Bass",
 	"Megadeth - Peace Sells Lead Guitar",
 	"Megadeth - Peace Sells Rhythm Guitar",
 	"Megadeth - Poison Was The Cure [Uploaded By ZFOPLJ](Original File)",
