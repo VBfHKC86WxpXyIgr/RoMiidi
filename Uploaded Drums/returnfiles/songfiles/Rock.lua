@@ -162,6 +162,7 @@ return {
 	"Hot For Teacher",
 	"imagine-dragons-believer-drum-score",
 	"Ishikinonaikranke",
+	"JACKSON.Dirty Diana K",
 	"Jam F",
 	"Jam S",
 	"Jam W",
