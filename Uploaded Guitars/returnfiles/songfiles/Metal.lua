@@ -267,6 +267,7 @@ return {
 	"Megadeth - Tornado Of Souls (2) [MIDIfind.Com]",
 	"Megadeth - Tornado Of Souls (Solo) [MIDIfind.Com]",
 	"Megadeth - Tornado Of Souls [MIDIfind.Com]",
+	"Megadeth - Tornado Of Souls Bass",
 	"Megadeth - Tornado Of Souls Lead Guitar",
 	"Megadeth - Tornado Of Souls Rhythm Guitar",
 	"Megadeth-Rust In Peace Polaris",
