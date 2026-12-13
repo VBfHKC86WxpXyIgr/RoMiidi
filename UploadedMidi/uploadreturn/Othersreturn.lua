@@ -374,6 +374,7 @@ return {
 	"F-L-Y - スペクトラム] (FLY By Spectrum)",
 	"F・L・Y - スペクトラム (Spectrum)",
 	"Fade To Black Piano Ig",
+	"Fairy",
 	"Fake Love X Flower Dance",
 	"Fake Love X Suzume X BóNg Lá RơI",
 	"FallofTroyTheF.C.P.R.E.M.I.X",
