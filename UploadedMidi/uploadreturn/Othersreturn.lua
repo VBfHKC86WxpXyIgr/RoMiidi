@@ -893,6 +893,7 @@ return {
 	"Torial - Botsu 8 -The Last Dance Song",
 	"Travis Scott - Stargazing",
 	"Ttbf1",
+	"Twinkle Twinkle Little Star",
 	"Unify",
 	"Untitled Mistfulplays Transcription",
 	"Vechera - Rauf & Faik [Sad Piano Version]",
