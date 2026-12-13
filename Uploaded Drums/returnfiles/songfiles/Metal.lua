@@ -247,6 +247,7 @@ return {
 	"Megadeth - Peace Sells [MIDIfind.Com]",
 	"Megadeth - Ride The Lightning (Songparts.Com)",
 	"Megadeth - Symphony Of Destruction [MIDIfind.Com]",
+	"Megadeth - Symphony Of Destruction Drums",
 	"Megadeth - Take No Prisoners (Songparts.Com)",
 	"Megadeth - The Conjuring",
 	"Megadeth - The Conjuring [MIDIfind.Com]",
