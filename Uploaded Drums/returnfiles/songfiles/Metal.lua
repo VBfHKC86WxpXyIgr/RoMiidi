@@ -252,6 +252,7 @@ return {
 	"Megadeth - Take No Prisoners (Songparts.Com)",
 	"Megadeth - The Conjuring",
 	"Megadeth - The Conjuring [MIDIfind.Com]",
+	"Megadeth - Tornado Of Souls",
 	"Megadeth - Tornado Of Souls (Drum)",
 	"Megadeth - Tornado Of Souls [MIDIfind.Com]",
 	"Megadeth-Rust In Peace Polaris",
