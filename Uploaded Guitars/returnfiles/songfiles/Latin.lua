@@ -1,5 +1,6 @@
 -- Auto-updated by the Cloudflare Worker on upload/delete
 return {
+	"Amor-Emmanuel Cortes - Electric Guitar",
 	"Canserbero - MaquiavéLico",
 	"Despacito",
 	"Desperado - Antonio Banderas - Cancion Del Mariachi",
