@@ -14,6 +14,7 @@ return {
 	"Misc Covers-La Cheyenne By El De Las R’S-07-04-2026",
 	"Misc Covers-Negro Y Azul (The Heisenberg Song) By Breaking Bad-09-13-2026",
 	"Misc Covers-Nsjkks-09-13-2026",
+	"Octavio Mesa Y Su Conjunto - Rojo Vivo",
 	"Tristeza Y TraicióN-Danny Lux-06-29-2026",
 	"We-Will-Rock-You",
 }
