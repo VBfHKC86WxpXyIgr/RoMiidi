@@ -145,6 +145,7 @@ return {
 	"Shawn Mendes - Stitches - Solo - Ravel Falskhern",
 	"Sia - Snowman - Octet - SnowTheBard",
 	"Slay The Princess, Brandon Boone - The Princess - Quartet - Sechesin",
+	"Spider Man Brand New Day - Suite New Day",
 	"Squid Game musique",
 	"Squid Game slow",
 	"succession-piano-version-7",
