@@ -578,6 +578,7 @@ return {
 	"La Beirut Fairuz2",
 	"La Campanella",
 	"La Campanella 1838",
+	"La Campanella But I Got Distracted",
 	"La La Land - A Lovely Night(Birru) MIDI",
 	"La La Land Epilogue Mid",
 	"La Maritza",
