@@ -163,6 +163,7 @@ return {
 	"imagine-dragons-believer-drum-score",
 	"Ishikinonaikranke",
 	"Jam F",
+	"Jam S",
 	"Jam W",
 	"Jane! WIP",
 	"Kessoku Band - Seishun Complex (Drum)",
