@@ -252,6 +252,7 @@ return {
 	"Megadeth - Poison Was The Cure [Uploaded By ZFOPLJ](Original File)",
 	"Megadeth - Symphony Of Destruction [MIDIfind.Com]",
 	"Megadeth - Symphony Of Destruction Lead Guitar",
+	"Megadeth - Symphony Of Destruction Rhythm Guitar",
 	"Megadeth - The Conjuring [MIDIfind.Com]",
 	"Megadeth - The Conjuring Bass",
 	"Megadeth - The Conjuring Lead Guitar",
