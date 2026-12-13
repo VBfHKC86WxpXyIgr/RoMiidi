@@ -423,6 +423,7 @@ return {
 	"Gdzie Jest Bialy Wegorz (Zejscie)",
 	"Geometry Dash - Amethyst - Geometry Dash",
 	"Geometry Dash - Defeated Circles",
+	"GGEZ - M Sasuke, Sugar, Kaien Nuen - Concert Band Arrangement - Arr Chua Than Siew",
 	"Ghé Qua",
 	"GHEN",
 	"Giá Như",
