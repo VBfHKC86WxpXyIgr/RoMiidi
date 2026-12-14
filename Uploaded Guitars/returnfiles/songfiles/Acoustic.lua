@@ -313,6 +313,7 @@ return {
 	"ModernDog -Gorn Guitar2 Greed",
 	"Mom Central",
 	"Mor Lum",
+	"More-Than-Words-2",
 	"Mortal Kombat - Mortal Kombat Theme",
 	"Moving And Cut -",
 	"MUSKTEERS -Tale",
