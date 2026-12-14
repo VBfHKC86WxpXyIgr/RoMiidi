@@ -154,6 +154,7 @@ return {
 	"My Chemical Romance - Drowning Lessons Mikey Way Bass",
 	"My Chemical Romance - Drowning Lessons Ray Toro",
 	"My Chemical Romance - Give 'Em Hell Kid Frank​ Iero",
+	"My Chemical Romance - Give 'Em Hell Kid Mikey Way Bass",
 	"My Chemical Romance - Give 'Em Hell Kid Ray Toro",
 	"My Chemical Romance - Give Em Hell Kid [MIDIfind.Com]",
 	"My Chemical Romance - Hang 'Em High Frank Iero",
