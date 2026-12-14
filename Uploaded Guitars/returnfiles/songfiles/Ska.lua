@@ -33,6 +33,7 @@ return {
 	"Dewa 19 Kangen",
 	"Doja Cat - Say So Bass [MIDIfind.Com]",
 	"Doraemon Original Soundtrack (Full Version) - Doraemon'S Theme (Doraemon No Uta) - Solo - C' Lynn",
+	"Dr Dre - Still Dre 2",
 	"Dusk Till Dawn - Zayn Ft. Sia - Solo - Thymm Rayne",
 	"Ellie Goulding - Love Me Like You Do - Solo - Ravel Falskhern",
 	"Floods Outro",
