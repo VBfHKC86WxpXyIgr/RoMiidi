@@ -6,6 +6,7 @@ return {
 	"1Robert Miles - Children",
 	"1Stranded Lullaby (Piano)",
 	"1White Ball - Miracle Musical (ミラクルミュージカル) White Ball",
+	"A-Whole-New-World-(Theme-From-'Aladdin')",
 	"AC DC - Thunderstruck - Opening Guitar Solo",
 	"Again - Your Lie In April 2",
 	"Ariana Grande - 7 Rings - Solo - Klaus Lightsbane",
