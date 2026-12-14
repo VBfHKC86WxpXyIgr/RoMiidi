@@ -46,6 +46,7 @@ return {
 	"HãY Trao Cho Anh",
 	"Hollywoods Bleeding",
 	"Hollywoods Bleeding Post Malone",
+	"Hoobastank-The Reason",
 	"Hotel California - Eagles (Solo Guitar)",
 	"I Dont Wanna Be Me - Type O Negative",
 	"I Like Me Better - Lauv - Solo - Kenta Shiro",
