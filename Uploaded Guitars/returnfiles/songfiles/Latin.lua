@@ -8,6 +8,7 @@ return {
 	"Desvelado By Bobby Pulido",
 	"Ebrio-De-Amor---Efecto-Elegante---Requinto-Acordes-TABS-Tutorial-Guitarra",
 	"Hombres G - Devuelveme A Mi Chica.Mid",
+	"La Murga De PanameñA)",
 	"La Resaka By Supermerk2",
 	"Los Prisioneros - Tren Al Sur (Karaoplay.Com)",
 	"Malboro Rojo",
