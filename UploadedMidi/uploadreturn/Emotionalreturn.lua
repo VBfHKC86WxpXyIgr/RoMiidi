@@ -348,6 +348,7 @@ return {
 	"Mrs. GREEN APPLE - 青と夏 (Ao To Natsu)",
 	"Mu - Seapool",
 	"Multo - Cup of Joe RNE",
+	"My Chemical Romance - Famous Last​ Words Strings",
 	"My Chemical Romance - I Don'T Love You",
 	"My Chemical Romance - Welcome To The Black Parade Piano",
 	"My Heart - Fikram",
