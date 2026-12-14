@@ -153,6 +153,7 @@ return {
 	"My Chemical Romance - Drowning Lessons Frank Iero",
 	"My Chemical Romance - Drowning Lessons Mikey Way Bass",
 	"My Chemical Romance - Drowning Lessons Ray Toro",
+	"My Chemical Romance - Famous Last​ Words Frank​ Iero",
 	"My Chemical Romance - Famous Last Words Ray​ ​Toro",
 	"My Chemical Romance - Give 'Em Hell Kid Frank​ Iero",
 	"My Chemical Romance - Give 'Em Hell Kid Mikey Way Bass",
