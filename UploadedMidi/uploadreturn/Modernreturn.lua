@@ -304,6 +304,7 @@ return {
 	"Uhaw(Tayong Lahat) - Dilaw",
 	"UNDERTALE OST 051 - Another Medium (FULL ORCHESTRA)",
 	"Vamp Anthem - Playboi Carti (Piano Sheets)",
+	"Velha InfâNcia - Tribalistas",
 	"Vicetone - Nevada ZNG",
 	"Violent Crimes - Kanye West Violent Crimes - Kanye West",
 	"Virtual Insanity 180 BPM PIANO ONLY",
