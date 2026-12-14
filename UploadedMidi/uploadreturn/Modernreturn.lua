@@ -80,6 +80,7 @@ return {
 	"Clair-De-Lune-Debussy",
 	"coffin nails   rapp snitch knishes",
 	"Colors And Electricity - Muship (MS)",
+	"Come To Life - Kanye West",
 	"Congratulations - Mac Miller (Final Project)",
 	"Convenience - Jaydes",
 	"Counting Stars by OneRepublic - Drums",
