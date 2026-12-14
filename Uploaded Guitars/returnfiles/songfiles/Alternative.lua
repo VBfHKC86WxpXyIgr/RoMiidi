@@ -108,6 +108,7 @@ return {
 	"Wonderless",
 	"Wonderless2",
 	"XD",
+	"Xi - Freedom Dive",
 	"Yrrguitar",
 	"ZuZ",
 	"くびをつるほうほう",
