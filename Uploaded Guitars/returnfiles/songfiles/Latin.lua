@@ -18,5 +18,6 @@ return {
 	"Misc Covers-Nsjkks-09-13-2026",
 	"Octavio Mesa Y Su Conjunto - Rojo Vivo",
 	"Tristeza Y TraicióN-Danny Lux-06-29-2026",
+	"Tu Con El - Frankie Ruiz",
 	"We-Will-Rock-You",
 }
