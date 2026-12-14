@@ -163,6 +163,7 @@ return {
 	"Mili - Through Patches of Violet",
 	"Minecraft OST Aria Math (Advanced)",
 	"Monster Hunter Freedom 2 - Pokke Village (2)",
+	"Mr Sun 1 2 Converted By Jukeblocks",
 	"My Confession(Ddlc)",
 	"my light (我的光) - yung kai",
 	"My Light (我的光) - Yung Kai",
