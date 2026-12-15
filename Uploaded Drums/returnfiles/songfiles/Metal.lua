@@ -316,6 +316,7 @@ return {
 	"Metallica - Phantom Lord [MIDIfind.Com]",
 	"Metallica - Ride The Lightning (11) [MIDIfind.Com]",
 	"Metallica - Ride The Lightning Drums",
+	"Metallica - Sad But True",
 	"Metallica - Sad But True (2) [MIDIfind.Com]",
 	"Metallica - Sad But True (Songparts.Com)",
 	"Metallica - Seek And Destroy (Drum)",
