@@ -272,6 +272,7 @@ return {
 	"La Maritza - Sylvie Vartan By Trouble",
 	"LạC TrôI Piano - SơN TùNg M-TP.Mid",
 	"Lacrimosa (HUMAN BEST VERSION)",
+	"Lag Ja Gale",
 	"Lamour Toujours - Organ Version - 320 Kbps Trimmed By Jukeblocks Converted By Jukeblocks",
 	"Lana Del Ray - Music To Watch Boys To Mp3pm Trimmed By Jukeblocks Converted By Jukeblocks",
 	"Lana Del Ray - White Mustang Mp3pm Converted By Jukeblocks",
