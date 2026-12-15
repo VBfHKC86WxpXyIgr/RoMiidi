@@ -264,6 +264,7 @@ return {
 	"Nirvana - Sliver (5) [MIDIfind.Com]",
 	"Nirvana - Smells Like Teen Spirit",
 	"Nirvana - Smells Like Teen Spirit Live At Reading 1992 Drums",
+	"Nirvana - Stay Away",
 	"Nirvana - Territorial Pissings",
 	"Nirvana - The Man Who Sold The World",
 	"Nirvana - The Man Who Sold The World (Drum) 2",
