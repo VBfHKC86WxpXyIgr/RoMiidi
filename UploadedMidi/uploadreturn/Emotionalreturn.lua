@@ -128,6 +128,7 @@ return {
 	"Die-With-A-Smile",
 	"Do I Wanna Know Bass",
 	"Do I Wanna Know by Arctic Monkeys",
+	"Dont Say A Word- Idealism(B2EST VERSION)",
 	"Dragon Ball GT OP - Dan Dan Kokoro Hikareteku",
 	"Drowning Piano Tude Arrangement",
 	"Drowning-Love-(HUMAN BEST VERSION)",
