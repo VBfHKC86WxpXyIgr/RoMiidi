@@ -80,6 +80,7 @@ return {
 	"Blue Bossa - Kenny Dorham(BEST VERSION)",
 	"Blue Hair - TV Girl",
 	"Blue Jeans",
+	"Both Of Us- Idealism(B2EST VERSION)",
 	"Bruno Mars -",
 	"Bunda By Melly Goeslaw - Fikram",
 	"Bunii - Amnesia Mp3pm Converted By Jukeblocks",
