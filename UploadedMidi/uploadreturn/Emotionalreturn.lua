@@ -460,6 +460,7 @@ return {
 	"Sinking Town   沈める街 - Yoeko Kurahashi",
 	"Sleeping City",
 	"Smashing Pumpkins - 1979",
+	"Solas (B2EST VERSION)",
 	"Solune Sheet Music Version",
 	"Sonata No In D Major Ascension (BEST VERSION)",
 	"South Park Intro Season 17",
