@@ -272,6 +272,7 @@ return {
 	"Nirvana - Smells Like Teen Spirit Live At Reading 1992 Bass",
 	"Nirvana - Smells Like Teen Spirit Live At Reading 1992 Guitar",
 	"Nirvana - Something In The Way",
+	"Nirvana - Stay Away Guitar",
 	"Nirvana - Territorial Pissings Bass",
 	"Nirvana - Territorial Pissings Guitar",
 	"Nirvana - The Man Who Sold The World Bass",
