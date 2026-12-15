@@ -118,6 +118,7 @@ return {
 	"Dethklok - Thunderhorse [MIDIfind.Com]",
 	"Dimmu Borgir - Puritania [MIDIfind.Com]",
 	"Disasterpiece",
+	"Dismembered Pig - Drums V2",
 	"Domination",
 	"DOOM - Theme E1M1",
 	"DragonForce - Through The Fire And Flames (Drum)",
