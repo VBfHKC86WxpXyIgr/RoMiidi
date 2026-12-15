@@ -382,6 +382,7 @@ return {
 	"Metallica - Ride The Lightning Solo Tutorial By Chris Zoupa [MIDIfind.Com]",
 	"Metallica - Sad But True [MIDIfind.Com]",
 	"Metallica - Sad But True James Hetfield",
+	"Metallica - Sad But True Kirk Hammett",
 	"Metallica - Seek And Destroy",
 	"Metallica - Seek And Destroy [MIDIfind.Com]",
 	"Metallica - Seek And Destroy Cliff Burton Bass",
