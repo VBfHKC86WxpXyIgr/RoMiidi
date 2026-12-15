@@ -19,6 +19,7 @@ return {
 	"Animals As Leaders - Cafo [MIDIfind.Com]",
 	"Are You Dead Yet 5",
 	"As I Lay Dying - Nothing Left (Songparts.Com)",
+	"Asfixiando A Mi Mujer PreñAda",
 	"Avenged Sevenfold - A Little Piece Of Heaven (Drum)",
 	"Avenged Sevenfold - Acid Rain [MIDIfind.com]",
 	"Avenged Sevenfold - Almost Easy",
