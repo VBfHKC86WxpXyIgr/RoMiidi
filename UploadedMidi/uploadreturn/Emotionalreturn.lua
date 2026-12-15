@@ -315,6 +315,7 @@ return {
 	"May Be - Yiruma",
 	"Meaningful Love",
 	"Meaningful Love(BEST VERSION)",
+	"Melancholic Piece(B2EST VERSION)",
 	"Melting Evgeny Grinko(BEST VERSION)",
 	"Melukis Senja - Budi Doremi -Fikram",
 	"Menamakanmu Cinta - Fikram",
