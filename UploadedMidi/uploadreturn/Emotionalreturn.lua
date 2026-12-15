@@ -457,6 +457,7 @@ return {
 	"Shiro Sagisu - Soundscape To Ardor [MIDIfind.Com]",
 	"Show Me The Sky(BEST VERSION)",
 	"SHUCKS EPIC",
+	"Silence Before The Storm(B2EST VERSION)",
 	"Sinking Town   沈める街 - Yoeko Kurahashi",
 	"Sleeping City",
 	"Smashing Pumpkins - 1979",
