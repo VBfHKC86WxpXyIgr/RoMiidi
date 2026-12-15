@@ -269,6 +269,7 @@ return {
 	"đã QuêN Hay ChưA",
 	"Đã-Lỡ-YêU-Em-NhiềU",
 	"Dancing Polish Cow Piano",
+	"Daniel Caesar - Always (A Cappella)",
 	"Daniel.Mp3 Childhood Piano",
 	"DạO BướC HongKong 1999",
 	"ĐảO KhôNg NgườI",
