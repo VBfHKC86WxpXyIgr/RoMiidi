@@ -182,6 +182,7 @@ return {
 	"Happy Birthday (BEST INSANE)",
 	"Harvey - Her'S",
 	"Her JVKE (BEST HUMAN VERSION)",
+	"Heroes Kupla(B2EST VERSION)",
 	"Hibou-Eidolon-07-26-2026",
 	"High Above Austin Farwell(BEST VERSION)",
 	"HIM - Gone With The Sin Synth Warm Pad Live At Rock Am Ring 2001",
