@@ -468,6 +468,7 @@ return {
 	"Pantera - Cowboys From Hell Overdub",
 	"Pantera - Domination",
 	"Pantera - Domination (2) [MIDIfind.Com]",
+	"Pantera - Domination Guitar",
 	"Pantera - Floods (3) [MIDIfind.Com]",
 	"Pantera - Floods [MIDIfind.Com]",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
