@@ -912,6 +912,7 @@ return {
 	"YrLightPiano Cover",
 	"Yrmanea.Mp3",
 	"Yrnoone1",
+	"Yror",
 	"Yrrcogiterrro",
 	"Yrrcov",
 	"Yrrdays",
