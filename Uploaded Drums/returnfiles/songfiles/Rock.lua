@@ -165,6 +165,7 @@ return {
 	"JACKSON.Dirty Diana K",
 	"Jam Break",
 	"Jam F",
+	"Jam Gro",
 	"Jam Pneuma",
 	"Jam S",
 	"Jam W",
