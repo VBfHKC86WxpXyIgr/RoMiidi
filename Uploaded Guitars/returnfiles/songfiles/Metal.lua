@@ -108,6 +108,7 @@ return {
 	"Darkthrone - Valkyrie [MIDIfind.Com]",
 	"DauðI Baldrs - Burzum",
 	"Death - Pull The Plug",
+	"Death - Spirit Crusher",
 	"Death Pierce Me (Guitar)",
 	"Decalius Lonliness Solo",
 	"Decease The Police(Full Version)",
