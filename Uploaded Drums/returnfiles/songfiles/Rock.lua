@@ -167,6 +167,7 @@ return {
 	"Jam Pneuma",
 	"Jam S",
 	"Jam W",
+	"Jamnu Nu",
 	"Jane! WIP",
 	"Kessoku Band - Seishun Complex (Drum)",
 	"Killers - Mr Brightside (Drum)",
