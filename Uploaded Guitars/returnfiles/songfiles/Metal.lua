@@ -465,6 +465,7 @@ return {
 	"Pantera - Cowboys From Hell [MIDIfind.Com]",
 	"Pantera - Cowboys From Hell Bass",
 	"Pantera - Cowboys From Hell Guitar",
+	"Pantera - Cowboys From Hell Overdub",
 	"Pantera - Domination",
 	"Pantera - Domination (2) [MIDIfind.Com]",
 	"Pantera - Floods (3) [MIDIfind.Com]",
