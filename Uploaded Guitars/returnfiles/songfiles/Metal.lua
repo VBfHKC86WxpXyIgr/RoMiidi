@@ -469,6 +469,7 @@ return {
 	"Pantera - Domination",
 	"Pantera - Domination (2) [MIDIfind.Com]",
 	"Pantera - Domination Guitar",
+	"Pantera - Domination Overdub",
 	"Pantera - Floods (3) [MIDIfind.Com]",
 	"Pantera - Floods [MIDIfind.Com]",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
