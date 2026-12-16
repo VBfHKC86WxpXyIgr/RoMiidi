@@ -251,6 +251,7 @@ return {
 	"Town Talk",
 	"Triage At Dawn",
 	"TripleTrouble",
+	"U.N. Owen Was Her Touhou Scarlet Devil",
 	"ULTRAKILL - Mirror Rim Intro",
 	"ULTRAKILL - The World Looks Red [WIP]",
 	"ULTRAKILL - War Without Reason",
