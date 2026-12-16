@@ -107,6 +107,7 @@ return {
 	"Darkthrone - Unholy Blackmetal [MIDIfind.Com]",
 	"Darkthrone - Valkyrie [MIDIfind.Com]",
 	"DauðI Baldrs - Burzum",
+	"Death - Pull The Plug",
 	"Death Pierce Me (Guitar)",
 	"Decalius Lonliness Solo",
 	"Decease The Police(Full Version)",
