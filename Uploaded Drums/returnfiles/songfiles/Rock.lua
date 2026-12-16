@@ -164,6 +164,7 @@ return {
 	"Ishikinonaikranke",
 	"JACKSON.Dirty Diana K",
 	"Jam F",
+	"Jam Pneuma",
 	"Jam S",
 	"Jam W",
 	"Jane! WIP",
