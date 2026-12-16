@@ -848,6 +848,7 @@ return {
 	"River Flows In You 2 Player",
 	"River Flows In You X Kiss The Rain",
 	"RLD Credit Song For My Death Remix But It Is On Online Sequencer (NOT FINISHED)",
+	"ROAR - I Can'T Handle Change",
 	"Robert Miles - Children (Piano Version)",
 	"Robleis - Una Noche Mas",
 	"RồI Ta Sẽ NgắM PháO Hoa CùNg Nhau",
