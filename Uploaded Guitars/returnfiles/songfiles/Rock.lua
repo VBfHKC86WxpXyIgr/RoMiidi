@@ -384,6 +384,7 @@ return {
 	"Symphony-Of-Destruction",
 	"System Of A Down - Toxicity [MIDIfind.Com]",
 	"TF2 Kazotsky Kick",
+	"The Ballad Of Mona Lisa - Panic! At The Disco 91",
 	"THE BEATLES.My Sweet Lord",
 	"The Last Of Us - Main Theme (2) [MIDIfind.Com]",
 	"The Trooper",
