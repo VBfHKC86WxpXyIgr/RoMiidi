@@ -190,6 +190,7 @@ return {
 	"HIM - Poison Girl [MIDIfind.Com]",
 	"HIM - Razorblade Kiss [MIDIfind.Com]",
 	"HIM - Your Sweet 666 [MIDIfind.Com]",
+	"HUH",
 	"I N R L - Sarcofago",
 	"I'M Broken",
 	"Ilia Burzum",
