@@ -463,6 +463,7 @@ return {
 	"Pantera - By Demons Be Driven [MIDIfind.Com]",
 	"Pantera - Cemetery Gates (7) [MIDIfind.Com]",
 	"Pantera - Cowboys From Hell [MIDIfind.Com]",
+	"Pantera - Cowboys From Hell Bass",
 	"Pantera - Cowboys From Hell Guitar",
 	"Pantera - Domination",
 	"Pantera - Domination (2) [MIDIfind.Com]",
