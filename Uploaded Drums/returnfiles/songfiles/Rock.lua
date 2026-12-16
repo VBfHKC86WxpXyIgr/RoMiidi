@@ -163,6 +163,7 @@ return {
 	"imagine-dragons-believer-drum-score",
 	"Ishikinonaikranke",
 	"JACKSON.Dirty Diana K",
+	"Jam Break",
 	"Jam F",
 	"Jam Pneuma",
 	"Jam S",
