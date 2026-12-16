@@ -398,6 +398,7 @@ return {
 	"Pantera - Death Rattle (Songparts.Com)",
 	"Parfum D'Etoiles - Ichika Aoba",
 	"Parfum Dtoiles (BEST VERSION)",
+	"Pasilyo - Sun Kissed Lola (Piano Cover)",
 	"Passion - Gabriel Albu(BEST VERSION)",
 	"Past Lives - Borns",
 	"Paul Anka X Doja Cat - Put Your Head On My Shoulder X Streets Mp3pm Trimmed By Jukeblocks Converted By Jukeblocks",
