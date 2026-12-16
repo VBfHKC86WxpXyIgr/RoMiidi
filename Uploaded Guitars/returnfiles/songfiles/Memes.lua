@@ -11,6 +11,7 @@ return {
 	"Home - Were Finally Landing 65702210",
 	"It'S Just A Burning Memory Fingerstyle",
 	"Jingle-Bells-Guitar-Glenn-Jarrett",
+	"KUIL",
 	"Michael Jackson - Billie Jean",
 	"Misc Covers-Aruarian Dance - Simplified By Nujabes-07-04-2026",
 	"Misc Covers-Ripped Pants By Spongebob Squarepants And The Losers-07-04-2026",
