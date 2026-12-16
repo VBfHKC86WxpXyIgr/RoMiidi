@@ -906,6 +906,7 @@ return {
 	"Yomi Yori Kikoyu, Koukoku No Hi To Honoo No Shoujo",
 	"Yr(Forge Roll Edit)",
 	"YrAudioTranscriberAIPiano Tutorial.Mp3",
+	"Yrbel",
 	"Yrgoo36d6.Midi",
 	"YrLightPiano Cover",
 	"Yrmanea.Mp3",
