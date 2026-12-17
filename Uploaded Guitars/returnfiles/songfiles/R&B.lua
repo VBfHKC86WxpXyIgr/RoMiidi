@@ -6,6 +6,7 @@ return {
 	"1misc Christmas Kids - R O A R",
 	"1misc M",
 	"1The Mind Electric",
+	"Chest Pain",
 	"Death Bed - Powfu",
 	"Misery - Pupsies",
 }
