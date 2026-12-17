@@ -477,6 +477,7 @@ return {
 	"Pantera - Good Friends And A Bottle Of Pills",
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - I'M Broken [MIDIfind.Com]",
+	"Pantera - I'M Broken Guitar",
 	"Pantera - Primal Concrete Sledge [MIDIfind.Com]",
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
