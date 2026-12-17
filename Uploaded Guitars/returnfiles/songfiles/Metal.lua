@@ -150,6 +150,7 @@ return {
 	"Eldoraudio-Destroy Boys - Crybaby Guitar Solo 1",
 	"Electric Wizard - We Hate You [MIDIfind.Com]",
 	"EnterSandman",
+	"Ephemerus- Final Gate",
 	"Eruption - Van Halen",
 	"Eyes Of A Homeless Dog - Psychonaut 4",
 	"F.C.P.R.E.M.I.X. The Fall Of Troy [Uploaded By ZFOPLJ](Original File)",
