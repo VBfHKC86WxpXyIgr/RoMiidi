@@ -316,6 +316,7 @@ return {
 	"Pierce The Veil - King For A Day Lead Guitar",
 	"Pierce The Veil - King For A Day Rhythm Guitar",
 	"Poison Was The Cure",
+	"Primus My Name Is Mud Bass",
 	"Queen - Bohemian Rhapsody (Guitar Solo) [MIDIfind.Com]",
 	"Rachmaninoff - Piano Concerto No. 2 Op. 18 - 2nd Mvmt - Piano Solo",
 	"Radiohead - 15 Step [MIDIfind.Com]",
