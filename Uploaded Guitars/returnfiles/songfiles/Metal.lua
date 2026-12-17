@@ -485,6 +485,7 @@ return {
 	"Pantera - Slaughtered [MIDIfind.Com]",
 	"Pantera - Strenght Beyond Strenght [MIDIfind.Com]",
 	"Pantera - The Art Of Shredding",
+	"Pantera - The Art Of Shredding Bass",
 	"Pantera - The Art Of Shredding Guitar",
 	"Pantera - This Love [MIDIfind.Com]",
 	"Pantera - Walk (3)",
