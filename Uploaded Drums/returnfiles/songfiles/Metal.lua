@@ -402,6 +402,7 @@ return {
 	"Pantera - Domination",
 	"Pantera - Domination (2) [MIDIfind.Com]",
 	"Pantera - Domination [MIDIfind.Com]",
+	"Pantera - Floods",
 	"Pantera - Floods [MIDIfind.Com]",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
