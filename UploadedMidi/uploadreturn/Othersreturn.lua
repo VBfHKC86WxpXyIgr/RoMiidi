@@ -882,6 +882,7 @@ return {
 	"SMG4 Outro",
 	"Smg4 Outro Song 1636606 1.Mid",
 	"Solace - Txmy",
+	"Song Of Storms (The Legend Of Zelda Ocarina Of Time)",
 	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
 	"Sparta Remix",
 	"Speed Of Link",
