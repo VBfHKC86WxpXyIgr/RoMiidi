@@ -9,6 +9,7 @@ return {
 	"1misc Pitiful Mthu",
 	"1misc Poppies Lane Memoryy",
 	"1misc Sayonara Cross Teck",
+	"Avenged Sevenfold - So Far Away",
 	"Black Hole Sun - Soundgardenn",
 	"Break By Alex G",
 	"Gilbert Paul - Guitar Sequences [MIDIfind.Com]",
