@@ -377,6 +377,7 @@ return {
 	"Eyestalk",
 	"F-L-Y - スペクトラム] (FLY By Spectrum)",
 	"F・L・Y - スペクトラム (Spectrum)",
+	"Faccetta Nera.Mid",
 	"Fade To Black Piano Ig",
 	"Fairy",
 	"Fake Love X Flower Dance",
