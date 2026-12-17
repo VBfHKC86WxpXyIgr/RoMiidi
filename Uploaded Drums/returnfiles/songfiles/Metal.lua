@@ -415,6 +415,7 @@ return {
 	"Pantera - Revolution Is My Name",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
 	"Pantera - Shedding Skin [MIDIfind.Com]",
+	"Pantera - Slaughtered",
 	"Pantera - Slaughtered [MIDIfind.Com]",
 	"Pantera - Strenght Beyond Strenght [MIDIfind.Com]",
 	"Pantera - The Art Of Shredding",
