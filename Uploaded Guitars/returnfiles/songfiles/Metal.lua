@@ -478,6 +478,7 @@ return {
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - I'M Broken [MIDIfind.Com]",
 	"Pantera - I'M Broken Guitar",
+	"Pantera - I'M Broken Overdub",
 	"Pantera - Primal Concrete Sledge [MIDIfind.Com]",
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
