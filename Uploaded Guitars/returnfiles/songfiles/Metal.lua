@@ -483,6 +483,7 @@ return {
 	"Pantera - I'M Broken Bass",
 	"Pantera - I'M Broken Guitar",
 	"Pantera - I'M Broken Overdub",
+	"Pantera - Mouth For War Guitar",
 	"Pantera - Primal Concrete Sledge [MIDIfind.Com]",
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
