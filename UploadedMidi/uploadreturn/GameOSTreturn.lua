@@ -217,6 +217,7 @@ return {
 	"Sundowner (Piano Duet)",
 	"Super Mario Bros - Main Theme",
 	"Super Mario Bros - Underwater",
+	"Super Mario Bros 2 - Overworld",
 	"Super Mario World Castle Theme Kyle Landry",
 	"Super Smash Bros Brawl- Menu Theme",
 	"Susumu Hirasawa Parade Paprika Parade Susumu Hirasawa",
