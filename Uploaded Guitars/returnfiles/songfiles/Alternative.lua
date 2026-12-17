@@ -111,5 +111,6 @@ return {
 	"Xi - Freedom Dive",
 	"Yrrguitar",
 	"ZuZ",
+	"Кино - Группа крови",
 	"くびをつるほうほう",
 }
