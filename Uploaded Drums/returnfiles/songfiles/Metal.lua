@@ -405,6 +405,7 @@ return {
 	"Pantera - Floods [MIDIfind.Com]",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
+	"Pantera - Heresy",
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - I'M Broken",
 	"Pantera - I'M Broken [MIDIfind.Com]",
