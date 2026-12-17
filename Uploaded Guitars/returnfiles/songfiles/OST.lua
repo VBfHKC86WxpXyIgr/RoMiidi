@@ -7,6 +7,7 @@ return {
 	"1Red Swan - Attack On Titan Season 3 Opening",
 	"Battle Against A True Hero (UNDERTALE)",
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
+	"DELTARUNE - Lost Girl (Chapter 2)",
 	"Dire, Dire Docks (Super Mario 64)",
 	"Doom - E1M1 (GM MIDI)",
 	"Ella Baila Sola Eslabon Armado Y Peso Pluma",
