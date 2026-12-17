@@ -475,6 +475,7 @@ return {
 	"Pantera - Floods [MIDIfind.Com]",
 	"Pantera - Floods Bass",
 	"Pantera - Floods Guitar",
+	"Pantera - Floods Overdub",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
 	"Pantera - Heresy [MIDIfind.Com]",
