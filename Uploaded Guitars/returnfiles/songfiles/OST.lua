@@ -39,6 +39,7 @@ return {
 	"Sonic-Drive (1)",
 	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
 	"The Dragon Theme (Original) [Clean Cut]",
+	"The Final Strategy Guitar",
 	"THE FINAL STRATEGY(MP3 160K)-Edited",
 	"The Great Strategy By Badliz KSB",
 	"The Legend Of Zelda Great Fairy Fountain (Piano Cover)",
