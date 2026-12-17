@@ -61,6 +61,7 @@ return {
 	"Death By Glamour Piano",
 	"Deltarune - Field Of Hopes And Dreams - Urimegaconnor (1)",
 	"DELTARUNE - It’s TV Time!",
+	"DELTARUNE - Lost Girl (Chapter 2)",
 	"Deltarune - THE WORLD REVOLVING",
 	"Deltarune Chapter 5 - Flower Man",
 	"Descend [PianoSolo]",
