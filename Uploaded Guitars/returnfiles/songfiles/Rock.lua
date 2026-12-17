@@ -383,6 +383,7 @@ return {
 	"Sweet Child O' Mine (Guitars&Bass&Vocals)",
 	"Symphony-Of-Destruction",
 	"System Of A Down - Toxicity [MIDIfind.Com]",
+	"Tengen-Toppa-Gurren-Lagann-Sorairo-Days.Mid",
 	"TF2 Kazotsky Kick",
 	"The Ballad Of Mona Lisa - Panic! At The Disco 91",
 	"THE BEATLES.My Sweet Lord",
