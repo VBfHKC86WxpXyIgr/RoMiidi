@@ -476,6 +476,7 @@ return {
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
 	"Pantera - Heresy [MIDIfind.Com]",
+	"Pantera - Heresy Guitar",
 	"Pantera - I'M Broken [MIDIfind.Com]",
 	"Pantera - I'M Broken Bass",
 	"Pantera - I'M Broken Guitar",
