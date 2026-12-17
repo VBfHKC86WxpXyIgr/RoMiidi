@@ -340,6 +340,7 @@ return {
 	"Rush E but its as difficult as humanly possible",
 	"Rush E Easy",
 	"RUSH E FINAL",
+	"Rush E Midi",
 	"Rush E Real",
 	"RUSH E SMBs Version Pre-Remaster",
 	"RUSH E WITHOUT ANYTHING ELSE",
