@@ -4,6 +4,7 @@ return {
 	"06.Metallica-Escape",
 	"10'S",
 	"191",
+	"200",
 	"25 Years - Pantera",
 	"50 AC DC RIFFS",
 	"50 Iron Maiden RIFFS",
