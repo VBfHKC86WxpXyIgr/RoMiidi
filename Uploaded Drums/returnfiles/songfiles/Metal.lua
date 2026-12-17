@@ -409,6 +409,7 @@ return {
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - I'M Broken",
 	"Pantera - I'M Broken [MIDIfind.Com]",
+	"Pantera - Mouth For War",
 	"Pantera - Primal Concrete Sledge [MIDIfind.Com]",
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name",
