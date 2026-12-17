@@ -254,6 +254,7 @@ return {
 	"CơN MưA Xa DầN",
 	"Confession Of A Rotten Girl Mhxa",
 	"CôNg Tử VăN Thơ",
+	"Copacabana (At The Copa)- Barry Manilow",
 	"Cot",
 	"Cradles Mhxa",
 	"Crash E",
