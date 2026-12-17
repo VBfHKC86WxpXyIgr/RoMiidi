@@ -478,6 +478,7 @@ return {
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - Heresy Bass",
 	"Pantera - Heresy Guitar",
+	"Pantera - Heresy Overdub",
 	"Pantera - I'M Broken [MIDIfind.Com]",
 	"Pantera - I'M Broken Bass",
 	"Pantera - I'M Broken Guitar",
