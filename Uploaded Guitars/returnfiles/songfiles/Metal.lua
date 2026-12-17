@@ -473,6 +473,7 @@ return {
 	"Pantera - Domination Overdub",
 	"Pantera - Floods (3) [MIDIfind.Com]",
 	"Pantera - Floods [MIDIfind.Com]",
+	"Pantera - Floods Bass",
 	"Pantera - Floods Guitar",
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
