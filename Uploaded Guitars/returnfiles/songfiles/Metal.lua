@@ -496,6 +496,7 @@ return {
 	"Pantera - Shedding Skin [MIDIfind.Com]",
 	"Pantera - Slaughtered [MIDIfind.Com]",
 	"Pantera - Slaughtered Guitar",
+	"Pantera - Slaughtered Overdub",
 	"Pantera - Strenght Beyond Strenght [MIDIfind.Com]",
 	"Pantera - The Art Of Shredding",
 	"Pantera - The Art Of Shredding Bass",
