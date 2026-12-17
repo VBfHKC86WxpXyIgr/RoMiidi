@@ -216,6 +216,7 @@ return {
 	"Summer Smile - Silent Partner No Copyright Music-303964052",
 	"Sundowner (Piano Duet)",
 	"Super Mario Bros - Main Theme",
+	"Super Mario Bros - Underwater",
 	"Super Mario World Castle Theme Kyle Landry",
 	"Super Smash Bros Brawl- Menu Theme",
 	"Susumu Hirasawa Parade Paprika Parade Susumu Hirasawa",
