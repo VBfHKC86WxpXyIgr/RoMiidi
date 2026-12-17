@@ -547,6 +547,7 @@ return {
 	"Jujutsu Kaisen Season 2 OP2 - SPECIALZ - Piano Cover King Gnu",
 	"Julie Doiron - August 10",
 	"Julius-Fucik-Entry-Of-The-Gladiators-Piano-Version",
+	"Jump Up Superstar",
 	"Jump Up, Super Star - Super Mario Odyssey",
 	"K626 Requiem 04 Dies Irae",
 	"Kali Uchis - All I Can Say Piano Tutorial Trimmed By Jukeblocks Converted By Jukeblocks",
