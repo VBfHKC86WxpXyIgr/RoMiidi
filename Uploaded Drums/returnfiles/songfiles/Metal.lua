@@ -161,6 +161,7 @@ return {
 	"FallofTroyTheF.C.P.R.E.M.I.X",
 	"Fiction - Avenged Sevenfold   A7x",
 	"Floyd The Barber - Nirvana",
+	"For Fucks Sake",
 	"Frances Farmer Will Have Her Revenge On Seattle",
 	"FreakOnALeash",
 	"Fuck Your Life!",
