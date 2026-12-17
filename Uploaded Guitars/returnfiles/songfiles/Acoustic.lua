@@ -250,6 +250,7 @@ return {
 	"Kurt Cobain - And I Love Her Bass",
 	"Kurt Cobain - And I Love Her Guitar",
 	"Lama-Lama - Bernadya ｜ Piano",
+	"Lamento",
 	"LArcenCiel - Drivers High",
 	"Led Zeppelin - Since Ive Been Loving You",
 	"Led Zeppelin - Stairway To Heaven - Fingerstyle",
