@@ -491,6 +491,7 @@ return {
 	"Pantera - Mouth For War Overdub",
 	"Pantera - Primal Concrete Sledge [MIDIfind.Com]",
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
+	"Pantera - Psycho Holiday Bass",
 	"Pantera - Psycho Holiday Guitar",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name [MIDIfind.Com]",
