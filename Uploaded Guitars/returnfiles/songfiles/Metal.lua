@@ -242,6 +242,7 @@ return {
 	"Lifelover - Nackskott [MIDIfind.Com]",
 	"Limp Bizkit - Break Stuff (2) [MIDIfind.Com]",
 	"Linkin Park - In The End V5",
+	"Locust",
 	"Lost Wisdom - Burzum",
 	"Malmsteen Yngwie - Blitzkrieg [MIDIfind.Com]",
 	"Malmsteen Yngwie - Eclipse [MIDIfind.Com]",
