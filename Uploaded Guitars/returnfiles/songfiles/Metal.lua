@@ -241,6 +241,7 @@ return {
 	"Lifelover - Myspys [MIDIfind.Com]",
 	"Lifelover - Nackskott [MIDIfind.Com]",
 	"Limp Bizkit - Break Stuff (2) [MIDIfind.Com]",
+	"Limp Bizkit - Livin It Up [MIDIfind.Com]",
 	"Linkin Park - In The End V5",
 	"Locust",
 	"Lost Wisdom - Burzum",
