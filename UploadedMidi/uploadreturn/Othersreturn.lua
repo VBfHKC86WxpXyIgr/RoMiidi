@@ -889,6 +889,7 @@ return {
 	"South Park - Theme From The Cartoon Series [MIDIfind.Com]",
 	"Sparta Remix",
 	"Speed Of Link",
+	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
 	"TalesWeaver OST - Second Run Mhxa",
 	"Tau",
 	"TAU 100 LAYOUT",
