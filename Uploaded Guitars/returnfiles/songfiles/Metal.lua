@@ -111,6 +111,7 @@ return {
 	"Darkthrone - Valkyrie [MIDIfind.Com]",
 	"DauðI Baldrs - Burzum",
 	"Death - 1 000 Eyes",
+	"Death - Crystal Mountain",
 	"Death - Pull The Plug",
 	"Death - Spirit Crusher",
 	"Death Pierce Me (Guitar)",
