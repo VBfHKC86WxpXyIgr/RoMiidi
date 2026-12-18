@@ -501,6 +501,7 @@ return {
 	"Pantera - Psycho Holiday [MIDIfind.Com]",
 	"Pantera - Psycho Holiday Bass",
 	"Pantera - Psycho Holiday Guitar",
+	"Pantera - Regular People (Conceit)",
 	"Pantera - Revolution Is My Name (2) [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name [MIDIfind.Com]",
 	"Pantera - Revolution Is My Name Bass",
