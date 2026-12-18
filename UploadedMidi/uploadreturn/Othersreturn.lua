@@ -689,6 +689,7 @@ return {
 	"Moonlight Sonata X Torrent",
 	"Moonlignt Sonata 3rd X Rush E",
 	"Moonstellar",
+	"MORGENSHTERN - Cadillac",
 	"Morgenstern",
 	"Mortal Kombat 2 - Theme",
 	"Moszkowski - Piano Concerto No. 2 [Op. 59, 2nd Mvt]",
