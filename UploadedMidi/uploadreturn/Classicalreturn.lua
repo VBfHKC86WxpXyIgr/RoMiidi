@@ -196,6 +196,7 @@ return {
 	"Its Raining Tacos.Mid",
 	"Je Te Laisserai Des Mots (1)",
 	"Jerryc - Canon Rock Lead Guitar",
+	"Jingle Bells(Christmas Piano Cover)",
 	"JOPLIN.The entertainer",
 	"Julius-Fucik-Entry-Of-The-Gladiators-Piano-Version",
 	"Jurassic Park Trex - Rescue- Finale Ending Credits Suite",
