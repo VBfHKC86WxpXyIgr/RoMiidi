@@ -556,6 +556,7 @@ return {
 	"Repulsive-In-Its-Splendid-Beauty-E-Standard",
 	"Roses On Bathory S Blood Bath",
 	"Satanic Lust - Sarcofago",
+	"Scars On Broadway - Kill Each Other [MIDIfind.Com]",
 	"Schism",
 	"Sepultura - Territory",
 	"Serrana Solo",
