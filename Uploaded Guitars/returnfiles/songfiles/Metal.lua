@@ -559,6 +559,7 @@ return {
 	"Schism",
 	"Sepultura - Territory",
 	"Serrana Solo",
+	"Sextape",
 	"Silencer - Death Pierce Me [MIDIfind.Com]",
 	"Silencer - Sterile Nails And Thunderbowels [MIDIfind.Com]",
 	"Silverstein-Smile In Your Sleep-09-21-2026",
