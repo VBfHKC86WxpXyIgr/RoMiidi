@@ -591,6 +591,7 @@ return {
 	"The Great Southern Trendkill",
 	"The Laws Of Scourge - Sarcofago",
 	"The-Great-Southern-Trendkill",
+	"The-Lasting-Dose",
 	"The-Painful-Truth.Mid",
 	"The-Underground-In-America",
 	"Them-Bones-Solo-By-Alice-In-Chains",
