@@ -9,6 +9,7 @@ return {
 	"Hammer Smashed Face",
 	"Happy-Birthday-To-You-4",
 	"Home - Were Finally Landing 65702210",
+	"In This Town, Everyone Goes Out Partying Except Me, HUSS HUSS HUSS, HUSS HUSS HUSS",
 	"It'S Just A Burning Memory Fingerstyle",
 	"Jingle-Bells-Guitar-Glenn-Jarrett",
 	"KUIL",
