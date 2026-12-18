@@ -942,6 +942,7 @@ return {
 	"Yrrtomada.",
 	"Yrrtraaa87.77",
 	"Yrsalvv.M",
+	"Yrshad",
 	"Yrsovie",
 	"Yrtrave.55",
 	"Yrtrave.55 2test",
