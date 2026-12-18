@@ -445,6 +445,7 @@ return {
 	"Somsran LOSO Greed",
 	"Somsran LOSO Greed Guitar1",
 	"Somsran LOSO Greed Guitar2",
+	"Song",
 	"Soundgarden - Black Hole Sun",
 	"Stephen Sanchez - Until I Found You (1)",
 	"Steve Hansen - Fukashigi No Carte - SeiButa ED",
