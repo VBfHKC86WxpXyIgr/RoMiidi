@@ -22,6 +22,7 @@ return {
 	"A Miserable Life - Decalius",
 	"A Skull Full Of Maggots",
 	"ACDC - Back In Black (3) [MIDIfind.Com]",
+	"Afterlife",
 	"ÁGua De Beber (Tom Jobim), Apenas Solo.Mid",
 	"Alice In Chains - Shame In You Bass",
 	"Alice In Chains - Shame In You Lead Guitar",
