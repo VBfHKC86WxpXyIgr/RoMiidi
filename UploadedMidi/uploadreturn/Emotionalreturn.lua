@@ -177,6 +177,7 @@ return {
 	"Good Days SZA(BEST VERSION)",
 	"Grandmas House Jaithep Raroengjai How To Make Millions Before Grandma Dies Piano Solo",
 	"Green Day - Last Night On Earth",
+	"GRIS - Gris, Pt. 1 & Pt. 2(B2EST VERSION)",
 	"Hakdo - Waltz For The Dead Clown",
 	"happy",
 	"Happy",
