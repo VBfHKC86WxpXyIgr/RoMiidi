@@ -259,6 +259,7 @@ return {
 	"Megadeth - Devils Island Lead Guitar",
 	"Megadeth - Devils Island Rhythm Guitar",
 	"Megadeth - Five Magics Lead Guitar",
+	"Megadeth - Five Magics Rhythm Guitar",
 	"Megadeth - Hanger 18",
 	"Megadeth - High Speed Dirt [MIDIfind.Com]",
 	"Megadeth - Holy Wars Bass",
