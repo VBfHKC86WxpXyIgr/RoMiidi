@@ -592,4 +592,5 @@ return {
 	"Zelda - Ocarina Of Time - Great Fairy'S Fountain",
 	"Кино - Спокойная ночь [Midistock.Ru] (1).Mid",
 	"Лана Дель Рей - White Mustang",
+	"君へ - Feryquitous(B2EST VERSION)",
 }
