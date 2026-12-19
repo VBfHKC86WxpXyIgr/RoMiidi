@@ -86,6 +86,7 @@ return {
 	"Phir Mohabbat Acoustic",
 	"Post Malone Ft. Ty Dolla $Ign - Psycho - Solo - Ravel Falskhern",
 	"Ruth B - Dandelions.",
+	"Sason Ki Maala",
 	"Shawn Mendes - Stitches - Solo - Ravel Falskhern",
 	"Shawn Mendes - There'S Nothing Holdin' Me Back - Solo - Ravel Falskhern",
 	"Shawn Mendes - Treat You Better - Solo - Ravel Falskhern",
