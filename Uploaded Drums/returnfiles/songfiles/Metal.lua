@@ -153,6 +153,7 @@ return {
 	"Eyeless - Slipknot ( Drums )",
 	"Eyeless -Without Metronome Added",
 	"Eyeless Cadence",
+	"Eyeless Inspirada Bateria RoMidi",
 	"Fade Into Obscurity Drum",
 	"Faget",
 	"Faith No More - A Small Victory [MIDIfind.com]",
