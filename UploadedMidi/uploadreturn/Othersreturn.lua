@@ -885,6 +885,7 @@ return {
 	"Rush Eb",
 	"RUSH Eb 2",
 	"Rush Z 3X9-2",
+	"Sason Ki Maala",
 	"Scatman Ski Ba Bop Dop Bop 1796638473104",
 	"SHUCKS BUT THE SCALES ARE MORE DIFFICULT",
 	"SHUCKS BUT THE SCALES ARE MUCH MORE DIFFICULT",
