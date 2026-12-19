@@ -346,6 +346,7 @@ return {
 	"Metallica - Harvester Of Sorrow [MIDIfind.Com]",
 	"Metallica - Helpless [MIDIfind.Com]",
 	"Metallica - Hit The Lights [MIDIfind.Com]",
+	"Metallica - Hit The Lights Cliff Burton Bass",
 	"Metallica - Hit The Lights James Hetfield",
 	"Metallica - Hit The Lights Kirk Hammett",
 	"Metallica - Holier Than Thou [MIDIfind.Com]",
