@@ -252,6 +252,7 @@ return {
 	"Master of Puppets",
 	"Megadeth - Devils Island",
 	"Megadeth - Devils Island [MIDIfind.Com]",
+	"Megadeth - Five Magics",
 	"Megadeth - Holy Wars",
 	"Megadeth - Holy Wars (Songparts.Com)",
 	"Megadeth - Holy Wars The Punishment (Drum)",
