@@ -188,6 +188,7 @@ return {
 	"HIM - Your Sweet 666 [MIDIfind.Com]",
 	"I Hate Myself And Want To Die (Drums + Guitar)",
 	"I Won't See You Tonight - Avenged Sevenfold",
+	"ImDead Slaughter To Prevail Drums Only",
 	"Infant Annihilator - Decapitation Fornication [MIDIfind.Com]",
 	"Inferia-Горизонт Событий-04-12-2026",
 	"Iron Maiden - Fear Of The Dark (Drum)",
