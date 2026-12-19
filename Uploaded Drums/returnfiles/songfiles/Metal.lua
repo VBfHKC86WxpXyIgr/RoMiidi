@@ -62,6 +62,7 @@ return {
 	"Bathory - Total Destruction",
 	"BeQuickOrBeDead",
 	"Bitchslap",
+	"Black Metal Rapido E Lento RoMidi",
 	"Black Sabbath - Black Sabbath [MIDIfind.Com]",
 	"Black Sabbath - Paranoid [MIDIfind.Com]",
 	"Black Sabbath - War Pigs (Drum)",
