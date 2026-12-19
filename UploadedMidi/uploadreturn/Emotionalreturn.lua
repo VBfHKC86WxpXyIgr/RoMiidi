@@ -81,6 +81,7 @@ return {
 	"Blue Bossa - Kenny Dorham(BEST VERSION)",
 	"Blue Hair - TV Girl",
 	"Blue Jeans",
+	"Blue Zenith - Xi(B2EST VERSION HARD)",
 	"Both Of Us- Idealism(B2EST VERSION)",
 	"Bruno Mars -",
 	"Bunda By Melly Goeslaw - Fikram",
