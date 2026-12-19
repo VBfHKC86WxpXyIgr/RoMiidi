@@ -258,6 +258,7 @@ return {
 	"Megadeth - Devils Island Bass",
 	"Megadeth - Devils Island Lead Guitar",
 	"Megadeth - Devils Island Rhythm Guitar",
+	"Megadeth - Five Magics Bass",
 	"Megadeth - Five Magics Lead Guitar",
 	"Megadeth - Five Magics Rhythm Guitar",
 	"Megadeth - Hanger 18",
