@@ -346,6 +346,7 @@ return {
 	"Metallica - Harvester Of Sorrow [MIDIfind.Com]",
 	"Metallica - Helpless [MIDIfind.Com]",
 	"Metallica - Hit The Lights [MIDIfind.Com]",
+	"Metallica - Hit The Lights James Hetfield",
 	"Metallica - Holier Than Thou [MIDIfind.Com]",
 	"Metallica - If Darkness Had A S0N",
 	"Metallica - If Darkness Had A Son James Hetfield",
