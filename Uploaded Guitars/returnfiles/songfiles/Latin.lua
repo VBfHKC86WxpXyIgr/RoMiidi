@@ -3,6 +3,7 @@ return {
 	"Amor-Emmanuel Cortes",
 	"Amor-Emmanuel Cortes - Electric Guitar",
 	"Canserbero - MaquiavéLico",
+	"Coffin Nails MF DOOM Guitar Only",
 	"Despacito",
 	"Desperado - Antonio Banderas - Cancion Del Mariachi",
 	"Desvelado By Bobby Pulido",
