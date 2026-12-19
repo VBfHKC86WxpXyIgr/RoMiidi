@@ -500,6 +500,7 @@ return {
 	"I Cant Take My Eye'S Of You Mhxa",
 	"I Do",
 	"I Do X Demons",
+	"I Just Threw Out The Love Of My Dreams - Weezer",
 	"I Like The Way You Kiss Me",
 	"I Want You Back - Jackson 5",
 	"I'M Not Taking My Sneakers Off, I Am Sneakers O'Toole",
