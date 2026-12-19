@@ -308,6 +308,7 @@ return {
 	"Metallica - Hardwired (Songparts.Com)",
 	"Metallica - Harvester Of Sorrow (2) [MIDIfind.Com]",
 	"Metallica - Hate Train (Songparts.Com)",
+	"Metallica - Hit The Lights",
 	"Metallica - Hit The Lights [MIDIfind.Com]",
 	"Metallica - If Darkness Had A Son",
 	"Metallica - Jump In The Fire",
