@@ -313,6 +313,7 @@ return {
 	"M2U-Phyxinon",
 	"Mac DeMarco - Chamber Of Reflection (1)",
 	"Mad Father - Old Doll Dutches",
+	"Magnolia M2U(B2EST VERSION)",
 	"Mahika",
 	"Malvinas Argentinas 🇦🇷",
 	"Marcha Nupcial",
