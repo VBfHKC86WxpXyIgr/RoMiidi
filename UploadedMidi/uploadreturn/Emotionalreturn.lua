@@ -405,6 +405,7 @@ return {
 	"Pantera - Death Rattle (Songparts.Com)",
 	"Parfum D'Etoiles - Ichika Aoba",
 	"Parfum Dtoiles (BEST VERSION)",
+	"Parousia - Xi(B2EST VERSION HARD)",
 	"Pasilyo - Sun Kissed Lola (Piano Cover)",
 	"Passion - Gabriel Albu(BEST VERSION)",
 	"Past Lives - Borns",
