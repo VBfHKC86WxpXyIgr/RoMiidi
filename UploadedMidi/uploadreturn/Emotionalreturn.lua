@@ -365,6 +365,7 @@ return {
 	"My Chemical Romance - Welcome To The Black Parade Piano",
 	"My Heart - Fikram",
 	"My-Love-Mine-All-Mine-Mitski-Arrangement(BEST VERSION)",
+	"Myosotis M2U (B2EST VERSION HARD)",
 	"Mystique(HUMAN BEST VERSION)",
 	"Nana - Endless Story",
 	"Nana - Nee Nana",
