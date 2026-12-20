@@ -33,6 +33,7 @@ return {
 	"Beastars - JUNO is in love -adult-",
 	"BEASTARS -Classical- For 2 Violins",
 	"BEFORE LIGHTS OUT",
+	"Beishimino-Xiangkouhe",
 	"Binary Data IV",
 	"BIRDBRAIN (Feat. Kasane Teto) - JamieP",
 	"Bleach - Nothing Can Be Explained",
