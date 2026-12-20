@@ -374,6 +374,7 @@ return {
 	"Mushroomhead - Episode 29 [MIDIfind.com]",
 	"Mushroomhead - Sun Doesn't Rise [MIDIfind.com]",
 	"Mushroomhead - The Wrist [MIDIfind.com]",
+	"Necrophagist",
 	"Necrophagist - Symbiotic In Theory [MIDIfind.Com]",
 	"Needled 24 7 2",
 	"New Computers - Girlfriends",
