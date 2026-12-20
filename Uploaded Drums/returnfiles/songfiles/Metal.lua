@@ -198,6 +198,7 @@ return {
 	"Iron Maiden - Fear Of The Dark (Drum)",
 	"Iron Maiden - The Trooper (Drum 162 Bpm)",
 	"Iron Maiden - The Trooper (Drum)",
+	"Iron Man Black Sabbath Bateria Only",
 	"Judas Priest - Breaking The Law [MIDIfind.Com]",
 	"Judas Priest - Diamonds And Rust [MIDIfind.Com]",
 	"Judas Priest - Electric Eye [MIDIfind.Com]",
