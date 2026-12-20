@@ -548,6 +548,7 @@ return {
 	"Jeopardy Theme - Misc Television Jeopardy",
 	"Joe Hisaishi - One Summer'S Day Mhxa",
 	"Josean Log - Chachacha [Piano]",
+	"Judgement By TryHardNinja {WIP}",
 	"Jujutsu Kaisen Season 2 OP2 - SPECIALZ - Piano Cover King Gnu",
 	"Julie Doiron - August 10",
 	"Julius-Fucik-Entry-Of-The-Gladiators-Piano-Version",
