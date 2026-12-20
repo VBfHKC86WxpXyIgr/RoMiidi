@@ -225,6 +225,7 @@ return {
 	"New Computers - Girlfriends REMIX (PIANO SOLO)",
 	"New Person, Same Old Mistakes - Tame Impala (Intro)",
 	"Nice Boys (TEMPOREX) (MS)",
+	"Nicole - Panaginip, Mhxa",
 	"Night Changes Piano Arr 1775503451731",
 	"NIGHT DANCER - Imase",
 	"Nights - Frank Ocean",
