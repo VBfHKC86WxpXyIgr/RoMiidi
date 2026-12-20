@@ -126,5 +126,6 @@ return {
 	"input 1777578189898 1",
 	"INTERMISSION TIME",
 	"Shadow Bonnie Music Box",
+	"The Living Tombstone - It'S Been So Long (FNaF 2 Song)",
 	"Undertale OST - Hopes And Dreams",
 }
