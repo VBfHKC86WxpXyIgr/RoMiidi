@@ -96,6 +96,7 @@ return {
 	"FNAF",
 	"FNAF - Dream Your Dream (WIP)",
 	"FNAF - I Got No Time",
+	"FNAF - This Comes From Inside (Remake)",
 	"Fpd Ff7 Botsu 8 MIDI (WIP)",
 	"Full Moon Full Life (Persona 3 Reload)",
 	"Gaster's Theme - Toby Fox",
