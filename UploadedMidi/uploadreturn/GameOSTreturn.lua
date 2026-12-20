@@ -128,4 +128,5 @@ return {
 	"In Absentia ΛΟΓΟΣ - ULTRAKILL Layer 8-1 Theme (Boxx Cover) (Wip)",
 	"input 1777578189898 1",
 	"INTERMISSION TIME",
+	"The Final Strategy Piano",
 }
