@@ -57,6 +57,7 @@ return {
 	"Color Your Night (Persona 3 Reload)",
 	"Cornfield Chase",
 	"Creo - Flow",
+	"Crumbling Dreams(FNaFSL Ballora'S Music Box Theme)",
 	"Daisy Bell (1892)",
 	"Deadlocked (Geometry Dash)",
 	"Death By Glamour Piano",
@@ -127,9 +128,4 @@ return {
 	"In Absentia ΛΟΓΟΣ - ULTRAKILL Layer 8-1 Theme (Boxx Cover) (Wip)",
 	"input 1777578189898 1",
 	"INTERMISSION TIME",
-	"Judgement By TryHardNinja {WIP}",
-	"Shadow Bonnie Music Box",
-	"Shadrow - Never Be Alone (FNAF4 Song)",
-	"The Living Tombstone - It'S Been So Long (FNaF 2 Song)",
-	"Undertale OST - Hopes And Dreams",
 }
