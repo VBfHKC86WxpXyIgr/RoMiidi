@@ -87,6 +87,7 @@ return {
 	"JoganKoshalWorldCom Converted By Jukeblocks",
 	"John Cena Op",
 	"JOHN.I'm still standing K",
+	"Judgement By TryHardNinja {WIP}",
 	"Justin Bieber - Love Yourself - Solo - Ravel Falskhern",
 	"K6XIWC7S03.Mp3",
 	"Kabhi Na Kabhi To Miloge Piano Melody 2",
