@@ -19,6 +19,7 @@ return {
 	"1Granny Ambience - Lambjelly4",
 	"738567 Dj-N-Theory-Of-Everything- Converted By Jukeblocks",
 	"After School Jamboree",
+	"Afton Family - FNAF SONG",
 	"Animation Warrior Theme - Nighthawk22",
 	"Animation Warrior Theme - NightHawk22 MIDI Piano Arrangement 1AG",
 	"Anybody Can Find Love (Except You ) - Hkmori Breakcore",
