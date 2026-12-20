@@ -165,6 +165,7 @@ return {
 	"Rush E Normal",
 	"Sae Vs Everyone Blue Lock (BEST VERSION)",
 	"Sayonara Cross Teck-07-04-2026",
+	"School Days - Mitsumeru Yori Ha Shiawase",
 	"Scott Joplin'S The Entertainer MIDI FULL",
 	"Self Embodiment of Perfection (Mahito Theme)",
 	"Shadow Of Love Nana",
