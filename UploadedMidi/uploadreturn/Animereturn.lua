@@ -151,6 +151,7 @@ return {
 	"Path Of The Wind - Totoro OST Mhxa",
 	"pf solo",
 	"PIANO - Hakari Dance Theme「Admiring You」Private Pure Love Train - Jujutsu Kaisen (1)",
+	"Pirates Of The Caribbean - He'S A Pirate (3)",
 	"popipo - Hatsune miku - midi by tutogamer2a - WIP",
 	"Promise Neverland - Isabella'S Lullaby Mhxa",
 	"Radiohead - No Surprises",
