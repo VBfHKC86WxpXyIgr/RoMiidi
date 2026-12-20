@@ -125,6 +125,7 @@ return {
 	"Etude Op. 10 No. 2 Chromatique - Frederic Chopin (Finished)",
 	"Etude Op.10 No.1 Waterfall Chopin In C Major",
 	"ÉTude Opus 10 No 5 In G♭ Major",
+	"Etude-In-C-Minor-Opus-10-Nr-12",
 	"Etude-In-E-Minor-Opus-25-Nr-5",
 	"Evgeny Grinko - Valse( VYCOg-YglNM )",
 	"EvGeny Grinko-Valse",
