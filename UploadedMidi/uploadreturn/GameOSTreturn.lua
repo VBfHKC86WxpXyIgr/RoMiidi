@@ -66,6 +66,7 @@ return {
 	"Deltarune Chapter 5 - Flower Man",
 	"Descend [PianoSolo]",
 	"Dialtone - MIDI",
+	"Die In A Fire (A FNAF 3 Song) - The Living Tombstone",
 	"DJ Nate Theory Of Everything 3.Mid",
 	"DJVI - Base After Base (Geometry Dash)",
 	"Doki Doki Literature Club - Main Theme - ShinkoNetCavy",
