@@ -265,6 +265,7 @@ return {
 	"Rush E Mobile",
 	"Rusino - Looping The Rooms (Piano Cover)",
 	"Sempurna By Andra And The Backbone",
+	"Shadrow - Never Be Alone (FNAF4 Song)",
 	"Shooting Stars - Piano Solo Arrangement",
 	"Should I Add More Instruments To This (MS - Prolly Fixed)",
 	"SHUCKS ENDING CUTCENE PIANO COVER",
