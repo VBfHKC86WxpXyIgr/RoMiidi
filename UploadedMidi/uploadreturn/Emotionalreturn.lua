@@ -471,6 +471,7 @@ return {
 	"Self Aware - Temper City (Piano)",
 	"Serenade Of Red Moon Of Adulthood",
 	"Sesi Potret - Enau",
+	"Shean - Ako Ang Bagyo ,Mhxa",
 	"Shiloh Dynasty - Hesitation",
 	"Shiro Sagisu - Soundscape To Ardor [MIDIfind.Com]",
 	"Show Me The Sky(BEST VERSION)",
