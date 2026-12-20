@@ -135,6 +135,7 @@ return {
 	"Mrs GREEN APPLE - Inferno",
 	"Nana OST Omoide Hasegawa Tomoki",
 	"Naruto - Wind",
+	"Never Be Alone Original FNaF Song By Shadrow",
 	"Never Meant To Belong - Bleach",
 	"Never Meant To Belong (Bleach OST)",
 	"New Darling",
