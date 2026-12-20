@@ -408,6 +408,7 @@ return {
 	"Flyday Chinatown (Piano) CANCIONES Que Se Hicieron MEME En PIANO",
 	"Fnaf - Join Us For A Bite",
 	"Fnaf Die In A Fire",
+	"FNaF Song Its Me - Tryhard Ninja (ULTIMATE REMIX!!!!) By Mega Toxtricity",
 	"FNF Taimuresu - Maevings Taimuresu",
 	"Fnf Thearchy - Seven2030291",
 	"For The Delta",
