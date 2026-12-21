@@ -297,6 +297,7 @@ return {
 	"Pachelbel Canon",
 	"Panchiko - D E A T H M E T A L (WIP) (1)",
 	"Panzerlied",
+	"Pas De DeuxV1 (BE2ST VERSION)",
 	"Pasilyo - Sun Kissed Lola (Piano Cover)",
 	"Pathetique 3",
 	"Pedih Last Child 1780246257149",
