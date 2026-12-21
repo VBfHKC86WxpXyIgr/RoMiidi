@@ -416,6 +416,7 @@ return {
 	"Passion - Gabriel Albu(BEST VERSION)",
 	"Past Lives - Borns",
 	"Paul Anka X Doja Cat - Put Your Head On My Shoulder X Streets Mp3pm Trimmed By Jukeblocks Converted By Jukeblocks",
+	"Peaceful Sleep(B2EST VERSION)",
 	"Phases Of The Moon Xi(B2EST VERSION HARD)",
 	"Phelng-Kil-Rung-Near-Dawn",
 	"Piano San Sebastian Sonata Arctica",
