@@ -327,6 +327,7 @@ return {
 	"Meaningful Love",
 	"Meaningful Love(BEST VERSION)",
 	"Melancholic Piece(B2EST VERSION)",
+	"Melancholy (B2EST VERSION)",
 	"Melting Evgeny Grinko(BEST VERSION)",
 	"Melukis Senja - Budi Doremi -Fikram",
 	"Memento Mori (B2EST VERSION)",
