@@ -404,6 +404,7 @@ return {
 	"Osbourne Ozzy - Walk On Water [MIDIfind.Com]",
 	"Painkiller",
 	"Pantera - 5 Minutes Alone [MIDIfind.Com]",
+	"Pantera - A New Level",
 	"Pantera - A New Level [MIDIfind.Com]",
 	"Pantera - Becoming (Songparts.Com)",
 	"Pantera - Becoming [MIDIfind.com]",
