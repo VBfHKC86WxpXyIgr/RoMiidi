@@ -519,6 +519,7 @@ return {
 	"That'S Life - Frank Sinatra(BEST VERSION)",
 	"The Dance We Waited For - Moayad Aljabal",
 	"The Entertainer (Jazz Best Version)",
+	"The Eternal Bond Of Stargazin(B2EST VERSION)",
 	"The FatRat - Unity",
 	"The Greatest Showman - A Million Dreams",
 	"The Haunted Youth-Teen Rebel-08-02-2026",
