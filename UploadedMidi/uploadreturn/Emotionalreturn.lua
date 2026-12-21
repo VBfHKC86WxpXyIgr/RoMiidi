@@ -411,6 +411,7 @@ return {
 	"Parfum D'Etoiles - Ichika Aoba",
 	"Parfum Dtoiles (BEST VERSION)",
 	"Parousia - Xi(B2EST VERSION HARD)",
+	"Pas De DeuxV1 (BE2ST VERSION)",
 	"Pasilyo - Sun Kissed Lola (Piano Cover)",
 	"Passion - Gabriel Albu(BEST VERSION)",
 	"Past Lives - Borns",
