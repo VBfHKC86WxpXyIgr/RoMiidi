@@ -504,6 +504,7 @@ return {
 	"I Do X Demons",
 	"I Just Threw Out The Love Of My Dreams - Weezer",
 	"I Like The Way You Kiss Me",
+	"I Thought I Saw Your Face Today - She & Him",
 	"I Want You Back - Jackson 5",
 	"I'M Not Taking My Sneakers Off, I Am Sneakers O'Toole",
 	"I'Ve Been So Sober",
