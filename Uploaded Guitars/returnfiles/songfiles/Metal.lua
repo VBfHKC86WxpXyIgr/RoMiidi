@@ -478,6 +478,7 @@ return {
 	"Pantera - 10'S [MIDIfind.Com]",
 	"Pantera - 5 Minutes Alone [MIDIfind.Com]",
 	"Pantera - A New Level [MIDIfind.Com]",
+	"Pantera - A New Level Bass",
 	"Pantera - A New Level Guitar",
 	"Pantera - Becoming [MIDIfind.Com]",
 	"Pantera - By Demons Be Driven [MIDIfind.Com]",
