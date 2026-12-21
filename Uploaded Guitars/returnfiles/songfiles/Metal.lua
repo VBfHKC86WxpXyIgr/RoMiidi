@@ -498,6 +498,7 @@ return {
 	"Pantera - Fucking Hostile [MIDIfind.Com]",
 	"Pantera - Good Friends And A Bottle Of Pills",
 	"Pantera - Hard Lines, Sunken Cheeks Guitar",
+	"Pantera - Hard Lines, Sunken Cheeks Overdub",
 	"Pantera - Heresy [MIDIfind.Com]",
 	"Pantera - Heresy Bass",
 	"Pantera - Heresy Guitar",
