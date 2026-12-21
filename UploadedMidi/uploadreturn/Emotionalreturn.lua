@@ -573,6 +573,7 @@ return {
 	"Việt Nam I love impossible",
 	"Vina Panduwinata - Kumpul Bocah",
 	"Virgoun Surat Cinta Untuk Starla Roblox",
+	"Visions Of Blueberry Boulevard(B2EST VERSION)",
 	"Vocals For Now Not Ever Motifs Live Bb",
 	"Vocals THY-Teen Rebel LIVE V2",
 	"Wait For U",
