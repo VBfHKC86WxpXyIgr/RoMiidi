@@ -207,6 +207,7 @@ return {
 	"You Can Become A Hero",
 	"You Say Run - My Hero Academia OST",
 	"Your Lie In April - Orange",
+	"Your Lie In April OP - Did It Reach Her ,Mhxa",
 	"YOUR NAME - SPARKLE Mhxa",
 	"Your Reality",
 	"센과 치히로의 행방불명 OST Always With Me By (Pianicast) Mhxa",
