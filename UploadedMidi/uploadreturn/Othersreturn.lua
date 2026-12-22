@@ -556,6 +556,7 @@ return {
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Song Of Storms",
+	"Sparta Remix",
 	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
 	"The Shop From Pikuniku",
 }
