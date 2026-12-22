@@ -67,6 +67,7 @@ return {
 	"DELTARUNE - It’s TV Time!",
 	"DELTARUNE - Lost Girl (Chapter 2)",
 	"Deltarune - THE WORLD REVOLVING",
+	"Deltarune - The World Revolving - MIDI By LukeeGD",
 	"Deltarune Chapter 5 - Flower Man",
 	"Descend [PianoSolo]",
 	"Dialtone - MIDI",
