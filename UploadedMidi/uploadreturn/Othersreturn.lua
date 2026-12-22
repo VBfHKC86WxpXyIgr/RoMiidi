@@ -553,6 +553,7 @@ return {
 	"Joe Hisaishi - One Summer'S Day Mhxa",
 	"Josean Log - Chachacha [Piano]",
 	"Jump Up Superstar",
+	"Kevin MacLeod - Amazing Plan",
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
 	"Meatball Parade - Kevin MacLeod",
 	"Ninjago Overture",
