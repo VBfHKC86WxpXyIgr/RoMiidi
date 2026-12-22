@@ -133,6 +133,7 @@ return {
 	"INTERMISSION TIME",
 	"Its Raining Somewhere Else IYK",
 	"The Final Strategy Piano",
+	"Touhou 8 - Imperishable Night - Reach For The Moon, Immortal Smoke (月まで届け、不死の煙), Mhxa",
 	"Touhou 8 Imperishable Night - Nostalgic Blood Of The East ~ Old World (懐かしき東方の血), Mhxa",
 	"TripleTrouble",
 }
