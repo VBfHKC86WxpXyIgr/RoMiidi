@@ -37,6 +37,7 @@ return {
 	"Limp Bizkit - Counterfeit [MIDIfind.Com]",
 	"Limp Bizkit - Livin It Up [MIDIfind.Com]",
 	"Limp Bizkit - My Way",
+	"Limp Bizkit - Nookie",
 	"Limp Bizkit Livin It Up (2)",
 	"Limp Bizkit Livin It Up (3)",
 	"LIMP BIZKIT.Take A Look Around",
