@@ -562,6 +562,7 @@ return {
 	"Sparta Remix",
 	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
 	"The Shop From Pikuniku",
+	"The Show Must Be Go - Kevin Macleod",
 	"WIGGLECORE",
 	"Весёлая мелодия (Лунтик и его друзья)",
 	"Титры (Лунтик и его друзья)",
