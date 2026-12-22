@@ -560,4 +560,5 @@ return {
 	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
 	"The Shop From Pikuniku",
 	"WIGGLECORE",
+	"Титры (Лунтик и его друзья)",
 }
