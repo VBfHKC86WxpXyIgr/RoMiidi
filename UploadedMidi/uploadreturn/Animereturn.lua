@@ -66,6 +66,7 @@ return {
 	"Demon Slayer OP - Gurenge Mhxa",
 	"Demon Slayer OP Mhxa",
 	"Detective Conan Main Theme Katsuo Ono Band Detective Conan Main Theme 1786052934612",
+	"Domestic Na Kanojo OP By MrPianominion - Crying For Rain (Kawaki Wo Ameku) - Minami (ドメスティックな彼女),Mhxa",
 	"Doraemon - No Uta",
 	"Dragon Ball Kai - Dragon Soul",
 	"Eldoraudio-Ai No Uta",
