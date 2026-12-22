@@ -558,6 +558,7 @@ return {
 	"Meatball Parade - Kevin MacLeod",
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
+	"Scheming Weasel - Kevin MacLeod",
 	"Sneaky Snitch - Kevin MacLeod",
 	"Song Of Storms",
 	"Sparta Remix",
