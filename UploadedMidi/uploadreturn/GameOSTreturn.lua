@@ -132,6 +132,7 @@ return {
 	"input 1777578189898 1",
 	"INTERMISSION TIME",
 	"Its Raining Somewhere Else IYK",
+	"Sakuya Izayoi Theme - Lunar Clock Luna Dial Touhou 6,Mhxa",
 	"The Final Strategy Piano",
 	"Touhou 12 - At The End Of Spring (春の湊に), Mhxa",
 	"Touhou 8 - Imperishable Night - Reach For The Moon, Immortal Smoke (月まで届け、不死の煙), Mhxa",
