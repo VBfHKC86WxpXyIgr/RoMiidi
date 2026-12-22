@@ -259,6 +259,7 @@ return {
 	"Ricky Montgomery - Line Without A Hook [FULL]",
 	"Risk It All - Bruno Mars",
 	"Robert-Miles-Children-20240118103815-Nonstop2k.Com",
+	"Romantic Piano Cover Summertime By Cinnamons X Evening Cinema By MrPianominion,Mhxa",
 	"Roommates - Malcolm Todd",
 	"Rush AREA 51 + Drums",
 	"Rush E – lyre only",
