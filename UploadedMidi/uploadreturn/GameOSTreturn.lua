@@ -130,4 +130,5 @@ return {
 	"INTERMISSION TIME",
 	"Its Raining Somewhere Else IYK",
 	"The Final Strategy Piano",
+	"TripleTrouble",
 }
