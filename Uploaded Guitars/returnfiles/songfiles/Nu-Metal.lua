@@ -34,6 +34,7 @@ return {
 	"KornGot The Life",
 	"La Distancia Para Un Duelo",
 	"Limp Bizkit - Break Stuff (2) [MIDIfind.Com]",
+	"Limp Bizkit - Counterfeit [MIDIfind.Com]",
 	"Limp Bizkit - Livin It Up [MIDIfind.Com]",
 	"Limp Bizkit - My Way",
 	"LIMP BIZKIT.Take A Look Around",
