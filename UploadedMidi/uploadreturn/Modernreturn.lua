@@ -218,6 +218,7 @@ return {
 	"Moonlight Sonata M3 (MS)",
 	"Mora X Jhay Cortez - 512 Instrumental Piano Tutorial Partitura Karaoke MIDI",
 	"Mr Sandman.Mid",
+	"MrPianominion - Kenshi Yonezu - LOSER - HARD Style ,Mhxa",
 	"mrs magic",
 	"Mrs Magic - Strawberry Guy",
 	"Mundo By IV Of Spades",
