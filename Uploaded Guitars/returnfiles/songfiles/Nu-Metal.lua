@@ -38,6 +38,7 @@ return {
 	"Limp Bizkit - Livin It Up [MIDIfind.Com]",
 	"Limp Bizkit - My Way",
 	"Limp Bizkit Livin It Up (2)",
+	"Limp Bizkit Livin It Up (3)",
 	"LIMP BIZKIT.Take A Look Around",
 	"Linkin Park - Numb [MIDIfind.Com]",
 	"Linkin Park - One Step Closer [MIDIfind.Com]",
