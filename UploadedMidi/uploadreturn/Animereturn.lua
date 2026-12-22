@@ -5,6 +5,7 @@ return {
 	"[COMPLETE] Bloody Stream (JoJo'S Bizarre Adventure)",
 	"[DDLC] Poem Panic! [Piano Arrangement]",
 	"[FULL] Dystopia - The Iceblade Sorcerer Shall Rule The World OP - Piano Arrangement",
+	"「 ꕤ 」 DAI DAI DAI KIRAI (WIP 56.6%)",
 	"【FREE】Lucky",
 	"@Brunomars - Locked Out Of Heaven (Lyrics) 1777128424549",
 	"1440-Jojos-Bizarre-Adventure-Awaken-Pilla-Makoto-V1",
