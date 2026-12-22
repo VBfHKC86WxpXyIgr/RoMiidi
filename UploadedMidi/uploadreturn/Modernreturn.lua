@@ -113,6 +113,7 @@ return {
 	"Faint - Linkin Park Faint",
 	"Forever - The Little Dippers",
 	"Forsaken - Through Patches Of Violet (Hacklord LMS)",
+	"FREEDOM DIVE, Mhxa",
 	"From The Start - Laufey",
 	"From The Start (Laufey) (MS)",
 	"Fujii Kaze - Shinunoga E-Wa - (藤井 風 - 死ぬのがいいわ)",
