@@ -554,4 +554,5 @@ return {
 	"Jump Up Superstar",
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
 	"Ninjago Overture",
+	"Song Of Storms",
 }
