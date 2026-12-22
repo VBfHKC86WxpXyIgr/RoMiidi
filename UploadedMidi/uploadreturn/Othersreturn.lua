@@ -555,4 +555,5 @@ return {
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
 	"Ninjago Overture",
 	"Song Of Storms",
+	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
 }
