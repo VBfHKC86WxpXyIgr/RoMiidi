@@ -556,6 +556,7 @@ return {
 	"Meatball Parade - Kevin MacLeod",
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
+	"Sneaky Snitch - Kevin MacLeod",
 	"Song Of Storms",
 	"Sparta Remix",
 	"Super Mario Odyssey - Jump Up Super Star - Misc Computer Games Jump Up Superstar! (1)",
