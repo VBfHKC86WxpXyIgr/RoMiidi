@@ -553,6 +553,7 @@ return {
 	"Josean Log - Chachacha [Piano]",
 	"Jump Up Superstar",
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
+	"Meatball Parade - Kevin MacLeod",
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Song Of Storms",
