@@ -129,6 +129,7 @@ return {
 	"Guns N Roses - Sweet Child O' Mine (1)",
 	"Guzzx - Xingpei",
 	"Habang Buhay",
+	"Hatsune Miku - Senbonzakura THE ULTIMATE MASTERPIECE By MrPianoMinion, Mhxa",
 	"Her - JVKE",
 	"Here Comes The Boy (Piano Fragment) (MS)",
 	"Hey There Delilah",
