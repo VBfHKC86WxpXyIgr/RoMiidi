@@ -554,6 +554,7 @@ return {
 	"Josean Log - Chachacha [Piano]",
 	"Jump Up Superstar",
 	"Kevin MacLeod - Amazing Plan",
+	"Local Forecast - Kevin MacLeod",
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
 	"Meatball Parade - Kevin MacLeod",
 	"Ninjago Overture",
