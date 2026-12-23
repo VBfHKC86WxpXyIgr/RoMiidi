@@ -585,6 +585,7 @@ return {
 	"V26025gc0000d8j9slfog65qblpsq1l0",
 	"V26025gc0000d8j9slfog65qblpsq1l0 (1)",
 	"V26044gc0000dcen8b7og65o3i64g6og",
+	"Whiplash-Caravan By B.F.",
 	"WIGGLECORE",
 	"YrNihilist",
 	"Весёлая мелодия (Лунтик и его друзья)",
