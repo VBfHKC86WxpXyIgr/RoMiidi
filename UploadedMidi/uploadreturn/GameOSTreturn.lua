@@ -11,6 +11,7 @@ return {
 	"[Black MIDI] The Classic Black Medley",
 	"[COMPLETE] Your Reality (Doki Doki Literature Club Credits)",
 	"[JvP] Electroman Adventures - Geometry Dash",
+	"[Touhou The Embodiment Of Scarlet Devil] - Septette For The Dead Princess (Marasy - Phantasm Play〈Sleep 2〉 For The Sleeping Princess),MHXA",
 	"[ULTRAKILL OST] Requiem.Mid",
 	"[UndertaleOST-100]Megalovania - Toby Fox",
 	"16161616",
