@@ -126,6 +126,7 @@ return {
 	"Heartbeat Heartbreak (Persona 4)",
 	"Heroes Main",
 	"Home - Were Finally Landing 65702210",
+	"Hopes And Dreams",
 	"Hyperfun.mp3",
 	"Idina-Menzel-Let-It-Go-Piano-Version-AwesomeFunguy-20170701215652-Nonstop2k.Com",
 	"Impact & Orbit1 - Stay",
