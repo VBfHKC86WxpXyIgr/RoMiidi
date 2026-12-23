@@ -306,6 +306,7 @@ return {
 	"Took Her To the O - King Vonn",
 	"Took Her To The O- King Von",
 	"Torete - Moonstar88",
+	"Tyler The Creator Ft Kali Uchis - See You Again - Solo - Skynyrd Fraefolgwyn",
 	"Tyler, The Creator - DOGTOOTH",
 	"Tyler, The Creator - EARFQUAKE",
 	"Tyler, The Creator - IGOR'S THEME",
