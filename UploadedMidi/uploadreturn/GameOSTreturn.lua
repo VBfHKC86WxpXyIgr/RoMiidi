@@ -6,6 +6,7 @@ return {
 	"'Rocket Jump Waltz' (Piano Arrangement Of Team Fortress 2 Soundtrack)",
 	"'Team Fortress 2 (Main Theme)' (Piano Arrangement Of Team Fortress 2 Soundtrack)",
 	"'Upgrade Station' (Piano Arrangement Of Team Fortress 2 Soundtrack)",
+	"(Original Theme Last Remote From Touhou 11 Subterranean Animism) [Yuuhei Satellite] A Shower Of Cherry Blossoms In The Moonlight, A Wind Among The Flowers ,MHXA",
 	"(REUPLOAD) Kevin MacLeod - Olde Timey",
 	"[Black MIDI] Bad Apple!! 1 Million Notes v3 (fixed piano)",
 	"[Black MIDI] The Classic Black Medley",
