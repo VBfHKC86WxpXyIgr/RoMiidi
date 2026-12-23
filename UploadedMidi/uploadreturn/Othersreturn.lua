@@ -568,6 +568,7 @@ return {
 	"The Shop From Pikuniku",
 	"The Show Must Be Go - Kevin Macleod",
 	"V14044g50000dch4lv7og65ha45il2hg",
+	"V15044gf0000dci5147og65gubgeri90",
 	"V26044gc0000dcen8b7og65o3i64g6og",
 	"WIGGLECORE",
 	"Весёлая мелодия (Лунтик и его друзья)",
