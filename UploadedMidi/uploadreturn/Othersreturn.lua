@@ -286,6 +286,7 @@ return {
 	"Dễ Thay đổI",
 	"Để TôI ÔM Em BằNg Giai ĐIệU NàY X Có HẹN VớI Thanh XuâN",
 	"Dead Silence Theme",
+	"Deblacking Psi The Song (1)",
 	"Decline",
 	"Deftones - Diamond Eyes Square Synth",
 	"Deftones - Entombed Synth",
