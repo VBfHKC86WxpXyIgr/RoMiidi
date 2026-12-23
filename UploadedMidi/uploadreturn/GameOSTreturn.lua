@@ -11,6 +11,7 @@ return {
 	"[Black MIDI] The Classic Black Medley",
 	"[COMPLETE] Your Reality (Doki Doki Literature Club Credits)",
 	"[JvP] Electroman Adventures - Geometry Dash",
+	"[Touhou Perfect Cherry Blossom] Necro-Fantasia - Yukari Yakumo'S Theme (New Audio Source Remake) - Marasy Yazyup ,Mhxa",
 	"[Touhou The Embodiment Of Scarlet Devil] - Septette For The Dead Princess (Marasy - Phantasm Play〈Sleep 2〉 For The Sleeping Princess),MHXA",
 	"[ULTRAKILL OST] Requiem.Mid",
 	"[UndertaleOST-100]Megalovania - Toby Fox",
