@@ -11,6 +11,7 @@ return {
 	"[Black MIDI] Bad Apple!! 1 Million Notes v3 (fixed piano)",
 	"[Black MIDI] The Classic Black Medley",
 	"[COMPLETE] Your Reality (Doki Doki Literature Club Credits)",
+	"[Final Remaster Version] Last Remote - Touhou Subterranean Animism, Extra Stage Theme ,Mhxa",
 	"[JvP] Electroman Adventures - Geometry Dash",
 	"[Touhou Perfect Cherry Blossom] Necro-Fantasia - Yukari Yakumo'S Theme (New Audio Source Remake) - Marasy Yazyup ,Mhxa",
 	"[Touhou The Embodiment Of Scarlet Devil] - Septette For The Dead Princess (Marasy - Phantasm Play〈Sleep 2〉 For The Sleeping Princess),MHXA",
