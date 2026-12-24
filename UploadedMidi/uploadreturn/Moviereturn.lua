@@ -95,4 +95,5 @@ return {
 	"John Cena Op",
 	"JOHN.I'm still standing K",
 	"Sleep Well - CG5",
+	"Stranger Things - Main Theme (Updated)",
 }
