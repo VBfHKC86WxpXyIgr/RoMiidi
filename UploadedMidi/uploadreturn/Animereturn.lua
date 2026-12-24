@@ -26,6 +26,7 @@ return {
 	"Aozora No Rhapsody From Miss Kobayashi'S Maid Dragon (Short Version)",
 	"Asphyxia - Tokyo Ghoul Re; OP",
 	"Asu No Yozora Shoukaihan (1).Mid (2)",
+	"AUD NK0188",
 	"audio2midi",
 	"Bad Apple",
 	"bad apple 4.6 million",
