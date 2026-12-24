@@ -251,6 +251,7 @@ return {
 	"Lithium - Nirvana Drums And Leadsheet",
 	"Lorna Shore - Oblivion (Songparts.Com)",
 	"Master of Puppets",
+	"Mayhem - Freezing Moon",
 	"Megadeth - Devils Island",
 	"Megadeth - Devils Island [MIDIfind.Com]",
 	"Megadeth - Five Magics",
