@@ -254,6 +254,7 @@ return {
 	"Malmsteen Yngwie - Trilogy Suite Opus 5 (2) [MIDIfind.Com]",
 	"Mayhem - Freezing Moon [MIDIfind.Com]",
 	"Mayhem - Freezing Moon Lead Guitar",
+	"Mayhem - Freezing Moon Rhythm Guitar",
 	"Mayhem - Necrolust [MIDIfind.Com]",
 	"Megadeth - Devils Island [MIDIfind.Com]",
 	"Megadeth - Devils Island Bass",
