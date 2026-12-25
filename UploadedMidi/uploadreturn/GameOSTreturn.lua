@@ -23,6 +23,7 @@ return {
 	"1Granny Ambience - Lambjelly4",
 	"738567 Dj-N-Theory-Of-Everything- Converted By Jukeblocks",
 	"After School Jamboree",
+	"AFTERIMAGE - -Sonic. EXE OBLIVION OST",
 	"Afton Family - FNAF SONG",
 	"An Enigmatic Encounter - Undertale Last Breath (I Post For Midi)",
 	"Animation Warrior Theme - Nighthawk22",
