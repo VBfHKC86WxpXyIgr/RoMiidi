@@ -567,6 +567,7 @@ return {
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Scheming Weasel - Kevin MacLeod",
+	"Skaner - Wakacyjny Romans",
 	"Sneaky Snitch - Kevin MacLeod",
 	"Song Of Storms",
 	"Sparta Remix",
