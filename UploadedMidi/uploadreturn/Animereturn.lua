@@ -188,6 +188,7 @@ return {
 	"shock-attack-on-titan-ed6",
 	"Silhouette By KANA-BOON Opening 16 Kvneir",
 	"Sincerely - Violet Evergarden OP Mhxa",
+	"Skeeter Davis - The End Of The World",
 	"Sono Chi No Sadame - Jojo's Bizarre Adventure",
 	"SPIN",
 	"Spirited Away - Inochi No Namae - The Name Of Life.Mid",
