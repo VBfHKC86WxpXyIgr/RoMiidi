@@ -564,6 +564,7 @@ return {
 	"Local Forecast - Kevin MacLeod",
 	"Longinus - Xi (Piano Solo Arrange) - W96844x7zb",
 	"Meatball Parade - Kevin MacLeod",
+	"Nelward - Hi Octave",
 	"Ninjago Overture",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Scheming Weasel - Kevin MacLeod",
