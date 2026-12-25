@@ -656,6 +656,7 @@ return {
 	"Vincent - Raining Blood (1)",
 	"VØJ & Narvent - Memory Reboot",
 	"War - Burzum",
+	"War Pigs Guitarra",
 	"WASP - On Your Knees [MIDIfind.Com]",
 	"World-Of-Shit.Mid",
 	"Мастер - 2000 лет (Иуда) [MIDIfind.Com]",
