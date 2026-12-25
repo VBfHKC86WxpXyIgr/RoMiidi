@@ -10,6 +10,7 @@ return {
 	"(WARNING!!!!!) [Black MIDI] Haha Song DEATH SUSCHI MODE 79,323 NOTES !!!!!",
 	"[Audio] Sashley - XD MEME ~ Collab - Danidanijr & Orangepaprika 67",
 	"[Black MIDI] Haha Song DEATH SUSCHI MODE (2)",
+	"[Black Midi] One Octave",
 	"[Black MIDI] RUSH E CURSED REMIX",
 	"[DPSP] Aragami - Xi",
 	"[Plm] Psi The Song With 12.566 Million Notes (Audio)",
