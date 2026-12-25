@@ -13,6 +13,7 @@ return {
 	"17011Cry - Cigarettes After Sex",
 	"17011DebraYume Lord Huron - The Night We Met (WWM)",
 	"17011Genshin Impact Main Theme",
+	"17011K. (Cigarettes After Sex) - LucíA Ye Wang",
 	"17011Naruto OST - Samidare",
 	"1JoJo Vento Aureo OP 2 Traitor'S Requiem (Uragirimono No Requiem)",
 	"1Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
