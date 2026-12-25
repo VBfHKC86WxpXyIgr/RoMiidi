@@ -11,6 +11,7 @@ return {
 	"1440-Jojos-Bizarre-Adventure-Awaken-Pilla-Makoto-V1",
 	"17011Avengers Doomsday End Of The World-Sienna Spiro WIP",
 	"17011Cry - Cigarettes After Sex",
+	"17011DebraYume Lord Huron - The Night We Met (WWM)",
 	"17011Genshin Impact Main Theme",
 	"1JoJo Vento Aureo OP 2 Traitor'S Requiem (Uragirimono No Requiem)",
 	"1Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
