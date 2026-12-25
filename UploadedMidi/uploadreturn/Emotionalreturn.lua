@@ -321,6 +321,7 @@ return {
 	"Malvinas Argentinas 🇦🇷",
 	"Marcha Nupcial",
 	"Margaret - Lana Del Rey",
+	"Mariah Carey - All I Want For Christmas Is You 2",
 	"Married Life - Fikram",
 	"MấT KếT NốI",
 	"Mattyeux, Princesse Chelsea - Sometimes (Some Changes)",
