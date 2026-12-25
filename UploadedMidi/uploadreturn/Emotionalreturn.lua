@@ -518,6 +518,7 @@ return {
 	"Thằng điên impossible",
 	"Thằng điên normal",
 	"That'S Life - Frank Sinatra(BEST VERSION)",
+	"The Cure - Olivia Rodrigo (Fixed)",
 	"The Dance We Waited For - Moayad Aljabal",
 	"The Entertainer (Jazz Best Version)",
 	"The Eternal Bond Of Stargazin(B2EST VERSION)",
