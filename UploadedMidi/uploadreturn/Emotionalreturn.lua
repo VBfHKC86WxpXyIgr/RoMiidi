@@ -600,6 +600,7 @@ return {
 	"Yang Patah Tumbuh, Yang Hilang Berganti -Banda Neira Version 2 - Fikram",
 	"Yiruma - Maybe - Fikram",
 	"You - Vietra(B2EST VERSION)",
+	"You Are Not Alone",
 	"You'Re A Mean One Mr Grinch (Jazz BEST VERSION HARD)",
 	"You'Re Not Entitled To Love (BEST VERSION)",
 	"Young-Girl-A maybe more difficult",
