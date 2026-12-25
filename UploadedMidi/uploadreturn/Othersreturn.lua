@@ -273,6 +273,7 @@ return {
 	"Crystal Dolphin",
 	"CùNg Anh",
 	"CướI Nhau đI",
+	"D BS1131",
 	"D4vd - Here With Me",
 	"D4vd Here With Me Piano Midi.Mid",
 	"đã QuêN Hay ChưA",
