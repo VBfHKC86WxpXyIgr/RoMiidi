@@ -501,6 +501,7 @@ return {
 	"HIM - Join Me [MIDIfind.Com]",
 	"HINO DO CORINTHIANS",
 	"Hiromi MR. C.C (Shorter)",
+	"Hit-The-Road-Jack",
 	"HọA TìNh",
 	"HoàNg HôN",
 	"HọC MèO KêU",
