@@ -82,6 +82,7 @@ return {
 	"Doki Doki Literature Club - Main Theme - ShinkoNetCavy",
 	"Dracula-Theme",
 	"Dry out Geometry Dash",
+	"Ego (TikTok) - Willy William Piano Cover",
 	"Eldoraudio-Hyperfun-by-Kevin-Macleod",
 	"Eldoraudio-Jingle-Punks-Good-Starts",
 	"Eldoraudio-The Green Orbs - After School Jamboree  Happy   1 ",
