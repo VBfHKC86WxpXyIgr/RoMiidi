@@ -15,6 +15,7 @@ return {
 	"17011Genshin Impact Main Theme",
 	"17011K. (Cigarettes After Sex) - LucíA Ye Wang",
 	"17011Naruto OST - Samidare",
+	"17011Skeeter Davis - The End Of The World",
 	"1JoJo Vento Aureo OP 2 Traitor'S Requiem (Uragirimono No Requiem)",
 	"1Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"1Red Swan - Attack On Titan Season 3 Opening",
