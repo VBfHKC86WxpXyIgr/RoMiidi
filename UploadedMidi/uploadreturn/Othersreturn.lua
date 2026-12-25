@@ -167,6 +167,7 @@ return {
 	"Bring Me To Life",
 	"Brooklyn Baby - Lana Del Rey",
 	"Brooklyn Blood Pop - SYKO",
+	"Bruno Mars - Thats What I Like",
 	"Buck Owens Made In Japan",
 	"Buena Vida Mala Fama (King Nasir) Crish Ramirez",
 	"Bunny-Girl-Senpai-Ed-Mai-Sakurajiama",
