@@ -113,6 +113,7 @@ return {
 	"Darkthrone - Unholy Blackmetal [MIDIfind.Com]",
 	"Darkthrone - Valkyrie [MIDIfind.Com]",
 	"DauðI Baldrs - Burzum",
+	"Death",
 	"Death - 1 000 Eyes",
 	"Death - Crystal Mountain",
 	"Death - Pull The Plug",
