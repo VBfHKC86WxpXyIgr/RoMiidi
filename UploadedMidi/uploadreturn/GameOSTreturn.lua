@@ -8,6 +8,7 @@ return {
 	"'Upgrade Station' (Piano Arrangement Of Team Fortress 2 Soundtrack)",
 	"(Original Theme Last Remote From Touhou 11 Subterranean Animism) [Yuuhei Satellite] A Shower Of Cherry Blossoms In The Moonlight, A Wind Among The Flowers ,MHXA",
 	"(REUPLOAD) Kevin MacLeod - Olde Timey",
+	"[A Fantasy Melody Woven By Arpeggios] The Gensokyo The Gods Loved - Touhou 10 Mountain Of Faith, Stage 3 Theme ,Mhxa",
 	"[Black MIDI] Bad Apple!! 1 Million Notes v3 (fixed piano)",
 	"[Black MIDI] The Classic Black Medley",
 	"[COMPLETE] Your Reality (Doki Doki Literature Club Credits)",
