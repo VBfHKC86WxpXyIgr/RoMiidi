@@ -144,6 +144,7 @@ return {
 	"Sakuya Izayoi Theme - Lunar Clock Luna Dial Touhou 6,Mhxa",
 	"The Final Strategy Piano",
 	"Touhou 12 - At The End Of Spring (春の湊に), Mhxa",
+	"Touhou 6 - Embodiment Of Scarlet Devil - Septette For The Dead Princess - Remilia Scarlet'S Theme - Marasy (Fantasy) ,Mhxa",
 	"Touhou 8 - Imperishable Night - Reach For The Moon, Immortal Smoke (月まで届け、不死の煙), Mhxa",
 	"Touhou 8 Imperishable Night - Nostalgic Blood Of The East ~ Old World (懐かしき東方の血), Mhxa",
 	"TripleTrouble",
