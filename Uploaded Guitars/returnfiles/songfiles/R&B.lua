@@ -9,5 +9,6 @@ return {
 	"1The Mind Electric",
 	"Chest Pain",
 	"Death Bed - Powfu",
+	"Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"Misery - Pupsies",
 }
