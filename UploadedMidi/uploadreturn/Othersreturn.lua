@@ -576,6 +576,7 @@ return {
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Relaxed Scene - James Clarke",
 	"Scheming Weasel - Kevin MacLeod",
+	"Sia - Snowman (Feito Por Joaquim)",
 	"Skaner - Wakacyjny Romans",
 	"Sneaky Snitch - Kevin MacLeod",
 	"Song Of Storms",
