@@ -383,6 +383,7 @@ return {
 	"Nana - Yearning",
 	"NANA-M",
 	"NANA.Darkman K",
+	"Newton John Olivia Hopelessly Devoted To You",
 	"Như có Bác trong ngày Đại thắng impossible",
 	"Nightchanges by dc ; @jvkowi",
 	"NIKI - Backburner (Lyrics)",
