@@ -127,6 +127,7 @@ return {
 	"DebraYume Moayad Aljabal - Floating In Reverie",
 	"December Avenue - Kung Di Rin Lang Ikaw",
 	"Delight Me - Lukewarm Tears",
+	"Denny Caknan - NEGORO ANGIN",
 	"Dhurandar",
 	"Die With A Smile",
 	"Die-With-A-Smile",
