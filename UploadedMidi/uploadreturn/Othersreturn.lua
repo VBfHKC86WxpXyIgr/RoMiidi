@@ -602,6 +602,7 @@ return {
 	"Vesna",
 	"Whiplash-Caravan By B.F.",
 	"WIGGLECORE",
+	"Young - Vacations [WIP]",
 	"YrNihilist",
 	"Весёлая мелодия (Лунтик и его друзья)",
 	"Титры (Лунтик и его друзья)",
