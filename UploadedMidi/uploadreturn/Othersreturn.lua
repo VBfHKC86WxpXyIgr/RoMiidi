@@ -611,6 +611,7 @@ return {
 	"WIGGLECORE",
 	"Young - Vacations [WIP]",
 	"YrNihilist",
+	"Yrrminroke",
 	"Весёлая мелодия (Лунтик и его друзья)",
 	"Титры (Лунтик и его друзья)",
 }
