@@ -298,6 +298,7 @@ return {
 	"Phyllomedusa-Pulverize That Hoe-07-27-2026",
 	"Pierce The Veil - Bulls In The Bronx (Songparts.Com)",
 	"Pierce The Veil - Caraphernelia",
+	"Pierce The Veil - Disasterology",
 	"Pierce The Veil - King For A Day",
 	"Pink Floyd - Another Brick In The Wall, Part 2",
 	"Pink Floyd - Comfortably Numb [MIDIfind.Com]",
