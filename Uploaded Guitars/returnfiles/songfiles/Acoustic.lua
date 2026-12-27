@@ -552,6 +552,7 @@ return {
 	"YOU ARE MY DREAM GREED Guitar2",
 	"Yrfao",
 	"Yrrica",
+	"Yrrislov",
 	"Yrrreme",
 	"Yrrtest66",
 	"Yrsolo",
