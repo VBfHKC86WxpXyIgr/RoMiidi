@@ -27,6 +27,7 @@ return {
 	"Christina Perri - A Thousand Years - Solo - Debra VanHouten",
 	"Christmas - Jingle Bell [MIDIfind.Com]",
 	"Christmas - Jingle Bells (Metal-версия) [MIDIfind.Com]",
+	"Christmas - Jingle Bells [MIDIfind.Com]",
 	"Circles",
 	"Converted Sound Midi",
 	"Crayon Shin-Chan OP3「Ora Wa Ninkimono」",
