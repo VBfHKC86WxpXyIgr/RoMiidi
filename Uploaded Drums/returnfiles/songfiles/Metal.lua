@@ -369,6 +369,7 @@ return {
 	"Metallica MASTER OF PUPPETS 001",
 	"Metallica MASTER OF PUPPETS 002",
 	"METALLICA Master Of Puppets11",
+	"Metallica MOP",
 	"Metallica-Enter-Sandman midi",
 	"METALLICA.One",
 	"Morbid Angel - At One With Nothing (Songparts.Com)",
