@@ -365,6 +365,7 @@ return {
 	"Metallica - Whiplash (Songparts.Com)",
 	"Metallica - Whiplash [MIDIfind.Com]",
 	"Metallica - Whiskey In The Jar [MIDIfind.Com]",
+	"Metallica MASTER OF PUPPETS 001",
 	"METALLICA Master Of Puppets11",
 	"Metallica-Enter-Sandman midi",
 	"METALLICA.One",
