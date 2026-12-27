@@ -612,6 +612,7 @@ return {
 	"Young - Vacations [WIP]",
 	"YrNihilist",
 	"Yrrminroke",
+	"Yrsolo",
 	"Весёлая мелодия (Лунтик и его друзья)",
 	"Титры (Лунтик и его друзья)",
 }
