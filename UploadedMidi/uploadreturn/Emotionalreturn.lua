@@ -433,6 +433,7 @@ return {
 	"Primaverakiss-(BEST VERSION)",
 	"PULSE  Tony Ann aka my neighbours car alarm 1770203303452",
 	"Pupsies - Misery Full Song",
+	"Put Your Records On",
 	"Q - Lana Del Rey - Summertime Sadness",
 	"Queen - Bohemian Rhapsody Complete [MIDIfind.Com]",
 	"Radiohead - All I Need [MIDIfind.Com]",
