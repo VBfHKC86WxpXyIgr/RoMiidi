@@ -25,6 +25,7 @@ return {
 	"Canon In D For Guitar Solo",
 	"Celine Dion - My Heart Will Go On - Solo - Ravel Falskhern",
 	"Christina Perri - A Thousand Years - Solo - Debra VanHouten",
+	"Christmas - Jingle Bell [MIDIfind.Com]",
 	"Christmas - Jingle Bells (Metal-версия) [MIDIfind.Com]",
 	"Circles",
 	"Converted Sound Midi",
