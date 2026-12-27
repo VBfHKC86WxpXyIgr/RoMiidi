@@ -622,6 +622,7 @@ return {
 	"The-Underground-In-America",
 	"Them-Bones-Solo-By-Alice-In-Chains",
 	"Three Days Grace - Animal I Have Become [MIDIfind.Com]",
+	"Three Days Grace - Animal I Have Become Bass",
 	"Three Days Grace - Animal I Have Become Lead Guitar",
 	"Three Days Grace - Animal I Have Become Rhythm Guitar",
 	"Three Days Grace - Home [MIDIfind.Com]",
