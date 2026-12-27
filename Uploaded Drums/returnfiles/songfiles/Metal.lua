@@ -271,6 +271,7 @@ return {
 	"Megadeth - Tornado Of Souls",
 	"Megadeth - Tornado Of Souls (Drum)",
 	"Megadeth - Tornado Of Souls [MIDIfind.Com]",
+	"Megadeth - Wake Up Dead (Songparts.Com)",
 	"Megadeth-Rust In Peace Polaris",
 	"Meshuggah - Bleed (Drum)",
 	"Meshuggah - Bleed (Songparts.Com)",
