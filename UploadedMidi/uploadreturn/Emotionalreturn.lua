@@ -270,6 +270,7 @@ return {
 	"KATSEYE - Gnarly",
 	"Katy Perry - The One That Got Away",
 	"Kevin MacLeod - Blue Feather ",
+	"Kill Bill Extracted Notes",
 	"Kimagure-Romantic(HUMAN BEST VERSION)",
 	"Kimi-No-Na-Wa-Junno-Mingha-Sparkle-Theishter-Full-Sheets(BEST VERSION)",
 	"Kina - Can We Kiss Forever",
