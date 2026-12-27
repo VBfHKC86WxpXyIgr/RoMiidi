@@ -312,6 +312,7 @@ return {
 	"Pierce The Veil - Caraphernelia Bass",
 	"Pierce The Veil - Caraphernelia Lead Guitar",
 	"Pierce The Veil - Caraphernelia Rhythm Guitar",
+	"Pierce The Veil - Disasterology Bass",
 	"Pierce The Veil - Disasterology Lead Guitar",
 	"Pierce The Veil - Disasterology Rhythm Guitar",
 	"Pierce The Veil - King For A Day Bass",
