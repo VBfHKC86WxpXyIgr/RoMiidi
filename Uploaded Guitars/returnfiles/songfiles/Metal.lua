@@ -293,6 +293,7 @@ return {
 	"Megadeth - Tornado Of Souls Bass",
 	"Megadeth - Tornado Of Souls Lead Guitar",
 	"Megadeth - Tornado Of Souls Rhythm Guitar",
+	"Megadeth - Wake Up Dead (Songparts.Com)",
 	"Megadeth-Rust In Peace Polaris",
 	"Meshuggah- Bleed.Mid",
 	"Metallica - 2 X 4 [MIDIfind.Com]",
