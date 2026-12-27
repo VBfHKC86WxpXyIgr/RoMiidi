@@ -332,6 +332,7 @@ return {
 	"Dracula Theme 320k",
 	"Drake, Lil Durk - Laugh Now Cry Later",
 	"Drowning Love - Chasing Kou Mhxa",
+	"DROWNING LOVE REIMAGINED",
 	"Drowning Ultrapromax",
 	"Dù Cho TậN Thế",
 	"DueñOs Del Swing 2026-09-06 19-27-31",
