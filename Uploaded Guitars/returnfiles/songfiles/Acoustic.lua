@@ -439,6 +439,7 @@ return {
 	"Smile Buffalo -",
 	"Solitude Is Bliss - Just One Thing",
 	"Solitude Is Bliss - Vintage Pic",
+	"Solo",
 	"Solo Guitarra Original Romidi",
 	"Somsarn LOSO KEYG Greed",
 	"Somsarn LOSO KEYG Greed Guitar1",
