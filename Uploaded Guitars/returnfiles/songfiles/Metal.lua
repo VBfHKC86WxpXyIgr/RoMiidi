@@ -623,6 +623,7 @@ return {
 	"Them-Bones-Solo-By-Alice-In-Chains",
 	"Three Days Grace - Animal I Have Become [MIDIfind.Com]",
 	"Three Days Grace - Animal I Have Become Lead Guitar",
+	"Three Days Grace - Animal I Have Become Rhythm Guitar",
 	"Three Days Grace - Home [MIDIfind.Com]",
 	"Three Days Grace - I Hate Everything About You (4) [MIDIfind.Com]",
 	"Three Days Grace - I Hate Everything About You [MIDIfind.Com]",
