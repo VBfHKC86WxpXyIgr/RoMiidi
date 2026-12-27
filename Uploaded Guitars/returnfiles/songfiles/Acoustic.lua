@@ -554,6 +554,7 @@ return {
 	"Yrrica",
 	"Yrrreme",
 	"Yrrtest66",
+	"Yrsolo",
 	"Yrtrave.55",
 	"YTDown Instrumental.Mp3",
 	"YTDowncom YouTube What-Is-Love Media E8WfCAfom U 009 128k-AudioTrimmercom Converted By Jukeblocks",
