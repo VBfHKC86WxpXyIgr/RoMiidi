@@ -69,6 +69,7 @@ return {
 	"Aa-Albert Einstein",
 	"AA-Isaac Newton",
 	"Aa-Isacc Newton",
+	"AA-ISSAC NEWTON [TIKTOK BERSION]",
 	"ABBA - The Winner Takes It All",
 	"Ablankurban",
 	"Abm-Yararara-Piano-Ver 2",
