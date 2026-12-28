@@ -551,6 +551,7 @@ return {
 	"YOU ARE MY DREAM GREED Guitar1",
 	"YOU ARE MY DREAM GREED Guitar2",
 	"Yrfao",
+	"Yrr-Eva",
 	"Yrrica",
 	"Yrrislov",
 	"Yrrreme",
