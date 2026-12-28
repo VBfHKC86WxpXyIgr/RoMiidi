@@ -10,6 +10,7 @@ return {
 	"AUD NOY0290",
 	"Avenged Sevenfold - Seize The Day Solo [MIDIfind.Com]",
 	"B1CA3647-AC7F-4DDF-9376-B0763E931A9F",
+	"Basic Pitch Transcription (1)",
 	"Beatles (The) - And I Love Her [MIDIfind.Com]",
 	"Beatles (The) - Dig A Pony [MIDIfind.Com]",
 	"Beatles (The) - Eleanor Rigby (2) [MIDIfind.Com]",
