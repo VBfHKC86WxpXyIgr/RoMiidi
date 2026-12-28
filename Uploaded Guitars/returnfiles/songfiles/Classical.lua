@@ -4,6 +4,7 @@ return {
 	"1moonlight Sonata 3rd Movement",
 	"1The Godfather Love Theme Piano Arrangement",
 	"A223c635 Let You Break My Heart Again - Laufey Piano Cover + Sheet Music",
+	"Basic Pitch Transcription",
 	"Beethoven - Moonlight Sonata (3) [MIDIfind.Com]",
 	"Fall Of Troy (The) - F.C.P.R.E.M.I.X-1",
 	"FrankSinatra My Way",
