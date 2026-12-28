@@ -581,6 +581,7 @@ return {
 	"Ninjago Overture",
 	"Parla - Norm Ender",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
+	"Quite The Chaser",
 	"Relaxed Scene - James Clarke",
 	"Scheming Weasel - Kevin MacLeod",
 	"Sia - Snowman (Feito Por Joaquim)",
