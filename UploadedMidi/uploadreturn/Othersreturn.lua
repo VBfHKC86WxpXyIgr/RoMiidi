@@ -615,6 +615,7 @@ return {
 	"WIGGLECORE",
 	"Young - Vacations [WIP]",
 	"YrNihilist",
+	"Yrr-Eva",
 	"Yrrislov",
 	"Yrrminroke",
 	"Yrsolo",
