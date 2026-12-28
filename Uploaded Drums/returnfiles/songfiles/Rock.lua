@@ -365,6 +365,7 @@ return {
 	"The Offspring - Pretty Fly",
 	"The White Stripes- Seven Nation Army (Drum)",
 	"The-Great-Southern-Trendkill",
+	"Thy Teenrebel Live",
 	"Tom-Sawyer-3",
 	"Undone (The Sweater Song) - Weezer",
 	"Undone (The Sweater Song) - Weezer (Sleezy)",
