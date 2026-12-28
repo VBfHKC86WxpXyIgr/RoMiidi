@@ -66,6 +66,7 @@ return {
 	"90 Memes",
 	"A016211",
 	"AA-Albert Einstein",
+	"Aa-Albert Einstein",
 	"AA-Isaac Newton",
 	"Aa-Isacc Newton",
 	"ABBA - The Winner Takes It All",
