@@ -67,6 +67,7 @@ return {
 	"A016211",
 	"AA-Albert Einstein",
 	"AA-Isaac Newton",
+	"Aa-Isacc Newton",
 	"ABBA - The Winner Takes It All",
 	"Ablankurban",
 	"Abm-Yararara-Piano-Ver 2",
