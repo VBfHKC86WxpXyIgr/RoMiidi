@@ -579,6 +579,7 @@ return {
 	"MIGUEL PHONK",
 	"Nelward - Hi Octave",
 	"Ninjago Overture",
+	"Parla - Norm Ender",
 	"Pikuniku Forest Theme Good Part But Epic - Calum Bowen",
 	"Relaxed Scene - James Clarke",
 	"Scheming Weasel - Kevin MacLeod",
