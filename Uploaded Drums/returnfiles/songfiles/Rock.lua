@@ -18,6 +18,7 @@ return {
 	"Alice In Chains - Nutshell Unplugged [MIDIfind.Com]",
 	"Alice In Chains - Rotten Apple (2)",
 	"Alice In Chains - Would(3) [MIDIfind.Com]",
+	"Alice In Chains Down In A Hole Drum",
 	"Alice In Chains Got Me Wrong Unplugged Drum",
 	"Alice In Chains Would Acoustic Drum",
 	"ALICE IN CHAINS.Brother",
