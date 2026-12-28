@@ -21,6 +21,7 @@ return {
 	"Donkey Kong Country - Aquatic Ambience.Mid",
 	"Dust",
 	"Foo Fighters - Everlong",
+	"For Now Not Ever G1",
 	"For Now Not Ever G2",
 	"Fornownoteever Baybeats 1",
 	"Fornownoteever Baybeats 1v1",
