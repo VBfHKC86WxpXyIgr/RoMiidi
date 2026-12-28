@@ -157,6 +157,7 @@ return {
 	"My Chemical Romance - Drowning Lessons Ray Toro",
 	"My Chemical Romance - Early Sunsets Over Monroeville Frank Iero",
 	"My Chemical Romance - Early Sunsets Over Monroeville Mikey Way Bass",
+	"My Chemical Romance - Early Sunsets Over Monroeville Overdub",
 	"My Chemical Romance - Early Sunsets Over Monroeville Ray Toro",
 	"My Chemical Romance - Famous Last​ Words Frank​ Iero",
 	"My Chemical Romance - Famous Last​ Words Mikey Way Bass",
