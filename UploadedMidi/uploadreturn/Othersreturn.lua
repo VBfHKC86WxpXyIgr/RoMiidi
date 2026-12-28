@@ -67,6 +67,7 @@ return {
 	"A016211",
 	"AA-Albert Einstein",
 	"Aa-Albert Einstein",
+	"AA-ALBERT EINSTEIN [TIKTOK VERSION]",
 	"AA-Isaac Newton",
 	"Aa-Isacc Newton",
 	"AA-ISSAC NEWTON [TIKTOK BERSION]",
