@@ -393,6 +393,7 @@ return {
 	"F.C.P.R.E.M.I.X. TheFallofTroyUploadedbyZFOPLJoriginalfile",
 	"Faccetta Nera.Mid",
 	"Fade To Black Piano Ig",
+	"Fairs",
 	"Fairy",
 	"Fake Love X Flower Dance",
 	"Fake Love X Suzume X BóNg Lá RơI",
