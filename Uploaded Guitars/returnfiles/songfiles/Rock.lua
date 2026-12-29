@@ -293,6 +293,7 @@ return {
 	"NIRVANA.The Man Who Sold The World Tabo Version",
 	"Oasis - Cigarettes Alcohol [MIDIfind.Com]",
 	"Oasis - Don'T Look Back In Anger",
+	"Oasis - Don'T Look Back In Anger Lead Guitar",
 	"Oasis - Shakermaker",
 	"Oasis - She'S Electric [MIDIfind.Com]",
 	"Oasis - Slide Away [MIDIfind.Com]",
