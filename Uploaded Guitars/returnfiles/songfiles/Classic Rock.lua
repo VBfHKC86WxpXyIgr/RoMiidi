@@ -29,6 +29,7 @@ return {
 	"Beatles (The) - While My Guitar Gently Weeps (2) [MIDIfind.Com]",
 	"Beatles Besame Mucho",
 	"Beatles Sun King",
+	"Bereft V3",
 	"Bereft.",
 	"Boston - More Than A Feeling [MIDIfind.Com]",
 	"Buddy Holly - Weezer (Extremely Accurate) 🔥🎸G",
