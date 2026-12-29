@@ -471,6 +471,7 @@ return {
 	"Golden Hour 2 Player Super",
 	"Golden Hour X Interstellar",
 	"Golden Hour X Runaway X Interstellar",
+	"Golden Sun The Lost Age - The Golden Sun Rises",
 	"Good Looking - Suki Waterhouse",
 	"Grave",
 	"Gravity Falls - Made Me Realize",
