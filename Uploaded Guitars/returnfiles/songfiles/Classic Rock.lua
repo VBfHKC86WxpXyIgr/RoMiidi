@@ -87,6 +87,7 @@ return {
 	"Pink Floyd - Another Brick In The Wall, Part 2 Rhythm Guitar",
 	"Pink Floyd - Comfortably Numb [MIDIfind.Com]",
 	"Playing God - Polyphia Playing God Tab",
+	"Promised. (Midi For Virtual Piano",
 	"Queen - Bohemian Rhapsody",
 	"Queen - Bohemian Rhapsody Complete [MIDIfind.Com]",
 	"Red Hot Chili Peppers - Snow Hey Oh [MIDIfind.Com]",
