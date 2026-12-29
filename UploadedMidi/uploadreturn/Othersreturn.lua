@@ -631,6 +631,7 @@ return {
 	"Yrr-Eva",
 	"Yrr-Haha",
 	"Yrr-Lonele",
+	"Yrr-Maska",
 	"Yrrislov",
 	"Yrrminroke",
 	"Yrsolo",
