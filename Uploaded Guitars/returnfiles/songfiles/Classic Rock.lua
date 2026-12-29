@@ -59,6 +59,7 @@ return {
 	"Iron Maiden - Iron Maiden [MIDIfind.Com]",
 	"Jerryc - Canon Rock Lead Guitar [MIDIfind.Com]",
 	"Jpp 114-Crazy Train (Solo Only)-01-17-2026",
+	"LA JUPO VANIA Full Theme Midi",
 	"LA JUPO VANIA OMG !!! (C COVER)",
 	"Lady Gaga - Bad Romance Metal Cover [MIDIfind.Com]",
 	"Last Rites Loved To Deth - Megadeth Last Rites Loved To Deth - Megadeth (Demo)",
