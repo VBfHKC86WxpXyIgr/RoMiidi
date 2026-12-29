@@ -133,6 +133,7 @@ return {
 	"Kura Kura (Animenz Arr) [Yougensaki Remake] (WIP)",
 	"Kuroi Uta MIDI.Mid",
 	"Kyoko Kirigiri - Thick Of HiT Thick Of It X Thomas The Tank Engine",
+	"LA JUPO VANIA OMG !!! (C COVER)",
 	"Last Surprise",
 	"Light'S Theme - Death Note",
 	"Looping The Rooms - Rusino",
