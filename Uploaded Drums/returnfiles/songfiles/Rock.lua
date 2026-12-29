@@ -283,6 +283,7 @@ return {
 	"NOFX - Linoleum (Drum)",
 	"NOFX - Stickin In My Eye (Drum)",
 	"Oasis - Cigarettes Alcohol [MIDIfind.Com]",
+	"Oasis - Don'T Look Back In Anger",
 	"Oasis - Shakermaker",
 	"Oasis - She'S Electric [MIDIfind.Com]",
 	"Oasis - Supersonic [MIDIfind.Com]",
