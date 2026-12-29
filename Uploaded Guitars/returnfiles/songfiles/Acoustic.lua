@@ -554,6 +554,7 @@ return {
 	"Yrr-Eva",
 	"Yrr-Lonele",
 	"Yrr-Maska",
+	"Yrr-Met4lic4",
 	"Yrrica",
 	"Yrrislov",
 	"Yrrreme",
