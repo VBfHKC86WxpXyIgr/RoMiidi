@@ -61,6 +61,7 @@ return {
 	"Beethoven Virus (insane)",
 	"Beethoven Virus (insane).mid (1)",
 	"Beethoven-Moonlight-Sonata",
+	"Bereft.",
 	"Betteraves Les - Erika [MIDIfind.Com]",
 	"Binary-Data-Iv-Alfonso-Peduto(BEST VERSION)",
 	"Binks Rum Binks Sake 1780241727588",
