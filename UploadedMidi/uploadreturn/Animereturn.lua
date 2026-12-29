@@ -167,6 +167,7 @@ return {
 	"Pirates Of The Caribbean - He'S A Pirate (3)",
 	"popipo - Hatsune miku - midi by tutogamer2a - WIP",
 	"Promise Neverland - Isabella'S Lullaby Mhxa",
+	"Promised. (Midi For Virtual Piano",
 	"Radiohead - No Surprises",
 	"Rascal Does Not Dream Of Bunny Girl Senpai Mhxa",
 	"RE ZERO - STAY ALIVE Mhxa",
