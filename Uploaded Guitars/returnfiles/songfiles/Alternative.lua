@@ -59,6 +59,7 @@ return {
 	"Jane",
 	"Jane! Ttest",
 	"Kaer Morhen From Witcher",
+	"LA JUPO VANIA OMG !!! (C COVER)",
 	"LED ZEPPELIN.Stairway To Heaven KA",
 	"Lit My Own Worst Enemy.Gtr",
 	"Lustra - Scotty Doesn'T Know (2) [MIDIfind.Com]",
