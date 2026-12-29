@@ -142,6 +142,7 @@ return {
 	"input 1777578189898 1",
 	"INTERMISSION TIME",
 	"Its Raining Somewhere Else IYK",
+	"Maxbay Went Away.Mid",
 	"Sakuya Izayoi Theme - Lunar Clock Luna Dial Touhou 6,Mhxa",
 	"The Final Strategy Piano",
 	"Touhou 12 - At The End Of Spring (春の湊に), Mhxa",
