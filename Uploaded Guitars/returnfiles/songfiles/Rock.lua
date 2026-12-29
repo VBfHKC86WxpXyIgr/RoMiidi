@@ -294,6 +294,7 @@ return {
 	"Oasis - Cigarettes Alcohol [MIDIfind.Com]",
 	"Oasis - Don'T Look Back In Anger",
 	"Oasis - Don'T Look Back In Anger Lead Guitar",
+	"Oasis - Don'T Look Back In Anger Rhythm Guitar",
 	"Oasis - Shakermaker",
 	"Oasis - She'S Electric [MIDIfind.Com]",
 	"Oasis - Slide Away [MIDIfind.Com]",
