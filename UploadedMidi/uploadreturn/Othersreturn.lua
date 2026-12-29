@@ -632,6 +632,7 @@ return {
 	"Yrr-Haha",
 	"Yrr-Lonele",
 	"Yrr-Maska",
+	"Yrr-Met4lic4",
 	"Yrr-Nirrvan4",
 	"Yrrislov",
 	"Yrrminroke",
