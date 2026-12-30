@@ -446,6 +446,7 @@ return {
 	"Galaxy Collapse - Kurokotei",
 	"Gangsta'S-Paradise-1",
 	"GáNh Mẹ",
+	"Gardenia - Malice Mizer",
 	"GạT đI NướC MắT",
 	"GạT đI NướC MắT 2",
 	"GạT đI NướC MắT 3",
