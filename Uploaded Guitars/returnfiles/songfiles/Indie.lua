@@ -53,6 +53,7 @@ return {
 	"Guitar1 Eidolon Hibou",
 	"Guitar1 For Now Not Ever Motifs Studio",
 	"Guitar1 For Now Not Ever Motifs Studio V2",
+	"Guitar1 Shye Smoke",
 	"Guitar1 Teen Rebel",
 	"Guitar1 TR THY LIVE V3",
 	"Guitar2 Alv Bye Melted Ice Cream",
