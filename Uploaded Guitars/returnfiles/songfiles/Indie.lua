@@ -97,6 +97,7 @@ return {
 	"RoMIDI NOTE 54",
 	"RoMIDI NOTE 55",
 	"September Sparky Deathcap Guitar",
+	"Shye-To Be Seen-Guitar1",
 	"Shye-To Be Seen-Guitar2",
 	"SpongeBob - Main Theme [MIDIfind.Com]",
 	"Teen Rebel Guitar Lead",
