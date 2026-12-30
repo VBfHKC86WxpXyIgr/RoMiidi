@@ -14,6 +14,7 @@ return {
 	"Just The Two Of Us.Mid (1)",
 	"Kuala - Popstar Instrumental - Original Kbps Converted By Jukeblocks",
 	"Lithium - Nirvana",
+	"Ma ChéRie - Malice Mizer",
 	"Misirlou.Mid",
 	"One Last Breath",
 	"Piano God - Fikram",
