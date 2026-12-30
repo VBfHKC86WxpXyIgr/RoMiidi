@@ -71,6 +71,7 @@ return {
 	"Kapital1",
 	"Kapital2",
 	"Lake Of Fire - Nirvana (Piano-Vocal-Guitar)",
+	"Malice-Mizer---Baroque",
 	"Marigold - Nirvana",
 	"Mexican Seafood - Nirvana Mexican Seafood",
 	"Misfits - Die Die My Darling [MIDIfind.Com]",
