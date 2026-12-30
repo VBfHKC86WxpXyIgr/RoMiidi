@@ -7,6 +7,7 @@ return {
 	"Dumb Ways To Die",
 	"Dumb Ways To Die (1)",
 	"Finnish Folk Song - SäKkijäRven Polkka",
+	"FREEDOM DiVE (Midi Convert)",
 	"Giorno'S Theme [Jojo'S Bizarre Adventure] (WIP)",
 	"Heart-Shaped Box",
 	"Just The Two Of Us.",
