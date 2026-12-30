@@ -342,6 +342,7 @@ return {
 	"Sadfasdf-Epic Cool Massive Like Ninjas Lowtaper Fade Meme Drum Solo-01-09-2025",
 	"Santana Carlos - Smooth [MIDIfind.Com]",
 	"Sex Pistols - Anarchy In The UK (2) [MIDIfind.Com]",
+	"Shye To Be Seen Drum",
 	"Silverchair - Freak (Drum)",
 	"Silverchair - Slave (Drum)",
 	"Skillet - Monster [MIDIfind.Com]",
