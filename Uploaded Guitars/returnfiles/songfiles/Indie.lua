@@ -62,6 +62,7 @@ return {
 	"Guitar2 For Now Not Ever Motifs Studio",
 	"Guitar2 For Now Not Ever Motifs Studio V2",
 	"Guitar2 For Now Not Ever-Motifs",
+	"Guitar2 Shye Smoke",
 	"Guitar2 Teen Rebel",
 	"Guitar2 TR THY LIVE V3",
 	"Guitars 1 2 Teen Rebel THY",
