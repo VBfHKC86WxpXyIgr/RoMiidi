@@ -126,6 +126,7 @@ return {
 	"Lonesome Town - Ricky Nelson",
 	"Los Prisioneros - Tren Al Sur",
 	"Mamas And The Papas - California Dreamin (Acoustic) [MIDIfind.Com]",
+	"Master Of Puppets Interlude",
 	"Megadeth - Peace Sells [MIDIfind.Com]",
 	"Megalo Box 2",
 	"Megalovania Undertale",
