@@ -449,6 +449,7 @@ return {
 	"Pantera - Walk",
 	"Pantera - Walk (Drum Updated)",
 	"Pantera - Walk (Drum)",
+	"Pantera Cemetery Gates Drum",
 	"People=Shit- FlipgridJR",
 	"PhantomOfTheOpera",
 	"Powerslave",
