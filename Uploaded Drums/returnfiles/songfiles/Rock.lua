@@ -99,6 +99,7 @@ return {
 	"Drum Red In Summer Echoes",
 	"Drum Royel Otis-Oysters In My Pocket",
 	"Drum Shye Smoke",
+	"Drum Teen Re Bel THY LIVE",
 	"Drum Teen Rebel LIVE",
 	"Drum The Haunted Youth Teen Rebel",
 	"Drum THY-Teen Rebel LIVE V2",
