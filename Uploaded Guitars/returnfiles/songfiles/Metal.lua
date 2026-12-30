@@ -615,6 +615,7 @@ return {
 	"System Of A Down - Radio Video Daron Malakian",
 	"System Of A Down - Radio Video Distorted",
 	"System Of A Down - Radio Video Shavo Odadjian Bass",
+	"Tera I O - Flamewall - Camellia",
 	"The Crying Orc - Burzum",
 	"The Great Southern Trendkill",
 	"The Laws Of Scourge - Sarcofago",
