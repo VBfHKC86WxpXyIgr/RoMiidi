@@ -363,6 +363,7 @@ return {
 	"Radiohead - Weird Fishes Arpeggi",
 	"Ratt - Lay It Down [MIDIfind.Com]",
 	"Ratt - Round And Round [MIDIfind.Com]",
+	"Regret",
 	"Romantic Homicide",
 	"SA2 - Escape From The City",
 	"Samba De Verao (So Nice!)",
