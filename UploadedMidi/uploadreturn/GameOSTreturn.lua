@@ -146,6 +146,7 @@ return {
 	"Memories Of You - Persona 3 Reload",
 	"Sakuya Izayoi Theme - Lunar Clock Luna Dial Touhou 6,Mhxa",
 	"Slendytubbies 3 Run Away 8 Bits",
+	"Slendytubbies 3 Soundtrack Run Away Instrumental.Mp3.Mid",
 	"The Final Strategy Piano",
 	"Touhou 12 - At The End Of Spring (春の湊に), Mhxa",
 	"Touhou 6 - Embodiment Of Scarlet Devil - Septette For The Dead Princess - Remilia Scarlet'S Theme - Marasy (Fantasy) ,Mhxa",
