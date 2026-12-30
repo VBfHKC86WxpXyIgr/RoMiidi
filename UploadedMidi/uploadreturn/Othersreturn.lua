@@ -587,6 +587,7 @@ return {
 	"MAROON%205.Sunday%20morning%20K",
 	"Meatball Parade - Kevin MacLeod",
 	"MIGUEL PHONK",
+	"MM Regret",
 	"Nelward - Hi Octave",
 	"Ninjago Overture",
 	"Oasis - Don'T Look Back In Anger Piano Intro",
