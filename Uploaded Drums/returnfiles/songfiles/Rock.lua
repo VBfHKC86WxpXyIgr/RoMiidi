@@ -89,6 +89,7 @@ return {
 	"Drum Alesana Annabel",
 	"Drum Alv Bye Melted Ice Cream",
 	"Drum Alwaysaimissyou Tbp",
+	"Drum Eidolon Hibou",
 	"Drum For Now Not Ever Motifs",
 	"Drum For Now Not Ever Motifs Studio",
 	"Drum Freaks Surf Curse",
