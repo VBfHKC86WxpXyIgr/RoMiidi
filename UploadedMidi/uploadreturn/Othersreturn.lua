@@ -633,6 +633,7 @@ return {
 	"WIGGLECORE",
 	"Young - Vacations [WIP]",
 	"YrNihilist",
+	"Yrr-1nd1An",
 	"Yrr-Eva",
 	"Yrr-Haha",
 	"Yrr-Lonele",
