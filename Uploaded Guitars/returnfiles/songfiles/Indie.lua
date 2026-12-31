@@ -5,6 +5,7 @@ return {
 	"Angus And Julia Stone - Big Jet Plane [MIDIfind.Com]",
 	"AUD RC2002",
 	"Bass Alwaysaimissyou Tbp",
+	"Bass Eidolon Hibou",
 	"Bass For Now Not Ever-Motifs",
 	"Bass Red In Summer Echoes DROP D",
 	"Bass Royel Otis-Oysters In My Pocket",
