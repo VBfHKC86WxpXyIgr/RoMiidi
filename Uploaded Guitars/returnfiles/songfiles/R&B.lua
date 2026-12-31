@@ -11,5 +11,6 @@ return {
 	"Death Bed - Powfu",
 	"Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"Misery - Pupsies",
+	"VIOLENT VIRA - Missing Posters (Official Visualizer) Drums Mixed",
 	"VIOLENT VIRA - Missing Posters (Official Visualizer) Other Mixed",
 }
