@@ -26,5 +26,6 @@ return {
 	"Sayonara Cross Teck-07-04-2026",
 	"Smashing Pumpkins - 1979",
 	"Vai Steve - For The Love Of God (5) [MIDIfind.Com]",
+	"VIOLENT VIRA - Missing Posters Guitar",
 	"Wonderless - Pierce The Veil",
 }
