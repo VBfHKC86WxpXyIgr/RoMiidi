@@ -23,6 +23,7 @@ return {
 	"FNaF 3 Good Ending (Don'T Go)",
 	"Freedom Dive Guitar",
 	"Gary Moore.Still Got The Blues",
+	"Geometry Dash Stereo Madness Original By Forever Bound",
 	"Ginyu Force Theme - [Faulconer Productions]",
 	"Gohan Fights Frieza [Clean Cut]",
 	"Gotenks Is Born - [Faulconer Productions]",
