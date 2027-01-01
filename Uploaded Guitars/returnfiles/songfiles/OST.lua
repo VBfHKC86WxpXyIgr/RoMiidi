@@ -10,6 +10,7 @@ return {
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
 	"Deltarune - Don'T Forget",
 	"DELTARUNE - Lost Girl (Chapter 2)",
+	"Deltarune 2 - My Castle Town -- Arr. ThePandaTooth + Me",
 	"Die In A Fire (A FNAF 3 Song) - The Living Tombstone",
 	"Dire, Dire Docks (Super Mario 64)",
 	"Doom - E1M1 (GM MIDI)",
