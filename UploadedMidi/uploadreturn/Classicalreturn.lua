@@ -332,6 +332,7 @@ return {
 	"Rossini Gioacchino Rossini - Barber Of Sevilla Ouverture [MIDIfind.Com]",
 	"Rousseau-Vivaldi-Summer-3rd-Mvt(BEST VERSION)",
 	"Running Up That Hill.Mid",
+	"Rush B (Impossible)",
 	"Rush D",
 	"Rush D HSR!",
 	"Rush D Remake",
