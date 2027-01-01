@@ -9,6 +9,7 @@ return {
 	"Battle Against A True Hero (UNDERTALE)",
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
 	"DELTARUNE - Lost Girl (Chapter 2)",
+	"Die In A Fire (A FNAF 3 Song) - The Living Tombstone",
 	"Dire, Dire Docks (Super Mario 64)",
 	"Doom - E1M1 (GM MIDI)",
 	"Ella Baila Sola Eslabon Armado Y Peso Pluma",
