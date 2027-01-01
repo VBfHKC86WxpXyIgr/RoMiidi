@@ -5,6 +5,7 @@ return {
 	"1JoJo Vento Aureo OP 2 Traitor'S Requiem (Uragirimono No Requiem)",
 	"1Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"1Red Swan - Attack On Titan Season 3 Opening",
+	"At The Speed Of Light - Dimrain47",
 	"Battle Against A True Hero (UNDERTALE)",
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
 	"DELTARUNE - Lost Girl (Chapter 2)",
