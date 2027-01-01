@@ -502,6 +502,7 @@ return {
 	"Stephen Sanchez - Until I Found You",
 	"Still Loving You (BEST VERSION)",
 	"Still With You - BTS Jungkook.Mid",
+	"Strawberry Guy - Mrs Magic",
 	"Stray Kids - Stray Kids(BEST VERSION)",
 	"Stromae-Formidable",
 	"Studio Ghibli LoFi Piano (HUMAN BEST VERSION)",
