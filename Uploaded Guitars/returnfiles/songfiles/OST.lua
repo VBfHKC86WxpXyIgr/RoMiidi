@@ -8,6 +8,7 @@ return {
 	"At The Speed Of Light - Dimrain47",
 	"Battle Against A True Hero (UNDERTALE)",
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
+	"Deltarune - Don'T Forget",
 	"DELTARUNE - Lost Girl (Chapter 2)",
 	"Die In A Fire (A FNAF 3 Song) - The Living Tombstone",
 	"Dire, Dire Docks (Super Mario 64)",
