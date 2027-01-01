@@ -120,6 +120,7 @@ return {
 	"Fujii Kaze - Shinunoga E-Wa - (藤井 風 - 死ぬのがいいわ)",
 	"Fujii Kaze - Shinunoga E-Wa.Mid",
 	"FULL PIANO STILL DRE",
+	"Gemido Piano",
 	"GIMS - NINAO Official Lyrics Vido",
 	"Girlfriends - New Computers",
 	"God Is - Kanye West WIP",
