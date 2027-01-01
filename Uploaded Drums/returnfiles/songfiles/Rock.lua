@@ -112,6 +112,7 @@ return {
 	"Endless Nameless - Nirvana (Drums)",
 	"F.C.P.R.E.M.I.X. The Fall Of Troy Guitar Hero III Legends Of Rock",
 	"Faith",
+	"Fall Out Boy - Dance Dance",
 	"Foo Fighters - Everlong",
 	"Foo Fighters - Everlong (Drum)",
 	"Foo Fighters - Everlong [MIDIfind.Com]",
