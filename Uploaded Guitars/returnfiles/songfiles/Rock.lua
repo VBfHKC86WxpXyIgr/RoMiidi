@@ -78,6 +78,7 @@ return {
 	"Dragon Ball Super- Goku Black'S Fan Made Theme",
 	"DragonForce - Through The Fire And Flames KLICKAUD Converted",
 	"EnterSandman Tabo Version",
+	"Fall Out Boy - Dance Dance Bass",
 	"Fall Out Boy - Dance Dance Lead Guitar",
 	"Fall Out Boy - Dance Dance Rhythm Guitar",
 	"Fastest-Thing-Alive-Full-Version",
