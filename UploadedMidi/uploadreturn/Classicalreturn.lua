@@ -352,6 +352,7 @@ return {
 	"RUSH E SMBs Version Pre-Remaster",
 	"RUSH E WITHOUT ANYTHING ELSE",
 	"Rush Of Life (BEST VERSION)",
+	"RUSH PIGGIES (4)",
 	"Sampai Jadi Debu - Banda Neira -Fikram",
 	"SAMSUNG Over The Horizon 2021 (1)",
 	"Samsung--Over-The-Horizon-2021-Official",
