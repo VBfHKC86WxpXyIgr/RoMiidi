@@ -56,4 +56,5 @@ return {
 	"What I'M Made Of",
 	"What I'M Made Of… (2026 AI Version) (1)",
 	"Wonderful-Tonight-3",
+	"Лунтик и его друзья. Мелодия из титров",
 }
