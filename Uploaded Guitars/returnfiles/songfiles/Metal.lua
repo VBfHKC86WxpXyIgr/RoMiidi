@@ -546,6 +546,7 @@ return {
 	"Pantera 5 Minutes Alone Bass",
 	"Pantera By Demons Be Driven Bass",
 	"Pantera Cemetery Gates Bass",
+	"Pantera Cemetery Gates Guitarra",
 	"Pantera Cowboys From Hell Bass",
 	"Pantera Domination Bass",
 	"Pantera Floods Bass",
