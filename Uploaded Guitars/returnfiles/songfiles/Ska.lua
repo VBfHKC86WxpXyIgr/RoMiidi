@@ -10,6 +10,7 @@ return {
 	"A-Whole-New-World-(Theme-From-'Aladdin')",
 	"AC DC - Thunderstruck - Opening Guitar Solo",
 	"Again - Your Lie In April 2",
+	"Arctic Monkeys - R U Mine [MIDIfind.Com]",
 	"Ariana Grande - 7 Rings - Solo - Klaus Lightsbane",
 	"As Time Flies - Tyrique Sayre (Piano Solo)",
 	"Baggy Trousers - Madness (Piano-Voice-Guitar)",
