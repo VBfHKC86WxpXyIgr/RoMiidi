@@ -531,6 +531,7 @@ return {
 	"So-Far-Away",
 	"Solo Bateria A",
 	"Solo Bateria E",
+	"Solo Bateria T",
 	"Something In The Way - Nirvana",
 	"Speed Heavy Metal",
 	"Spit Out The Bone - Metallica",
