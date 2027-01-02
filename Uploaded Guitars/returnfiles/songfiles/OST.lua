@@ -6,6 +6,7 @@ return {
 	"1Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"1Red Swan - Attack On Titan Season 3 Opening",
 	"At The Speed Of Light - Dimrain47",
+	"Audio [Music].Mp3",
 	"Battle Against A True Hero (UNDERTALE)",
 	"Deadline-024-Roblox-Main-Menu-Soundtrack-Virtue-UNOFFICIAL- Get-Save",
 	"Deltarune - Don'T Forget",
