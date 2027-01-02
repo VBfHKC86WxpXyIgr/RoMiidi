@@ -175,6 +175,7 @@ return {
 	"Fullmetal Alchemist - Brotherhood - Opening Again Greed Guitar1",
 	"Fullmetal Alchemist - Brotherhood - Opening Again Greed Guitar2",
 	"Gary Moore - Still Got The Blues",
+	"GDEE - Alice (Official Audio)",
 	"Ginger Root - LorettaBassUploadByGreed",
 	"Ginger Root - LorettaGuitarUploadByGreed",
 	"Gotye - Somebody That I Used To Know (Ft. Kimbra)",
