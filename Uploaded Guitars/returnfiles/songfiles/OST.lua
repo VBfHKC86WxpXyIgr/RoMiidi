@@ -15,6 +15,7 @@ return {
 	"Die In A Fire (A FNAF 3 Song) - The Living Tombstone",
 	"Dire, Dire Docks (Super Mario 64)",
 	"Doom - E1M1 (GM MIDI)",
+	"Dusttale Red Megalovania",
 	"Dusttale The Murder (Piano Cover)",
 	"Ella Baila Sola Eslabon Armado Y Peso Pluma",
 	"Fastest-Thing-Alive-Full-Version (2)",
