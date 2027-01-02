@@ -7,6 +7,7 @@ return {
 	"1misc Christmas Kids - R O A R",
 	"1misc M",
 	"1The Mind Electric",
+	"Avenged Sevenfold - Seize The Day (1).Mid (1)",
 	"Chest Pain",
 	"Death Bed - Powfu",
 	"Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
