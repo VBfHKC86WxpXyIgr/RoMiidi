@@ -12,6 +12,7 @@ return {
 	"Jotaro'S Theme From Jojo'S Bizarre Adventures Stardust Crusaders",
 	"Misery - Pupsies",
 	"Proyek Baru 27 [D027F95]",
+	"Seize The Day - Avenged Sevenfold ( Acoustic ) Tutorial Guitar Simple TABS",
 	"VIOLENT VIRA - Missing Posters (Guitar Backing Track) - Solo Melody Guitar Tracks",
 	"VIOLENT VIRA - Missing Posters (Official Visualizer) Drums Mixed",
 	"VIOLENT VIRA - Missing Posters (Official Visualizer) Other Mixed",
