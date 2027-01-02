@@ -20,6 +20,7 @@ return {
 	"Dusttale The Murder (Piano Cover)",
 	"Ella Baila Sola Eslabon Armado Y Peso Pluma",
 	"Fastest-Thing-Alive-Full-Version (2)",
+	"Finale (Undertale)",
 	"Fist-Bump (1) (1).Gtr",
 	"Five Nights At Freddy'S 1 Song - The Living Tombstone",
 	"Flower Man BST",
